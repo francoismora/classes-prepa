@@ -148,25 +148,51 @@ function creerCompilateurTeX() {
   function aErreur(n) {
     return !!n && (n.kind === "merror" || (n.childNodes || []).some(aErreur));
   }
-  // Instance fraîche à chaque compilation : le jax TeX garde un état interne qui
-  // peut corrompre les compilations suivantes après une erreur.
-  // AllPackages comme le bundle CDN tex-svg (autoload inclus) ; bussproofs exclu
-  // (exige un output jax avec getBBox, inutile pour un contrôle de compilation).
+  function chargerModules() {
+    // AllPackages comme le bundle CDN tex-svg (autoload inclus) ; bussproofs exclu
+    // (exige un output jax avec getBBox, inutile pour un contrôle de compilation).
+    return {
+      mathjax: require("mathjax-full/js/mathjax.js").mathjax,
+      TeX: require("mathjax-full/js/input/tex.js").TeX,
+      AllPackages: require("mathjax-full/js/input/tex/AllPackages.js").AllPackages,
+      MmlFactory: require("mathjax-full/js/core/MmlTree/MmlFactory.js").MmlFactory,
+      liteAdaptor: require("mathjax-full/js/adaptors/liteAdaptor.js").liteAdaptor,
+      RegisterHTMLHandler: require("mathjax-full/js/handlers/html.js").RegisterHTMLHandler
+    };
+  }
+  function viderCacheMathjax() {
+    // Le jax TeX partage un état statique (configuration des packages) entre instances :
+    // après plusieurs compilations dans le même process, un merror peut apparaître
+    // à tort (faux positif). On réessaie alors avec des modules rechargés à neuf.
+    Object.keys(require.cache).forEach(function (k) {
+      if (k.indexOf("mathjax-full") !== -1) { delete require.cache[k]; }
+    });
+  }
+  function compilerUneFois(M, formule, display) {
+    var adaptor = M.liteAdaptor();
+    M.RegisterHTMLHandler(adaptor);
+    var tex = new M.TeX({ packages: M.AllPackages.filter(function (p) { return p !== "bussproofs"; }) });
+    tex.setMmlFactory(new M.MmlFactory());
+    var doc = M.mathjax.document("", adaptor, { InputJax: tex });
+    var item = new doc.options.MathItem(formule, tex, !!display);
+    item.setMetrics(16, 8, 1000, 1000000, 1);
+    item.compile(doc);
+    if (aErreur(item.root)) {
+      var m = item.root;
+      while (m && m.kind !== "merror") { m = (m.childNodes || []).filter(aErreur)[0]; }
+      var msg = m && m.attributes && m.attributes.attributes ? m.attributes.attributes["data-mjx-error"] : "";
+      return "erreur TeX" + (msg ? " : " + String(msg).slice(0, 80) : " (nœud merror)");
+    }
+    return null;
+  }
   return function (formule, display) {
     try {
-      var adaptor = mods.liteAdaptor();
-      mods.RegisterHTMLHandler(adaptor);
-      var tex = new mods.TeX({ packages: mods.AllPackages.filter(function (p) { return p !== "bussproofs"; }) });
-      tex.setMmlFactory(new mods.MmlFactory());
-      var doc = mods.mathjax.document("", adaptor, { InputJax: tex });
-      var item = new doc.options.MathItem(formule, tex, !!display);
-      item.setMetrics(16, 8, 1000, 1000000, 1);
-      item.compile(doc);
-      if (aErreur(item.root)) {
-        var m = item.root;
-        while (m && m.kind !== "merror") { m = (m.childNodes || []).filter(aErreur)[0]; }
-        var msg = m && m.attributes && m.attributes.attributes ? m.attributes.attributes["data-mjx-error"] : "";
-        return "erreur TeX" + (msg ? " : " + String(msg).slice(0, 80) : " (nœud merror)");
+      var err = compilerUneFois(mods, formule, display);
+      if (err) {
+        viderCacheMathjax();
+        mods = chargerModules();
+        var err2 = compilerUneFois(mods, formule, display);
+        return err2 || null; // si le retry passe, c'était un faux positif du harnais
       }
       return null; // OK
     } catch (e) {
