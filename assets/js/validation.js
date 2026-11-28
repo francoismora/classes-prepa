@@ -282,7 +282,7 @@ function validerChapitre(md, options) {
     avertissements.push({ ligne: 0, message: "mathjax-full non résoluble : compilation TeX non testée (NODE_PATH ?)" });
   }
 
-  // 8. annotations de transcription bien formées
+  // 8. annotations de transcription bien formées + ne doivent pas couper une formule $…$
   var reTr = /<(span|div) class="trnote[^"]*"[^>]*>/g, t;
   while ((t = reTr.exec(fm.corps)) !== null) {
     var ligneT = fm.corps.slice(0, t.index).split("\n").length + decal;
@@ -290,6 +290,16 @@ function validerChapitre(md, options) {
     var mt = tag.match(/data-type="([^"]*)"/);
     if (!mt || TYPES_TRNOTE.indexOf(mt[1]) === -1) { warn(ligneT, "annotation trnote sans data-type valide (" + TYPES_TRNOTE.join(", ") + ")"); }
     if (!/data-page="/.test(tag)) { warn(ligneT, "annotation trnote sans data-page (numéro du scan concerné)"); }
+    // un span trnote ouvert alors qu'un $ est en cours sur la ligne, et refermé avant
+    // le $ fermant → la formule est coupée en deux nœuds HTML, MathJax ne la rend plus
+    if (tag.indexOf("<span") === 0) {
+      var ligne = lignes[ligneT - 1 - decal] || "";
+      var avant = ligne.slice(0, ligne.indexOf(tag));
+      var apres = ligne.slice(ligne.indexOf(tag)).split("</span>").slice(1).join("</span>");
+      if ((avant.match(/\$/g) || []).length % 2 === 1 && apres.indexOf("$") !== -1) {
+        erreur(ligneT, "le span trnote coupe une formule $…$ (MathJax ne la rendrait plus) : englober la formule entière ou annoter le texte autour");
+      }
+    }
   }
 
   // 9. cohérence interactif / composants
