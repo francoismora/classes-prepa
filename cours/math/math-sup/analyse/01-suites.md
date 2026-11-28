@@ -1061,9 +1061,7 @@ est une **bijection**.
 </ol>
 </li>
 <li>Montrer que :
-<span class="trnote" data-type="corrigé" data-page="029" data-note="Feuille n°5, ex. 2 : le scan 029 (confirmé par la correction manuscrite du scan 033) donne sup_{1≤i≤n}|a_i| comme premier facteur, et non Σ|a_i|">$$
-\left| \sum_{i=1}^{n} a_i b_i \right| \leq \left( \sup_{1 \leq i \leq n} |a_i| \right)\!\left( \sum_{i=1}^{n} |b_i| \right) \leq n \left( \sup_{1 \leq i \leq n} |a_i| \right)\!\left( \sup_{1 \leq i \leq n} |b_i| \right)
-$$</span>
+<span class="trnote" data-type="corrigé" data-page="029" data-note="Feuille n°5, ex. 2 : le scan 029 (confirmé par la correction manuscrite du scan 033) donne sup_{1≤i≤n}|a_i| comme premier facteur, et non Σ|a_i|">$$\left| \sum_{i=1}^{n} a_i b_i \right| \leq \left( \sup_{1 \leq i \leq n} |a_i| \right)\!\left( \sum_{i=1}^{n} |b_i| \right) \leq n \left( \sup_{1 \leq i \leq n} |a_i| \right)\!\left( \sup_{1 \leq i \leq n} |b_i| \right)$$</span>
 et que $&#124;\sup_I f - \sup_I g&#124; \leq \sup_I &#124;f - g&#124;$ si $f$ et $g$ sont bornées sur $I$.</li>
 <li>Déterminer $\inf(A)$ et $\sup(A)$ pour les parties $A$ suivantes :
 <ol>
