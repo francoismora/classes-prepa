@@ -1140,7 +1140,7 @@ $$v_n = \frac{u_1 + u_2 + \cdots + u_n}{n}$$
 </ol>
 </li>
 <li>Montrer que $(u_n)$ admet une valeur d'adhérence $a$ si et seulement si
-$$\forall \varepsilon > 0,\ \forall N \in \mathbb{N},\ \exists n \geq N,\quad |u_n - a| \leq \varepsilon</li>
+$$\forall \varepsilon > 0,\ \forall N \in \mathbb{N},\ \exists n \geq N,\quad |u_n - a| \leq \varepsilon$$</li>
 <li>Suites de Cauchy : on dit que $(u_n)$ est une suite de Cauchy si elle vérifie :
 $$
 \forall \varepsilon > 0,\ \exists N \in \mathbb{N},\ \forall p \geq N,\ \forall q \geq N,\quad |u_p - u_q| \leq \varepsilon
