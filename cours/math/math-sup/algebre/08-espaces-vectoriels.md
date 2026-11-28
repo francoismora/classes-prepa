@@ -79,7 +79,7 @@ $(E, +)$ est un groupe ; $\cdot$ est une loi de composition externe de
 $\mathbb{K} \times E \to E$ (où $E = E_1 \times \dots \times E_n$) car les $E_i$ sont
 des $\mathbb{K}$-e.v. ; $1&#95;{\mathbb{K}} \cdot x = x$ ; et si $\lambda, \mu \in \mathbb{K}$
 et $x, y \in E$ : $\lambda \cdot (x + y) = \lambda \cdot x + \lambda \cdot y$,
-$(\lambda \mu) \cdot x = \lambda \cdot (\mu \cdot x)$, $\lambda \cdot (x+y) = \lambda \cdot (x + y)$.
+$(\lambda \mu) \cdot x = \lambda \cdot (\mu \cdot x)$, <span class="trnote" data-type="corrigé" data-page="002recto" data-note="3e vérification lue « (λ+μ)·x = λ·x + μ·x » sur le scan (et non une tautologie)">$(\lambda + \mu) \cdot x = \lambda \cdot x + \mu \cdot x$</span>.
 
 En particulier, si $E$ est un $\mathbb{K}$-corps, alors $E^n$ est aussi un $\mathbb{K}$-e.v. :
 $\mathbb{R}^2$, $\mathbb{C}^n$ sont des $\mathbb{R}$-e.v.
@@ -305,7 +305,7 @@ donc $\lambda x + y \in F$. De plus $0_E = 0 + \dots + 0 \in F$.
 
 **Problème.** Si $x \in F_1 + \dots + F_n$, $x = x_1 + \dots + x_n$ : unicité de $x$ ?
 
-Exemple : dans $\mathbb{C}$ (ou $\mathbb{H}$) considéré comme $\mathbb{R}$-e.v., avec
+Exemple : dans <span class="trnote" data-type="corrigé" data-page="004recto" data-note="le scan porte « dans ℂ » (j = e^{2iπ/3} ∈ ℂ), sans « (ou ℍ) »">$\mathbb{C}$</span> considéré comme $\mathbb{R}$-e.v., avec
 $F_1 = \mathbb{R}$, $F_2 = i\mathbb{R}$, $F_3 = j\mathbb{R}$ :
 $F_1 + F_2 + F_3 = &#92;&#123;a + ib + jc \mid (a, b, c) \in \mathbb{R}^3&#92;&#125;$ ; on n'a pas
 unicité de l'écriture :
@@ -515,7 +515,7 @@ des vecteurs de $A$.
 <div class="bloc demo" markdown="1">
 <span class="bloc-titre">Démonstration</span>
 
-Soit $F = \Big&#92;&#123; \sum&#95;{i \in I} \lambda_i x_i &#92;&#59;/&#92;&#59; (x_i)&#95;{i \in I} \in A^I,\ (\lambda_i)&#95;{i \in I} \in \mathbb{K}^{(I)} \Big&#92;&#125;$.
+Soit <span class="trnote" data-type="corrigé" data-page="006recto" data-note="séparateur lu « / » sur le scan">$F = \Big&#92;&#123; \sum&#95;{i \in I} \lambda_i x_i / (x_i)&#95;{i \in I} \in A^I,\ (\lambda_i)&#95;{i \in I} \in \mathbb{K}^{(I)} \Big&#92;&#125;$</span>.
 $F$ contient $A$ (pour $x \in A$, $x = 1 \cdot x$) ; $F$ est un s.e.v. de $E$ : soit
 $x \in F$, $x = \sum&#95;{i \in I} \lambda_i x_i$ avec $x_i \in A$ ; soit $y \in F$,
 $y = \sum&#95;{i \in I} \mu_i x_i$ ; pour tout $\lambda \in \mathbb{K}$ :
@@ -695,14 +695,14 @@ $\forall i \in I$, $\lambda_i = 0$ car $\mathcal{F}$ est libre.
 
 <span class="bloc-titre">Propriété</span>
 
-Toute sous-famille d'une famille **liée** est encore liée.
+Toute <span class="trnote" data-type="corrigé" data-page="008verso" data-note="« sur-famille » sur le scan (une sous-famille d'une famille liée peut être libre)">sur-famille</span> d'une famille **liée** est encore liée.
 
 </div>
 
 <div class="bloc demo" markdown="1">
 <span class="bloc-titre">Démonstration</span>
 
-Soit $\mathcal{F}'$ une sous-famille de $\mathcal{F}$, contenant au moins un vecteur
+Soit $\mathcal{F}'$ une <span class="trnote" data-type="corrigé" data-page="008verso" data-note="« sur-famille de 𝓕, elle contient au moins tous les vecteurs de 𝓕 » sur le scan">sur-famille</span> de $\mathcal{F}$, contenant au moins tous les vecteurs
 de $\mathcal{F}$. Si $\mathcal{F}$ est liée, il existe
 $(\lambda_i)&#95;{i \in I} \in \mathbb{K}^{(I)}$, non nulle, telle que
 $\sum&#95;{i \in I} \lambda_i x_i = 0_E$. Alors $\sum&#95;{i \in I'} \lambda_i x_i$ est aussi
@@ -838,7 +838,7 @@ $$x_i = \lambda_{i,1} y_1 + \lambda_{i,2} y_2 + \dots + \lambda_{i,n+1} y_{n+1},
 **1er cas** : $\forall 1 \leq i \leq n+2$, $\lambda&#95;{i, n+1} = 0$. Alors
 $x_1, \dots, x&#95;{n+1}$ sont C.L. de $y_1, \dots, y_n$ ; d'après $H_n$,
 $(x_1, \dots, x&#95;{n+1})$ est liée, et $(x_1, \dots, x&#95;{n+1}, x&#95;{n+2})$ est liée comme
-sous-famille de la précédente.
+<span class="trnote" data-type="corrigé" data-page="010recto" data-note="« sur-famille de la précédente » sur le scan">sur-famille</span> de la précédente.
 
 **2ème cas** : les $\lambda&#95;{i, n+1}$ sont non tous nuls ; quitte à renuméroter les
 lignes, on suppose $\lambda&#95;{n+2, n+1} \neq 0$. Posons
@@ -884,7 +884,7 @@ On a existence mais pas forcément unicité.
 
 <span class="bloc-titre">Exemple</span>
 
-$(1, i, j)$ est génératrice de $\mathbb{H}$ mais il n'y a pas unicité de l'écriture :
+$(1, i, j)$ est génératrice de <span class="trnote" data-type="corrigé" data-page="010verso" data-note="« génératrice de ℂ » sur le scan (j = e^{2iπ/3} ∈ ℂ)">$\mathbb{C}$</span> mais il n'y a pas unicité de l'écriture :
 $j = 0 \times 1 + 0 \times i + 1 \times j = -\frac{1}{2} \times 1 + \frac{\sqrt{3}}{2} \times i + 0 \times j$.
 
 </div>
@@ -951,7 +951,7 @@ selon $x_i$.
 <span class="bloc-titre">Propriété</span>
 
 Une famille **libre** est une base si et seulement si c'est une famille **libre
-maximale** (i.e. toute sous-famille stricte est liée).
+maximale** (i.e. toute <span class="trnote" data-type="corrigé" data-page="011recto" data-note="« toute sur-famille stricte est liée » sur le scan">sur-famille stricte</span> est liée).
 
 </div>
 
@@ -988,7 +988,7 @@ Si $\mathcal{F}$ est une base, $\mathcal{F}$ est génératrice. Soit $\mathcal{F
 une sous-famille stricte de $\mathcal{F}$ : $\mathcal{F}' = (x_i)&#95;{i \in J}$ et
 $\mathcal{F} = (x_i)&#95;{i \in I}$ avec $J \subsetneq I$. Soit $i \in I \setminus J$ non vide :
 $x_i \in E$ donc il est C.L. de $(x_j)&#95;{j \in J}$ ; $(\mathcal{F}', x_i)$ est liée ;
-$\mathcal{F}$ est liée comme sous-famille de $(\mathcal{F}', x_i)$ : impossible car
+$\mathcal{F}$ est liée comme <span class="trnote" data-type="corrigé" data-page="011verso" data-note="« 𝓕 est liée comme sur-famille de (𝓕′, xᵢ) » sur le scan">sur-famille</span> de $(\mathcal{F}', x_i)$ : impossible car
 $\mathcal{F}$ est une base. Donc $\mathcal{F}'$ n'est pas génératrice et $\mathcal{F}$
 est génératrice minimale.
 
@@ -1019,7 +1019,7 @@ libre, c'est donc une base.
   $(\lambda_i)&#95;{i \in I} \in \mathbb{K}^{(I)}$ non nulle telle que
   $\sum&#95;{i \in I} \lambda_i x_i = 0$ ($x_i \in \mathcal{F}$, $\lambda_i \neq 0$) ;
   il existe $u \in \mathcal{F}$ tel que $u = \sum&#95;{i \in I} \lambda_i x_i$ ;
-  c'est une sous-famille d'une famille liée.
+  c'est une <span class="trnote" data-type="corrigé" data-page="012recto" data-note="« sur-famille d'une famille liée » sur le scan">sur-famille</span> d'une famille liée.
 - Pour montrer qu'une famille est une **base** : famille libre maximale ;
   famille génératrice minimale.
 
@@ -1181,7 +1181,7 @@ $x' = u(x)$ avec $x \in H$ ; $y' = u(y)$ avec $y \in H$. Alors
 
 $$\lambda x' + y' = \lambda u(x) + u(y) = u(\lambda x + y)$$
 
-car $u$ est linéaire, et $\lambda x + y \in u(H)$ car $H$ est un s.e.v.
+car $u$ est linéaire, et <span class="trnote" data-type="corrigé" data-page="014recto" data-note="« λx+y ∈ H » sur le scan (c'est u(λx+y) qui appartient à u(H))">$\lambda x + y \in H$</span> car $H$ est un s.e.v.
 
 </div>
 
@@ -2295,7 +2295,7 @@ Cherchons un élément de $A$, suite constante : $(u_n) = (u)&#95;n \in A$ ssi $
 - **2ème cas** : $c \neq 0$ et $a + b \neq 1$ : la suite constante $\big(\frac{c}{1-a-b}\big)&#95;n \in A$ ; $A = \big(\frac{c}{1-a-b}\big)&#95;n + V$.
 - **3ème cas** : $a + b = 1$, $c \neq 0$. Cherchons une solution de la forme $(xn)&#95;n$ : $(n+2)x = a(n+1)x + bnx + c \iff x\big(n + 2 - a(n+1) - bn\big) = c \iff x(2 - a) = c$ (car $a + b = 1$).
   - si $2 \neq a$ : $x = \frac{c}{2-a}$, $(nx)&#95;n \in A$ ; $A = \big(\frac{c}{2-a} n\big)&#95;n + V$ ;
-  - si $2 = a$, $b = -1$ : cherchons $x$ tel que $(xn^2)&#95;n \in A$ : $(n+2)^2 x = a(n+1)^2 x - n^2 x + c \iff 2nx = c \iff x = \frac{c}{2}$. Alors $A = \big(\frac{c}{2} n^2\big)&#95;n + V$ ($a = 2$, $b = -1$, $c \neq 0$).
+  - si $2 = a$, $b = -1$ : cherchons $x$ tel que $(xn^2)&#95;n \in A$ : <span class="trnote" data-type="corrigé" data-page="026recto" data-note="(n+2)² − 2(n+1)² + n² = 2 : le scan porte « 2x = c », pas « 2nx = c »">$(n+2)^2 x = a(n+1)^2 x - n^2 x + c \iff 2x = c \iff x = \frac{c}{2}$</span>. Alors $A = \big(\frac{c}{2} n^2\big)&#95;n + V$ ($a = 2$, $b = -1$, $c \neq 0$).
 
 </div>
 

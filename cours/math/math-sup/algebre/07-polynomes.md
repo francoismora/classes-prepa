@@ -435,7 +435,7 @@ La relation $\mid$ est réflexive, transitive, mais **non antisymétrique** : si
 
 <span class="bloc-titre">Démonstration</span>
 
-Si $A \mid B$ et $B \mid A$ : $A = PQ$ et $B = QR$. Si $A \neq 0$, $\mathbb{K}[X]$ étant intègre, on obtient $QR = 1$ : $Q$ et $R$ sont inversibles dans $\mathbb{K}[X]$, donc $Q = \alpha$ avec $\alpha \in \mathbb{K}^&#42;$, et $B = \alpha A$. Si $A = 0$, alors $B = 0$ et $B = \lambda A$ convient.
+Si $A \mid B$ et $B \mid A$ : <span class="trnote" data-type="incertain" data-page="007recto" data-note="lettres telles quelles dans le manuscrit ; la démo se bouclerait plutôt avec « B = QA et A = RB »">$A = PQ$ et $B = QR$</span>. Si $A \neq 0$, $\mathbb{K}[X]$ étant intègre, on obtient $QR = 1$ : $Q$ et $R$ sont inversibles dans $\mathbb{K}[X]$, donc $Q = \alpha$ avec $\alpha \in \mathbb{K}^&#42;$, et $B = \alpha A$. Si $A = 0$, alors $B = 0$ et $B = \lambda A$ convient.
 
 </div>
 
@@ -524,7 +524,7 @@ donc $D' \mid D$ : $D$ est bien un plus grand diviseur commun.
 
 Les règles de calcul sont les mêmes que sur $\mathbb{Z}$ :
 
-- les $P_i$ non tous nuls ;
+- <span class="trnote" data-type="corrigé" data-page="008recto" data-note="le scan porte « Pi 2 à 2 distincts, non nuls »">les $P_i$ deux à deux distincts, non nuls</span> ;
 - « commutative » ;
 - « associative ».
 
@@ -930,7 +930,7 @@ $P = \displaystyle\sum&#95;{k=0}^{n} a_k X^k$.
 
 <span class="bloc-titre">Exemple</span>
 
-$P = X^2 + X + 1$ : $\widetilde{P}(1) = 0$.
+$P = X^2 + X + 1$ : <span class="trnote" data-type="corrigé" data-page="013recto" data-note="le scan porte « P̃(j) = 0 » (car j²+j+1 = 0), lu à tort « 1 »">$\widetilde{P}(j) = 0$</span>.
 
 </div>
 
@@ -1084,7 +1084,7 @@ groupes de $(K[X], +)$ dans $(\mathcal{P}, +)$. On a
 $\operatorname{Ker}\varphi = \varphi^{-1}(&#92;&#123;\widetilde{0}&#92;&#125;)$ ; il faut montrer
 que $\operatorname{Ker}\varphi = &#92;&#123;0&#95;{K[X]}&#92;&#125;$. Soit $P \in \operatorname{Ker}\varphi$ :
 $\forall x \in K$, $\widetilde{P}(x) = 0$, donc tout $x$ de $K$ est racine de
-$P$ : $P$ admet une infinité de racines, or $P = 0$ (car si $\deg P = n \neq 0$,
+$P$ : $P$ admet une infinité de racines, or $P = 0$ (car si <span class="trnote" data-type="corrigé" data-page="014verso" data-note="le scan porte « n ≥ 0 », lu à tort « n ≠ 0 »">$\deg P = n \geq 0$</span>,
 $P$ admet au plus $n$ racines). Donc $\operatorname{Ker}\varphi = &#92;&#123;0&#95;{K[X]}&#92;&#125;$ :
 $\varphi$ est injective.
 
@@ -1301,7 +1301,7 @@ $$P^{(k)}(X) = \sum_{n=0}^{\infty} (n+k)(n+k-1)\cdots(n+1)\,a_{n+k}\,X^n$$
 
 <span class="bloc-titre">Théorème (formule de Taylor)</span>
 
-Soit $P \in K[X]$ avec $\deg P = n \neq 0$. On suppose que
+Soit $P \in K[X]$ avec <span class="trnote" data-type="corrigé" data-page="017recto" data-note="le scan porte « deg P = n ≥ 0 », lu à tort « n ≠ 0 »">$\deg P = n \geq 0$</span>. On suppose que
 $\mathrm{car}&#92;&#44;K = 0$. Alors, pour tout $a \in K$ :
 
 $$P(X) = \widetilde{P}(a) + \widetilde{P'}(a)(X-a) + \dots + \frac{\widetilde{P^{(n)}}(a)}{n!}(X-a)^n$$

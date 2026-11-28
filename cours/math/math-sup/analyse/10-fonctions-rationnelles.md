@@ -183,12 +183,13 @@ associe la fonction rationnelle $\varphi$ ci-dessus, est une **bijection**.
 
 <span class="bloc-titre">Démonstration</span>
 
-Si $F = G$ dans $\mathbb{K}(X)$, avec $\dfrac{A}{B}$ et $\dfrac{C}{D}$ des
-représentants irréductibles, alors $AD = BC$ ; posons $H = CB - AD$... on a
-$AD = BC$ donc $C B - A D = 0$... : le polynôme $CB - AD$ admet une infinité
-de racines (tout $x$ qui n'est pôle ni de $F$ ni de $G$), donc il est nul, d'où
-$\dfrac{A(x)}{B(x)} = \dfrac{C(x)}{D(x)}$ partout où c'est défini : les deux
-fonctions rationnelles sont égales.
+Si les fonctions rationnelles associées à $F$ et à $G$ sont égales, avec
+$\dfrac{A}{B}$ et $\dfrac{C}{D}$ des représentants irréductibles de $F$ et
+de $G$, alors pour tout $x$ hors des pôles de $F$ et de $G$,
+<span class="trnote" data-type="corrigé" data-page="003" data-note="Démo du scan 003 : on part de l'égalité des fonctions rationnelles (F̄ = G̃) et on remonte à F = G (injectivité) ; la version transcrite partait de F = G, donc ne prouvait pas l'énoncé. Scan : ∀x ∈ K\(P_F ∪ P_G), C(x)/D(x) = A(x)/B(x) ⇔ CB(x) = AD(x) ; CB−AD admet une infinité de racines, donc AD = BC, d'où F = G.">$\dfrac{A(x)}{B(x)} = \dfrac{C(x)}{D(x)}$, donc $CB(x) - AD(x) = 0$</span> :
+le polynôme $CB - AD$ admet une infinité de racines, donc il est nul, d'où
+$AD = BC$ et $F = G$ dans $\mathbb{K}(X)$ : l'application est injective,
+donc bijective.
 
 </div>
 
@@ -210,9 +211,10 @@ $E$ est appelé **partie entière** de $F$.
 
 <span class="bloc-titre">Démonstration</span>
 
-**Unicité** : si $E, E'$ conviennent, $\deg(E - E') = \deg((F-E') - (F-E)) < 0$,
-donc $E - E'$ est constant ; mais un polynôme constant de degré $< 0$ est nul,
-donc $E = E'$.
+**Unicité** : si $E, E'$ conviennent, $E - E' = (F - E') - (F - E)$ est un
+polynôme de $\mathbb{K}[X]$ de degré $< 0$ ; or un polynôme non nul de
+$\mathbb{K}[X]$ est de degré $\geq 0$, donc
+<span class="trnote" data-type="corrigé" data-page="004" data-note="Démo du scan 004 : si E ≠ E′, alors E−E′ ∈ K[X] non nul donc deg(E−E′) ≥ 0, ce qui contredit deg(E−E′) < 0 ; la version transcrite disait « E−E′ est constant », faux (un polynôme non nul de degré < 0 n'existe pas).">$E - E' = 0$, c'est-à-dire $E = E'$</span>.
 
 **Existence** : écrire $F = \dfrac{A}{B}$ et faire la division euclidienne de $A$
 par $B$ : $A = B E + R$ avec $\deg R < \deg B$. Alors
@@ -379,13 +381,14 @@ $$\frac{X^3}{(X-1)(X-2)(X+1)}
 
 **b) Pôle multiple d'ordre $p \geq 2$.** Soit $B = (X-a)^p&#92;&#44; C$ avec
 $C(a) \neq 0$. On pose $y = X - a$ et on effectue la **division suivant les
-puissances croissantes à l'ordre $p-1$** de $A(Y + a)$ par $C(Y + a)$ :
+puissances croissantes à l'ordre $p-1$**
+<span class="trnote" data-type="corrigé" data-page="008" data-note="Scan 008 : A(Y+a) = Q(Y+a)·C(Y+a) + y^p R (le facteur C(Y+a) manquait dans la formule transcrite) et F(X) = Q(X−a)/(X−a)^p + R(X−a)/C(X) (et non R(X)/C(X)).">de $A(Y + a)$ par $C(Y + a)$</span> :
 
-$$A(Y+a) = Q(Y+a) + y^p R, \qquad \deg Q \leq p-1$$
+$$A(Y+a) = Q(Y+a)\\,C(Y+a) + y^p R, \qquad \deg Q \leq p-1$$
 
 Alors
 
-$$F = \frac{Q(X-a)}{(X-a)^p} + \frac{R(X)}{C(X)}$$
+$$F = \frac{Q(X-a)}{(X-a)^p} + \frac{R(X-a)}{C(X)}$$
 
 et la **partie polaire relative à $a$** est
 $\dfrac{Q(X-a)}{(X-a)^p} = \displaystyle\sum&#95;{j=0}^{p-1} \frac{q_j}{(X-a)^{p-j}}$.
@@ -394,10 +397,11 @@ $\dfrac{Q(X-a)}{(X-a)^p} = \displaystyle\sum&#95;{j=0}^{p-1} \frac{q_j}{(X-a)^{p
 
 <span class="bloc-titre">Exemple</span>
 
-Avec $F = \dfrac{X^3}{(X-1)^3 (X+1)}$ et $y = X-1$ :
+Avec <span class="trnote" data-type="corrigé" data-page="008" data-note="Exemple des scans 008-009 : F = X³/((X−1)³(X²+1)) (et non (X+1)) ; division suivant les puissances croissantes de (Y+1)³ par 1+(Y+1)² = Y²+2Y+2, quotient Q = 1/2 + Y + Y²/4, d'où partie polaire 1/(2(X−1)³) + 1/(X−1)² + 1/(4(X−1)) ; pôles simples ±i, avec α = i³/((i−1)³·2i) et β = ᾱ (scan 009).">$F = \dfrac{X^3}{(X-1)^3 (X^2+1)}$</span> et $y = X-1$ :
 
-$$\frac{X^3}{(X-1)^3(X+1)}
-= \frac{1/2}{(X-1)^3} + \frac{5/4}{(X-1)^2} + \frac{7/8}{X-1} + \frac{1/8}{X+1}$$
+$$\frac{X^3}{(X-1)^3(X^2+1)}
+= \frac{1/2}{(X-1)^3} + \frac{1}{(X-1)^2} + \frac{1/4}{X-1} + \frac{\alpha}{X-i} + \frac{\beta}{X+i},
+\qquad \alpha = \frac{i^3}{(i-1)^3\\,2i},\ \beta = \bar\alpha$$
 
 </div>
 

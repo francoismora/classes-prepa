@@ -173,7 +173,7 @@ $$
 
 - Si $f$ admet un DL d'ordre $n$ en $a$, alors $g(x) = f(x+a)$ admet un DL d'ordre $n$ en $0$
   (et réciproquement).
-- Si $f$ est définie sur $]-a, a[$ et admet un DL en $0$ d'ordre $n$, alors :
+- <span class="trnote" data-type="corrigé" data-page="004" data-note="Scan 004 : f définie sur [-a,a] (crochets fermés)">Si $f$ est définie sur $[-a, a]$ et admet un DL en $0$ d'ordre $n$, alors :</span>
   $f$ paire $\Rightarrow$ $P$ pair ; $f$ impaire $\Rightarrow$ $P$ impair.
 
 </div>
@@ -249,7 +249,7 @@ e^x &= 1 + x + \frac{x^2}{2!} + \frac{x^3}{3!} + \dots + \frac{x^n}{n!} + \mathr
 \end{aligned}
 $$
 
-avec $\left(\dfrac{1}{1+x}\right)^{(n)} = \dfrac{(-1)^n&#92;&#44; n!}{(1+x)^{n+1}}$.
+<span class="trnote" data-type="corrigé" data-page="005" data-note="Scan 005 écrit (-1)^n x^n/n! sur la ligne de (1+x)^-1 : le n! est parasite (1/(1+x) = somme des (-1)^k x^k), la ligne du DL ci-dessus est correcte">avec $\left(\dfrac{1}{1+x}\right)^{(n)} = \dfrac{(-1)^n&#92;&#44; n!}{(1+x)^{n+1}}$.</span>
 
 </div>
 
@@ -503,7 +503,7 @@ de partie régulière $P'$.
 <span class="bloc-titre">Exemple</span>
 
 $\dfrac{1}{(1+x)^2} = \left(-\dfrac{1}{1+x}\right)'$. Comme
-$f(x) = -\dfrac{1}{1+x} = -1 + x - x^2 + \dots + (-1)^n x^n + \mathrm{o}(x^n)$, on en déduit
+<span class="trnote" data-type="corrigé" data-page="011" data-note="Scan 011 écrit (-1)^n x^n, mais sa propre conclusion (-1)^{n+1} n x^{n-1} et le DL de 1/(1+x)^2 = somme des (-1)^k (k+1) x^k imposent (-1)^{n+1} x^n">$f(x) = -\dfrac{1}{1+x} = -1 + x - x^2 + \dots + (-1)^{n+1} x^n + \mathrm{o}(x^n)$</span>, on en déduit
 
 $$
 \frac{1}{(1+x)^2} = 1 - 2x + \dots + (-1)^{n+1} n\, x^{n-1} + \mathrm{o}(x^{n-1})
@@ -521,7 +521,7 @@ $$
 
 $$\lim_{x\to 0} \frac{\ln(1+x) - x + \frac{x^2}{2}}{x^3}$$
 
-On a $\ln(1+x) = x - \dfrac{x^2}{2} + \dfrac{x^3}{3} + \mathrm{o}(x^3)$, donc
+<span class="trnote" data-type="corrigé" data-page="011" data-note="Scan 011 écrit ln(1+x) = 1+x-x^2/2+x^3/3+o(x^3) : le terme constant 1 est parasite (ln(1+0)=0), il est retiré ici">On a $\ln(1+x) = x - \dfrac{x^2}{2} + \dfrac{x^3}{3} + \mathrm{o}(x^3)$</span>, donc
 $\ln(1+x) - x + \dfrac{x^2}{2} \sim \dfrac{x^3}{3}$ et la limite vaut $\boxed{\dfrac{1}{3}}$.
 
 </div>
@@ -530,7 +530,7 @@ $\ln(1+x) - x + \dfrac{x^2}{2} \sim \dfrac{x^3}{3}$ et la limite vaut $\boxed{\d
 
 <span class="bloc-titre">Technique</span>
 
-On utilise, pour $x \to a$, $x \neq a$ :
+<span class="trnote" data-type="corrigé" data-page="012" data-note="Scan 012 : la formule est écrite en 0 (On utilise x≠0, puissances de x), pas en a">On utilise, pour $x \to 0$, $x \neq 0$ :</span>
 
 $$
 f(x) = a_0 + a_1 x + a_2 x^2 + \dots + a_{p-1}x^{p-1} + a_p x^p + \mathrm{o}(x^p)
@@ -658,19 +658,19 @@ alors :
 
 <div class="bloc exemple" markdown="1">
 
-<span class="bloc-titre">Exemple — $f(x) = \dfrac{3x^2+1}{x-1}$ en $\pm\infty$</span>
+<span class="bloc-titre"><span class="trnote" data-type="corrigé" data-page="016" data-note="Scan 016 : f(x) = (2x^2+1)/(x-1) et non (3x^2+1)/(x-1)">Exemple — $f(x) = \dfrac{2x^2+1}{x-1}$ en $\pm\infty$</span></span>
 
 Avec $y = \dfrac{1}{x}$ :
 
-$$
-f(x) = g(y) = \frac{\frac{3}{y^2}+1}{\frac{1}{y}-1} = \frac{3+y^2}{y(1-y)} = \frac{1}{y}\big(3 + 3y + 4y^2 + \mathrm{o}(y^2)\big)
-$$
+<span class="trnote" data-type="corrigé" data-page="016" data-note="Scan 016 : (2+y^2)/(y(1-y)) = (1/y)(2+2y+3y^2+o(y^2)), coefficients 2, 2, 3 et non 3, 3, 4">$$
+f(x) = g(y) = \frac{\frac{2}{y^2}+1}{\frac{1}{y}-1} = \frac{2+y^2}{y(1-y)} = \frac{1}{y}\big(2 + 2y + 3y^2 + \mathrm{o}(y^2)\big)
+$$</span>
 
-donc $f(x) = x\left(3 + \dfrac{3}{x} + \dfrac{4}{x^2} + \mathrm{o}&#92;&#33;\left(\dfrac{1}{x^2}\right)\right)
-= 3x + 3 + \dfrac{4}{x} + \mathrm{o}&#92;&#33;\left(\dfrac{1}{x}\right)$.
+donc <span class="trnote" data-type="corrigé" data-page="016" data-note="Scan 016 : f(x) = 2x+2+3/x+o(1/x), asymptote (D) : y = 2x+2, a2 = 3">$f(x) = x\left(2 + \dfrac{2}{x} + \dfrac{3}{x^2} + \mathrm{o}&#92;&#33;\left(\dfrac{1}{x^2}\right)\right)
+= 2x + 2 + \dfrac{3}{x} + \mathrm{o}&#92;&#33;\left(\dfrac{1}{x}\right)$.
 
-$f$ admet donc pour asymptote la droite $(D) : y = 3x + 3$ ; en $+\infty$, $\Gamma$ est
-au-dessus de $(D)$ (signe de $a_2 = 4 > 0$), et en $-\infty$ au-dessous.
+$f$ admet donc pour asymptote la droite $(D) : y = 2x + 2$ ; en $+\infty$, $\Gamma$ est
+au-dessus de $(D)$ (signe de $a_2 = 3 > 0$), et en $-\infty$ au-dessous.</span>
 
 </div>
 
@@ -734,7 +734,7 @@ au-dessus de $(D)$ (signe de $a_2 = 4 > 0$), et en $-\infty$ au-dessous.
 </ol>
 </li>
 <li>Prouver que $\tan x - x$ admet une unique racine $x_n$ dans l'intervalle
-$\left]\dfrac{\pi}{2} + k\pi,\ \dfrac{\pi}{2} + (k+1)\pi\right[$. Trouver un développement
+<span class="trnote" data-type="corrigé" data-page="018" data-note="Scan 018 : intervalle ]-π/2+kπ, π/2+kπ[ (et non ]π/2+kπ, π/2+(k+1)π[)">$\left]-\dfrac{\pi}{2} + k\pi,\ \dfrac{\pi}{2} + k\pi\right[$.</span> Trouver un développement
 asymptotique de $x_n$ quand $n \to +\infty$ (on donnera une précision en $1/n^4$).
 </li>
 </ol>

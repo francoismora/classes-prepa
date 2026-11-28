@@ -75,7 +75,7 @@ On note $A = \mathrm{Mat}&#95;{\mathcal{e},\mathcal{f}}(u)$.
 
 $\mathbb{R}&#95;n[X] \to \mathbb{R}&#95;n[X]$, $P \mapsto P'$, avec $\mathcal{e} = (1, X, \dots, X^n)$ et $\mathcal{f} = (1, X, \dots, X^n)$ :
 
-$$A = \mathrm{Mat}_{\mathcal{e},\mathcal{f}}(u) = \mathrm{diag}(0, 1, 2, \dots, n)$$
+$$A = \mathrm{Mat}_{\mathcal{e},\mathcal{f}}(u) =$$ <span class="trnote" data-type="corrigé" data-page="001recto" data-note="« = diag(0,1,2,…,n) » supprimé : absent du scan 001recto, la matrice de u est directement la matrice bidiagonale suivante">(matrice bidiagonale suivante)</span>
 
 $$A = \begin{pmatrix}
 0 & 1 & & & 0 \\
@@ -311,7 +311,7 @@ $${}^t({}^t A) = A, \qquad {}^t(AB) = {}^t B\, {}^t A$$
 
 <span class="bloc-titre">Démonstration</span>
 
-$AB$ a pour terme général $c&#95;{ij} = \sum&#95;{k=1}^{n} a&#95;{ik} b&#95;{kj}$ ; ${}^t(AB)$ a pour terme général $(c&#95;{ji})&#95;{1 \leq i \leq q,\ 1 \leq j \leq n}$ et $c&#95;{ji} = \sum_k a&#95;{jk} b&#95;{ki}$. Si $D = {}^t(AB)$, on a $d&#95;{ji} = c&#95;{ji}$. Par ailleurs ${}^t B$ a pour terme général $(b&#95;{kj})$ et ${}^t A$ a pour terme général $(a&#95;{ij})$, donc le terme général $e&#95;{ij}$ de ${}^t B&#92;&#44; {}^t A$ vaut
+$AB$ a pour terme général $c&#95;{ij} = \sum&#95;{k=1}^{n} a&#95;{ik} b&#95;{kj}$ ; ${}^t(AB)$ a pour terme général <span class="trnote" data-type="corrigé" data-page="003verso" data-note="bornes corrigées d'après le scan : ^t(AB) est de type (p,q), donc (c_ji) avec 1 ≤ j ≤ p et 1 ≤ i ≤ q">$(c&#95;{ji})&#95;{1 \leq j \leq p,\ 1 \leq i \leq q}$</span> et $c&#95;{ji} = \sum_k a&#95;{jk} b&#95;{ki}$. Si $D = {}^t(AB)$, on a <span class="trnote" data-type="corrigé" data-page="003verso" data-note="indice corrigé : le scan écrit c_ji = … = d_ij, soit d_ij = c_ji (la fin de la démo exige e_ij = d_ij)">$d&#95;{ij} = c&#95;{ji}$</span>. Par ailleurs ${}^t B$ a pour terme général $(b&#95;{kj})$ et ${}^t A$ a pour terme général $(a&#95;{ij})$, donc le terme général $e&#95;{ij}$ de ${}^t B&#92;&#44; {}^t A$ vaut
 
 $$e_{ij} = \sum_{k=1}^{n} ({}^t B)_{ik} ({}^t A)_{kj} = \sum_{k=1}^{n} b_{ki} a_{jk} = d_{ij}$$
 
@@ -532,9 +532,9 @@ $$\mathcal{M}_n(\mathbb{K}) = \mathrm{Ker}(t - \mathrm{Id}) \oplus \mathrm{Ker}(
 
 Or $A \in \mathrm{Ker}(t - \mathrm{Id}) \Leftrightarrow {}^t A - A = 0 \Leftrightarrow {}^t A = A \Leftrightarrow A \in \mathcal{S}&#95;n(\mathbb{K})$, et $\mathcal{A}&#95;n(\mathbb{K}) = \mathrm{Ker}(t + \mathrm{Id})$ : ce sont deux sous-espaces supplémentaires de $\mathcal{M}&#95;n(\mathbb{K})$.
 
-$$\dim \mathcal{A}_n(\mathbb{K}) = \frac{n(n-1)}{2}, \qquad \text{base de } \mathcal{A}_n(\mathbb{K}) : (E_{ij} - E_{ji})_{i > j}$$
+<span class="trnote" data-type="corrigé" data-page="005recto" data-note="condition corrigée : le scan porte (E_ij − E_ji) avec la condition j supérieur à i">$$\dim \mathcal{A}_n(\mathbb{K}) = \frac{n(n-1)}{2}, \qquad \text{base de } \mathcal{A}_n(\mathbb{K}) : (E_{ij} - E_{ji})_{j > i}$$</span>
 
-$$\dim \mathcal{S}_n(\mathbb{K}) = n^2 - \frac{n(n-1)}{2} = \frac{n(n+1)}{2}, \qquad \text{base de } \mathcal{S}_n(\mathbb{K}) : (E_{ii})_i,\ (E_{ij} + E_{ji})_{i < j}$$
+<span class="trnote" data-type="inferé" data-page="005recto" data-note="la base de S_n(K) n'est pas écrite explicitement sur le scan ; elle est déduite du décompte et de la base de A_n(K)">$$\dim \mathcal{S}_n(\mathbb{K}) = n^2 - \frac{n(n-1)}{2} = \frac{n(n+1)}{2}, \qquad \text{base de } \mathcal{S}_n(\mathbb{K}) : (E_{ii})_i,\ (E_{ij} + E_{ji})_{i < j}$$</span>
 
 </div>
 
@@ -804,9 +804,9 @@ On considère $A$ comme la matrice d'un endomorphisme $u$ de $E$ (par exemple $\
 
 <span class="bloc-titre">Exemple</span>
 
-$$A = \begin{pmatrix} 1 & 1 & 1 \\ 2 & 2 & 4 \\ 3 & 4 & 6 \end{pmatrix}$$
+<span class="trnote" data-type="corrigé" data-page="007verso" data-note="coefficient corrigé : le scan porte 1 1 2 en première ligne (et non 1 1 1) ; ainsi v_3 = 2 v_1 et A est bien non inversible">$$A = \begin{pmatrix} 1 & 1 & 2 \\ 2 & 2 & 4 \\ 3 & 4 & 6 \end{pmatrix}$$</span>
 
-deux des vecteurs colonnes sont colinéaires, donc $\dim \mathrm{Vect}(v_1, v_2, v_3) \leq 2$ et $A$ n'est pas inversible.
+<span class="trnote" data-type="corrigé" data-page="007verso" data-note="le scan précise quelles colonnes : v_1 et v_3">les vecteurs colonnes $v_1$ et $v_3$ sont colinéaires</span>, donc $\dim \mathrm{Vect}(v_1, v_2, v_3) \leq 2$ et $A$ n'est pas inversible.
 
 </div>
 
@@ -873,7 +873,7 @@ Soit $A \in \mathcal{M}&#95;{n,p}(\mathbb{K})$, considérée comme la matrice de
 - **$L_i \leftarrow L_i + \alpha L_j$** : $\mathcal{e}'' = (e_1, \dots, e&#95;{i-1}, e_i + \alpha e_j, e&#95;{i+1}, \dots, e_n)$ est encore une base de $E$ ; les coordonnées des $v_k$ dans $\mathcal{e}''$ donnent la matrice $A''$ obtenue à partir de $A$ en remplaçant $L_i$ par $L_i + \alpha L_j$ ; donc $\mathrm{rg}(A'') = \mathrm{rg}(A)$.
 - **$L_i \leftarrow \alpha L_i$** ($\alpha \neq 0$) : $\mathcal{e}''' = (e_1, \dots, \alpha e_i, \dots, e_n)$ est une base ; la matrice $A'''$ obtenue en remplaçant $L_i$ par $\alpha L_i$ vérifie $\mathrm{rg}(A''') = \mathrm{rg}(A)$.
 
-Pour les **colonnes** : soit $B'$ la matrice obtenue à partir de $A$ en échangeant $C_i$ et $C_j$ ; c'est la matrice des vecteurs $(v_1, \dots, v_j, \dots, v_i, \dots, v_p)$, qui engendrent le même sous-espace, donc $\mathrm{rg}(B') = \mathrm{rg}(A)$ ; de même $B''$ obtenue par $C_i \leftarrow C_i + \alpha C_j$ est la matrice de $(v_1, \dots, v_i + \alpha v_j, \dots, v_p)$ et $B'''$ obtenue par $C_i \leftarrow \alpha C_j$ ($\alpha \neq 0$) est celle de $(v_1, \dots, \alpha v_i, \dots, v_p)$ : même $\mathrm{Vect}$, donc même rang.
+Pour les **colonnes** : soit $B'$ la matrice obtenue à partir de $A$ en échangeant $C_i$ et $C_j$ ; c'est la matrice des vecteurs $(v_1, \dots, v_j, \dots, v_i, \dots, v_p)$, qui engendrent le même sous-espace, donc $\mathrm{rg}(B') = \mathrm{rg}(A)$ ; de même $B''$ obtenue par $C_i \leftarrow C_i + \alpha C_j$ est la matrice de $(v_1, \dots, v_i + \alpha v_j, \dots, v_p)$ et $B'''$ obtenue par <span class="trnote" data-type="corrigé" data-page="008verso" data-note="indice corrigé : l'opération est C_i ← α C_i (scan : « C_i et α C_i »), qui donne le vecteur α v_i">$C_i \leftarrow \alpha C_i$</span> ($\alpha \neq 0$) est celle de $(v_1, \dots, \alpha v_i, \dots, v_p)$ : même $\mathrm{Vect}$, donc même rang.
 
 </div>
 
@@ -955,7 +955,7 @@ a_{11} & \cdots & a_{1p} \\
 0 & \cdots & 0 & 0 & \cdots & 0
 \end{pmatrix}, \qquad (a_{11}, b_{22}, \dots, u_{rr}) \in (\mathbb{K}^*)^r$$
 
-Dans les deux derniers cas, c'est une matrice triangulaire d'ordre $r$ avec des coefficients diagonaux non nuls, donc inversible ; donc $r$ est l'ordre maximum des sous-matrices inversibles de $A$ ; donc $\mathrm{rg}(A) = r$. Dans le premier cas, $(v_1, \dots, v_r)$ est libre (proposition 2) et les $v_i$ sont des vecteurs de $\mathrm{Vect}(e_1, \dots, e_n)$, donc $\mathrm{rg}(v_1, \dots, v_p) \leq r$ ; d'où $\mathrm{rg}(A) = \mathrm{rg}(v_1, \dots, v_p) = r$.
+Dans les deux derniers cas, c'est une matrice triangulaire d'ordre $r$ avec des coefficients diagonaux non nuls, donc inversible ; donc $r$ est l'ordre maximum des sous-matrices inversibles de $A$ ; donc $\mathrm{rg}(A) = r$. Dans le premier cas, <span class="trnote" data-type="corrigé" data-page="010verso" data-note="le scan porte Vect(e_1,…,e_r) (et non e_n) et précise rg(v_1,…,v_p) ≥ r puisque (v_1,…,v_r) est libre">$(v_1, \dots, v_r)$ est libre (proposition 2), donc $\mathrm{rg}(v_1, \dots, v_p) \geq r$, et les $v_i$ sont des vecteurs de $\mathrm{Vect}(e_1, \dots, e_r)$, donc $\mathrm{rg}(v_1, \dots, v_p) \leq r$</span> ; d'où $\mathrm{rg}(A) = \mathrm{rg}(v_1, \dots, v_p) = r$.
 
 <div class="bloc exemple" markdown="1">
 

@@ -20,3 +20,7 @@ layout: default
   </header>
   {{ content }}
 </article>
+{% if content contains 'trnote' %}
+<!-- Annotations de transcription présentes : bouton d'affichage (masquées par défaut). -->
+<script src="{{ site.baseurl }}/assets/js/annotations.js" defer></script>
+{% endif %}

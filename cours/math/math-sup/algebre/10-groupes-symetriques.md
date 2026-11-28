@@ -124,7 +124,7 @@ Toute permutation s'écrit comme le **produit de cycles à support disjoint**.
 
 <div class="bloc theoreme" markdown="1">
 
-<span class="bloc-titre">Théorème 2</span>
+<span class="bloc-titre"><span class="trnote" data-type="corrigé" data-page="003" data-note="le scan 003 porte « Théorème 1 » (seul théorème numéroté de la partie I)">Théorème 1</span></span>
 
 Toute permutation $\sigma$ s'écrit comme **produit de transpositions**.
 
@@ -196,7 +196,7 @@ Il suffit de montrer que $\varepsilon(\sigma \circ \tau) = \varepsilon(\sigma)&#
 
 Dans les deux cas, $\varepsilon(\sigma \circ t) = -\varepsilon(\sigma) = \varepsilon(\sigma)&#92;&#44;\varepsilon(t)$.
 
-Soit maintenant $\sigma \in \mathfrak{S}&#95;n$ quelconque ; d'après le théorème 2, $\sigma = t_1 \circ \dots \circ t_r$, d'où
+Soit maintenant $\sigma \in \mathfrak{S}&#95;n$ quelconque ; d'après le <span class="trnote" data-type="corrigé" data-page="004" data-note="la décomposition en transpositions est le « Théorème 1 » (scan 003)">théorème 1</span>, $\sigma = t_1 \circ \dots \circ t_r$, d'où
 
 $$\varepsilon(t_1 \circ \dots \circ t_r) = \varepsilon(t_1) \cdots \varepsilon(t_r) = (-1)^r$$
 
@@ -252,7 +252,7 @@ est linéaire.
 
 <span class="bloc-titre">Exemple</span>
 
-$E_1 = E_2 = F = \mathbb{R}$ : $(f,g) \mapsto \int_0^1 f(t)&#92;&#44; g(t)&#92;&#44; \mathrm{d}t$ est $2$-linéaire (on dit aussi **bilinéaire**).
+<span class="trnote" data-type="corrigé" data-page="005" data-note="le scan 005 indique E₁ = E₂ = C([0,1]) (fonctions continues sur [0,1]) et F = ℝ">$E_1 = E_2 = \mathcal{C}([0,1])$, $F = \mathbb{R}$</span> : <span class="trnote" data-type="corrigé" data-page="005" data-note="intégrale du produit f(t)g(t)dt, sans virgules séparatrices">$(f,g) \mapsto \int_0^1 f(t)g(t)&#92;&#44;\mathrm{d}t$</span> est $2$-linéaire (on dit aussi **bilinéaire**).
 
 </div>
 

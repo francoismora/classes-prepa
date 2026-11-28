@@ -324,7 +324,7 @@ Si $l \neq 0$ : $\forall \varepsilon > 0,\ \exists N \in \mathbb{N},\ \forall n 
 
 $$\left&#124;\frac{1}{u_n} - \frac{1}{l}\right&#124; = \frac{&#124;l - u_n&#124;}{&#124;l u_n&#124;}$$
 
-Soit $n$ tel que $\forall n \geq n_1,\ &#124;u_n - l&#124; \leq \dfrac{1}{2}\varepsilon$ ; alors pour $n \geq \max(n_0, n_1)$ : $\left&#124;\dfrac{1}{u_n} - \dfrac{1}{l}\right&#124; \leq \varepsilon$.
+Soit $n$ tel que <span class="trnote" data-type="corrigé" data-page="007" data-note="Démo de l'inverse : le scan 007 écrit |u_n−l| ≤ l²ε/2 (pour l&gt;0), et non ε/2 — avec la minoration |u_n| ≥ |l|/2, c'est ce seuil qui donne |1/u_n−1/l| ≤ ε">$\forall n \geq n_1,\ &#124;u_n - l&#124; \leq \dfrac{&#124;l&#124;^2}{2}\varepsilon$</span> ; alors pour $n \geq \max(n_0, n_1)$ : $\left&#124;\dfrac{1}{u_n} - \dfrac{1}{l}\right&#124; \leq \varepsilon$.
 
 </div>
 
@@ -645,7 +645,7 @@ Posons $v_n = u&#95;{2n}$ et $w_n = u&#95;{2n+1}$. Soit $\varepsilon > 0$ : $\ex
 
 <span class="bloc-titre">Propriété 3</span>
 
-Une suite extraite obtenue par suppression d'un nombre fini de termes a priori notée que $(u_n)$ (elle a même limite que $(u_n)$).
+Une suite extraite obtenue par suppression d'un nombre fini de termes a priori <span class="trnote" data-type="incertain" data-page="013" data-note="Scan 013 : « notée que » déchiffré avec doute, probablement « notée pareil que »">notée que</span> $(u_n)$ (elle a même limite que $(u_n)$).
 
 </div>
 
@@ -714,7 +714,7 @@ Si $(u_n)$ admet une limite $l$, alors $u&#95;{n+1} = u_n \times a$ donne à la 
 - si $0 < a < 1$ : $(u_n)$ est décroissante et minorée par $0$, donc converge vers $0$ ;
 - si $a = 0$ : $u_n = 0$ pour $n \geq 1$ ;
 - si $-1 < a < 0$ : $&#124;u_n&#124; = &#124;a&#124;^n \to 0$ car $0 < &#124;a&#124; < 1$ ;
-- si $a > 1$ : $(u_n)$ est croissante ; elle tend vers $+\infty$, car sinon elle convergerait vers $l$ avec $l = al$ et $l \geq u_0 = a > 1$, impossible (on aurait $l = 0$) ;
+- si $a > 1$ : $(u_n)$ est croissante ; elle tend vers $+\infty$, car sinon elle convergerait vers $l$ avec $l = al$ et <span class="trnote" data-type="corrigé" data-page="017" data-note="Scan 017 : « l ≥ u₁ = a > 1 » (u₀ = a⁰ = 1 ; l'indice 0 était une coquille de transcription)">$l \geq u_1 = a > 1$</span>, impossible (on aurait $l = 0$) ;
 - si $a < -1$ : $&#124;u_n&#124; \to +\infty$, $(u_n)$ diverge.
 
 </div>
@@ -1041,7 +1041,7 @@ est une **bijection**.
 </ol>
 </li>
 <li>Montrer que :
-$$\left&#124; \sum_{i=1}^{n} a_i b_i \right&#124; \leq \left( \sum_{i=1}^{n} &#124;a_i&#124; \right)\!\left( \sum_{i=1}^{n} &#124;b_i&#124; \right) \leq n \left( \sup_{1 \leq i \leq n} &#124;a_i&#124; \right)\!\left( \sup_{1 \leq i \leq n} &#124;b_i&#124; \right)$$
+<span class="trnote" data-type="corrigé" data-page="029" data-note="Feuille n°5, ex. 2 : le scan 029 (confirmé par la correction manuscrite du scan 033) donne sup_{1≤i≤n}|a_i| comme premier facteur, et non Σ|a_i|">$$\left&#124; \sum_{i=1}^{n} a_i b_i \right&#124; \leq \left( \sup_{1 \leq i \leq n} &#124;a_i&#124; \right)\!\left( \sum_{i=1}^{n} &#124;b_i&#124; \right) \leq n \left( \sup_{1 \leq i \leq n} &#124;a_i&#124; \right)\!\left( \sup_{1 \leq i \leq n} &#124;b_i&#124; \right)$$</span>
 et que $&#124;\sup_I f - \sup_I g&#124; \leq \sup_I &#124;f - g&#124;$ si $f$ et $g$ sont bornées sur $I$.</li>
 <li>Déterminer $\inf(A)$ et $\sup(A)$ pour les parties $A$ suivantes :
 <ol>

@@ -146,12 +146,11 @@ $f(x) \to \ell$ ($x \to x_0$, $x \in A$) ssi pour toute suite $(x_n)$ telle que 
 
 On suppose $\lim\limits&#95;{x \to x_0,\ x \in A} f(x) = \ell$ ; cas $\ell \in \mathbb{R}$, $x_0 \in \mathbb{R}$ :
 
-$$\forall \varepsilon > 0, \exists \alpha > 0, \forall x \in A, \quad &#124;x - x_0&#124; < \alpha \Rightarrow &#124;f(x) - \ell&#124; \le \varepsilon \quad (1)$$
+<span class="trnote" data-type="corrigé" data-page="006" data-note="« &lt; α » corrigé en « ≤ α » : le scan 006 écrit (1) |x−x₀| ≤ α ⇒ |f(x)−l| ≤ ε, cohérent avec la définition du 1er cas.">$$\forall \varepsilon > 0, \exists \alpha > 0, \forall x \in A, \quad &#124;x - x_0&#124; \le \alpha \Rightarrow &#124;f(x) - \ell&#124; \le \varepsilon \quad (1)$$</span>
 
 Soit $(x_n)$ avec $x_n \in A$ et $x_n \to x_0$ :
 
-$$\forall \varepsilon' > 0, \exists N \in \mathbb{N}, \forall n \geq N, \quad &#124;x_n - x_0&#124; < 
-\varepsilon' \quad (2)$$
+<span class="trnote" data-type="corrigé" data-page="006" data-note="« &lt; ε′ » corrigé en « ≤ ε′ » : le scan 006 écrit (2) |xₙ−x₀| ≤ ε′, cohérent avec la ligne suivante « |xₙ−x₀| ≤ α ».">$$\forall \varepsilon' > 0, \exists N \in \mathbb{N}, \forall n \geq N, \quad &#124;x_n - x_0&#124; \le \varepsilon' \quad (2)$$</span>
 
 Soit $\varepsilon > 0$ et $\alpha$ associé à $\varepsilon$ dans (1). Appliquons (2) avec $\varepsilon' = \alpha$ : $\exists N \in \mathbb{N}, \forall n \geq N, &#124;x_n - x_0&#124; \le \alpha$, donc $\exists N \in \mathbb{N}, \forall n \geq N, &#124;f(x_n) - \ell&#124; \le \varepsilon$ : $f(x_n) \to \ell$ ($n \to +\infty$).
 
@@ -161,7 +160,7 @@ Si $x_0 \in \mathbb{R}$ : pour $U_n = \left]x_0 - \frac{1}{n}, x_0 + \frac{1}{n}
 
 </div>
 
-Application : ce théorème sert surtout à montrer qu'il n'y a pas de limite. Si $x_n \to x_0$, $y_n \to x_0$ ($n \to +\infty$) et si $f(x_n) \to \ell$, $f(y_n) \to \ell'$ avec $\ell \neq \ell'$, alors $f$ n'admet pas de limite en $x_0$.
+Application : ce théorème sert surtout à montrer qu'il n'y a pas de limite. Si $x_n \to x_0$, $y_n \to x_0$ ($n \to +\infty$) et si $f(x_n) \to \ell$, $f(y_n) \to \ell'$ <span class="trnote" data-type="inferé" data-page="006" data-note="« avec ℓ ≠ ℓ′ » ajouté : condition nécessaire à la validité de l'application ; le scan 006 est peu lisible sur ce point.">avec $\ell \neq \ell'$</span>, alors $f$ n'admet pas de limite en $x_0$.
 
 <div class="bloc exemple" markdown="1">
 
@@ -180,7 +179,7 @@ Soit $f : A \subset \bar{\mathbb{R}} \to \bar{\mathbb{R}}$ ; soit $x_0 \in A \ca
 
 $f(x)$ tend vers $\ell$ à droite quand $x$ tend vers $x_0$ ssi
 
-$$\lim\limits&#95;{x \to x_0,\ x \geq x_0,\ x \in A \cap \left]x_0, +\infty\right[} f(x) = \ell$$
+<span class="trnote" data-type="corrigé" data-page="007" data-note="« x ≥ x₀, » retiré de la définition (redondant avec x ∈ ]x₀,+∞[) : le scan 007 définit la limite à droite par lim_{x→x₀, x∈A∩]x₀,+∞[} ; la variante « x > x₀, x ∈ A » est la ligne « On note aussi » ci-dessous.">$$\lim\limits&#95;{x \to x_0,\ x \in A \cap \left]x_0, +\infty\right[} f(x) = \ell$$</span>
 
 On note aussi $\lim\limits&#95;{x \to x_0,\ x > x_0,\ x \in A} f(x)$, ou $f(x_0 + 0)$.
 
@@ -190,7 +189,7 @@ On note aussi $\lim\limits&#95;{x \to x_0,\ x > x_0,\ x \in A} f(x)$, ou $f(x_0 
 
 $f : A \subset \bar{\mathbb{R}} \to \bar{\mathbb{R}}$, $\ell \in \bar{\mathbb{R}}$, $x_0 \in \left]-\infty, +\infty\right[ \cap \bar{A}$ : $f$ tend vers $\ell$ à gauche quand $x$ tend vers $x_0$ ssi
 
-$$\lim\limits&#95;{x \to x_0,\ x < x_0,\ x \in A \cap \left]-\infty, x_0\right[} f(x) = \ell$$
+<span class="trnote" data-type="corrigé" data-page="007" data-note="« x < x₀, » retiré de la définition (redondant avec x ∈ ]−∞,x₀[) : le scan 007 définit la limite à gauche par lim_{x→x₀, x∈A∩]−∞,x₀[} ; la variante « x < x₀, x ∈ A » est la ligne « Notation » ci-dessous.">$$\lim\limits&#95;{x \to x_0,\ x \in A \cap \left]-\infty, x_0\right[} f(x) = \ell$$</span>
 
 Notation : $\lim\limits&#95;{x \to x_0,\ x < x_0,\ x \in A} f(x) = \ell$, ou $f(x_0 - 0)$.
 
@@ -232,7 +231,7 @@ Si $x_0 \in A$ et $f(x) \to \ell$ ($x \to x_0$, $x \in A$) alors $\ell = f(x_0)$
 
 On prend la suite constante $x_n = x_0$ : $x_n \in A$, $x_n \to x_0$ et $f(x_n) = f(x_0) \to \ell$, donc $f(x_0) = \ell$.
 
-Exemple : $A = [a,b]$, $x_0 = a$ : $\lim\limits&#95;{x \to a,\ x \in A} f(x) = f(a)$ (limite non décalée) ; par contre $\lim\limits&#95;{x \to 0,\ x > 0} \frac{1}{x}$ n'existe pas (alors que la limite à droite en un point intérieur existe dès que...).
+Exemple : $A = [a,b]$, $x_0 = a$ : $\lim\limits&#95;{x \to a,\ x \in A} f(x) = f(a)$ (limite non décalée) ; par contre $\lim\limits&#95;{x \to 0,\ x > 0} \frac{1}{x}$ n'existe pas <span class="trnote" data-type="incertain" data-page="008" data-note="Parenthèse inachevée : le scan 008 porte « lim_{x→0, x>0} f(x) : la limite à droite existe ; là en 0 elle n'existe pas (f(x)=1/x) » — la fin « dès que... » est une lecture incertaine.">(alors que la limite à droite en un point intérieur existe dès que...)</span>.
 
 </div>
 
@@ -386,7 +385,7 @@ La réciproque est fausse sauf si $l = 0$.
 
 Soit $f : \left]a,b\right[ \to \mathbb{R}$, $f$ croissante. Alors $f(x)$ admet une limite quand $x$ tend vers $b$ et cette limite vaut
 
-$$l = \sup\&#92;&#123; f(x) \mid x \in \left]a,b\right[ &#92;&#125;$$
+$$l = \sup&#92;&#123; f(x) \mid x \in \left]a,b\right[ &#92;&#125;$$
 
 </div>
 
@@ -394,7 +393,7 @@ $$l = \sup\&#92;&#123; f(x) \mid x \in \left]a,b\right[ &#92;&#125;$$
 
 <span class="bloc-titre">Remarque</span>
 
-Si $f$ n'est pas majorée dans $\mathbb{R}$, $l = +\infty$. Sinon $l \in \mathbb{R}$ (car $\&#92;&#123; f(x) \mid x \in \left]a,b\right[ &#92;&#125;$ est majorée non vide, donc admet une borne sup dans $\mathbb{R}$).
+Si $f$ n'est pas majorée dans $\mathbb{R}$, $l = +\infty$. Sinon $l \in \mathbb{R}$ (car $&#92;&#123; f(x) \mid x \in \left]a,b\right[ &#92;&#125;$ est majorée non vide, donc admet une borne sup dans $\mathbb{R}$).
 
 On utilisera la propriété selon :
 
@@ -470,7 +469,7 @@ Soit $\varepsilon > 0$ (avec $\varepsilon < 1$). Soit $U \in \mathcal{V}(x_0)$ t
 
 Alors
 
-$$\forall x \in A \cap U \cap U', \quad &#124;f(x)g(x) - lm&#124; \le &#124;m&#124;&#124;f(x)-l&#124; + &#124;g(x)-m&#124;&#124;l+f(x)&#124; \le (&#124;m&#124;+&#124;l&#124;+1)\varepsilon$$
+<span class="trnote" data-type="corrigé" data-page="015" data-note="Facteur « |l+f(x)| » corrigé en « |f(x)| » : le scan 015 écrit |f(x)g(x)−lm| ≤ |m||f(x)−l| + |g(x)−m||f(x)| ≤ |m|ε + (|l|+ε)ε ≤ (|m|+|l|+1)ε (ε&lt;1) — la factorisation fg−lm = m(f−l) + f(g−m) impose |f(x)|.">$$\forall x \in A \cap U \cap U', \quad &#124;f(x)g(x) - lm&#124; \le &#124;m&#124;&#124;f(x)-l&#124; + &#124;g(x)-m&#124;&#124;f(x)&#124; \le (&#124;m&#124;+&#124;l&#124;+1)\varepsilon$$</span>
 
 </div>
 
@@ -603,11 +602,11 @@ $f = o(g)$ ($x \to x_0$) ssi il existe $\varphi \in \mathcal{F}&#95;{x_0}$ et $U
 
 Si $f = o(g)$ : $\forall \varepsilon > 0, \exists U \in \mathcal{V}(x_0), \forall x \in U, &#124;f(x)&#124; \le \varepsilon &#124;g(x)&#124;$.
 
-Sur $U$ on définit $\varphi$ par : si $g(x) \neq 0$, $\varphi(x) = \frac{f(x)}{g(x)}$ ; si $g(x) = 0$, $\varphi(x) = 0$. Alors $f(x) = \varphi(x) g(x)$ (si $g(x) = 0$, &#124;f(x)&#124; \le 0$ donc $f(x) = 0$).
+Sur $U$ on définit $\varphi$ par : si $g(x) \neq 0$, $\varphi(x) = \frac{f(x)}{g(x)}$ ; si $g(x) = 0$, $\varphi(x) = 0$. Alors $f(x) = \varphi(x) g(x)$ (si $g(x) = 0$, $&#124;f(x)&#124; \le 0$ donc $f(x) = 0$).
 
 Soit $\varepsilon > 0$ : $\exists U' \in \mathcal{V}(x_0), \forall x \in U', &#124;f(x)&#124; \le \varepsilon &#124;g(x)&#124;$, donc $\forall x \in U \cap U'$, $&#124;\varphi(x)&#124; \le \varepsilon$ lorsque $g(x) \neq 0$ (et $\varphi(x) = 0$ sinon) : $\varphi(x) \to 0$ ($x \to x_0$).
 
-Réciproquement, si $f(x) = \varphi(x)g(x)$ avec $\varphi(x) \to 0$ : $\forall \varepsilon > 0, \exists U \in \mathcal{V}(x_0), \forall x \in U, &#124;\varphi(x)&#124; \le \varepsilon$, donc &#124;f(x)&#124; = &#124;g(x)&#124;&#124;\varphi(x)&#124; \le \varepsilon &#124;g(x)&#124;$ : $f = o(g)$.
+Réciproquement, si $f(x) = \varphi(x)g(x)$ avec $\varphi(x) \to 0$ : $\forall \varepsilon > 0, \exists U \in \mathcal{V}(x_0), \forall x \in U, &#124;\varphi(x)&#124; \le \varepsilon$, donc $&#124;f(x)&#124; = &#124;g(x)&#124;&#124;\varphi(x)&#124; \le \varepsilon &#124;g(x)&#124;$ : $f = o(g)$.
 
 </div>
 
@@ -644,9 +643,9 @@ Si $f = o(h)$ et $g = o(h)$ alors $f + g = o(h)$ ; $\lambda f = o(h)$ pour $\lam
 
 <span class="bloc-titre">Démonstration</span>
 
-Soit $U \in \mathcal{V}(x_0)$ tel que $\forall x \in U$, $&#124;f(x)&#124; \le \frac{\varepsilon}{2} &#124;h(x)&#124$ ; $V \in \mathcal{V}(x_0)$ tel que $\forall x \in V$, $&#124;g(x)&#124; \le \frac{\varepsilon}{2} &#124;h(x)&#124$.
+Soit $U \in \mathcal{V}(x_0)$ tel que $\forall x \in U$, $&#124;f(x)&#124; \le \frac{\varepsilon}{2} &#124;h(x)&#124;$ ; $V \in \mathcal{V}(x_0)$ tel que $\forall x \in V$, $&#124;g(x)&#124; \le \frac{\varepsilon}{2} &#124;h(x)&#124;$.
 
-Alors $\forall x \in U \cap V$ : &#124;g(x) + f(x)&#124; \le &#124;g(x)&#124; + &#124;f(x)&#124; \le \varepsilon &#124;h(x)&#124;$, et &#124;\lambda f(x)&#124; \le \varepsilon &#124;h(x)&#124;.
+Alors $\forall x \in U \cap V$ : $&#124;g(x) + f(x)&#124; \le &#124;g(x)&#124; + &#124;f(x)&#124; \le \varepsilon &#124;h(x)&#124;$, et $&#124;\lambda f(x)&#124; \le \varepsilon &#124;h(x)&#124;$.
 
 </div>
 
@@ -1022,7 +1021,7 @@ Si $l = +\infty$ : $f = \varphi g$ avec $\varphi \to 1$ ; $\ln f = \ln \varphi +
 - $\sin x \underset{0}{\sim} x$ ;
 - $\tan x \underset{0}{\sim} x$ ;
 - $1 - \cos x \underset{0}{\sim} \frac{x^2}{2}$ ;
-- $\tan x \underset{0}{\sim} \frac{1}{x}$.
+- <span class="trnote" data-type="incertain" data-page="028" data-note="Le scan 028 se lit « tan x ∼ 1/x » avec indice 0, ce qui est mathématiquement faux en 0 (tan x ∼ x en 0 ; tan x ∼ 1/(π/2−x) en π/2) — coquille probable du cours ; texte conservé car conforme au scan.">$\tan x \underset{0}{\sim} \frac{1}{x}$</span>.
 
 ## VII. Comparaison de suites
 

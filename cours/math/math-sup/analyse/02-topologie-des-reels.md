@@ -42,7 +42,7 @@ $$\varepsilon = \dfrac{\min(&#124;x-a&#124;, &#124;x-b&#124;)}{2}$$
 - $]a,b]$ : problème en $b$, non ouvert : $\forall \varepsilon > 0$, $b+\varepsilon \notin ]a,b]$ ;
 - $\emptyset$ et $\mathbb{R}$ sont ouverts ;
 - $&#92;&#123;a&#92;&#125;$ n'est pas ouvert ;
-- $\mathbb{Q}$ non ouvert car dans n'importe quel $]x-\varepsilon, x+\varepsilon[$ il y a toujours un irrationnel : $\forall x \in \mathbb{Q}$, $\forall \varepsilon > 0$, $]x-\varepsilon, x+\varepsilon[ \not\subset \mathbb{Q}$ ;
+- $\mathbb{Q}$ non ouvert car dans n'importe quel $]x-\varepsilon, x+\varepsilon[$ il y a toujours un <span class="trnote" data-type="corrigé" data-page="001" data-note="Scan p. 001 : « un rationnel » (lapsus) ; pour conclure ]x-ε,x+ε[ ⊄ ℚ il faut un élément non rationnel, et tout intervalle ouvert contient un irrationnel">irrationnel</span> : $\forall x \in \mathbb{Q}$, $\forall \varepsilon > 0$, $]x-\varepsilon, x+\varepsilon[ \not\subset \mathbb{Q}$ ;
 - $\mathbb{R} \setminus \mathbb{Q}$ non ouvert.
 
 </div>
@@ -109,7 +109,7 @@ Donc $]x-\varepsilon, x+\varepsilon[ \subset \bigcap&#95;{i=1}^{n} G_i = \mathca
 
 <span class="bloc-titre">Exemple</span>
 
-$\bigcap&#95;{n \in \mathbb{N}&#42;} ]-1, 1+\frac{1}{n}[ = ]-1,1[$ non ouvert.
+<span class="trnote" data-type="corrigé" data-page="002" data-note="Scan p. 002 : « = ]-1, 1] » (crochet fermé en 1) — correct car 1 ∈ ]-1, 1+1/n[ pour tout n ≥ 1, donc l'intersection vaut ]-1,1], qui n'est pas ouvert">$\bigcap&#95;{n \in \mathbb{N}&#42;} ]-1, 1+\frac{1}{n}[ = ]-1,1]$</span> non ouvert.
 
 </div>
 
@@ -519,7 +519,7 @@ $\mathbb{Q}$ est dense dans $\mathbb{R}$.
 
 <span class="bloc-titre">Remarque</span>
 
-Exercice important n° 17 (feuille n° 10).
+Exercice important n° 17 <span class="trnote" data-type="inferé" data-page="008" data-note="Le scan (p. 008) indique seulement « exo imp 017 » ; la mention « feuille n° 10 » est inférée de l'en-tête de la feuille d'exercices (p. 019)">(feuille n° 10)</span>.
 
 </div>
 
@@ -760,7 +760,7 @@ Si $a \in \mathbb{R}$ et $A \subset \mathbb{R}$, la notion d'adhérence est la m
 
 <span class="bloc-titre">Adhérence de $+\infty$ et $-\infty$</span>
 
-Si $a = +\infty$ est adhérent à $A \subset \bar{\mathbb{R}}$, alors $A$ n'est pas majorée.
+<span class="trnote" data-type="corrigé" data-page="013" data-note="Scan p. 013 : « si +∞ n'est pas adhérent à A, A n'est pas majorée » (double négation, lapsus) ; forme correcte : si +∞ est adhérent à A alors A n'est pas majorée">Si $a = +\infty$ est adhérent à $A \subset \bar{\mathbb{R}}$, alors $A$ n'est pas majorée.</span>
 
 Réciproquement : si $A$ n'est pas majorée, alors $\forall V \in \mathcal{V}(+\infty)\ \exists b \in \mathbb{R}$ tel que $]b, +\infty[ \subset V$ ; $b$ n'est pas un majorant de $A$ ; $\exists c \in A$ tel que $c > b$, donc $]b, +\infty[ \cap A \neq \emptyset$ ; à fortiori $V \cap A \neq \emptyset$, donc $+\infty$ est adhérent à $A$.
 

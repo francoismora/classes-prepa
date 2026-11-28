@@ -52,9 +52,9 @@ $$= (ace - adf - bcf - bde,\ bce - bdf + acf + ade)$$
 et, de même,
 
 $$\big[(a,b)\times(c,d)\big]\times(e,f) = (ac-bd,\ ad+bc)\times(e,f)$$
-$$= (ace - bde - adf + bcf,\ acf - bdf + dac + bce)$$
+<span class="trnote" data-type="incertain" data-page="001recto" data-note="scan 001recto lu « +bcf » et « dac » ; le développement correct de [(a,b)×(c,d)]×(e,f) est (ace−bde−adf−bcf, acf−bdf+ade+bce) : coquille du manuscrit source, transcription fidèle">$$= (ace - bde - adf + bcf,\ acf - bdf + dac + bce)$$</span>
 
-les deux expressions sont égales.
+<span class="trnote" data-type="inferé" data-page="001recto" data-note="phrase ajoutée par le transcripteur : le scan enchaîne directement sur la distributivité ; l'égalité des deux expressions suppose les signes corrigés (−bcf, ade)">les deux expressions sont égales.</span>
 
 **Distributivité** : $(a,b)\times\big((c,d)+(e,f)\big) = (a,b)\times(c,d) + (a,b)\times(e,f)$.
 
@@ -521,7 +521,7 @@ $j^2 = e^{4i\pi/3} = \overline{j} = -\dfrac{1}{2} - i\dfrac{\sqrt{3}}{2}$, et $1
 
 Le point invariant $\Omega$ a pour affixe
 
-$$\omega = j\omega - 7 \Leftrightarrow \omega(1 - j) = -7 \Leftrightarrow \omega = \frac{7}{j-1} = \frac{7}{3}(\overline{j} - 1)$$
+<span class="trnote" data-type="incertain" data-page="006recto" data-note="scan 006recto : 7/3(−2−j) ; or −2−j = j̄−1, formes équivalentes">$$\omega = j\omega - 7 \Leftrightarrow \omega(1 - j) = -7 \Leftrightarrow \omega = \frac{7}{j-1} = \frac{7}{3}(\overline{j} - 1)$$</span>
 
 La transformation $z \mapsto jz - 7$ est la rotation $\mathrm{Rot}&#92;&#33;\left(\Omega, \dfrac{2\pi}{3}\right)$.
 

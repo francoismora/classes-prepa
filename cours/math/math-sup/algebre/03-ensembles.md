@@ -363,10 +363,10 @@ c'est une partie de $F$.
 
 - Soit $y \in f(A)$ : $y = f(a)$ avec $a \in A$ ; comme $a \in A \subset B$, on a $a \in B$ donc $y \in f(B)$.
 - $A \subset A \cup B \Rightarrow f(A) \subset f(A \cup B)$ et $B \subset A \cup B \Rightarrow f(B) \subset f(A \cup B)$,
-  d'où $f(A) \cup f(B) \subset f(A \cup B)$. Réciproquement, si $x \in f(A) \cup f(B)$ :
-  1er cas, $x = f(a)$ avec $a \in A$, alors $a \in A \cup B$ soit $x \in f(A \cup B)$ ;
-  2e cas, $x = f(b)$ avec $b \in B$, alors $b \in A \cup B$ soit $x \in f(A \cup B)$.
-  Dans tous les cas $x \in f(A \cup B)$, d'où $f(A \cup B) = f(A) \cup f(B)$.
+  d'où $f(A) \cup f(B) \subset f(A \cup B)$. <span class="trnote" data-type="corrigé" data-page="003verso" data-note="Inclusion réciproque rétablie d'après le scan : on part de x ∈ f(A∪B) (et non de x ∈ f(A)∪f(B)) ; la version transcrite ne prouvait que f(A)∪f(B) ⊂ f(A∪B), donc pas l'égalité annoncée.">Réciproquement, si $x \in f(A \cup B)$ :
+  $x = f(a)$ avec $a \in A \cup B$ ; 1er cas, $a \in A$, alors $x \in f(A)$ ;
+  2e cas, $a \in B$, alors $x \in f(B)$.
+  Dans tous les cas $x \in f(A) \cup f(B)$, d'où $f(A \cup B) \subset f(A) \cup f(B)$ et $f(A \cup B) = f(A) \cup f(B)$.</span>
 - Soient $A, B \subset E$ et $x \in f(A) \cap f(B)$ : $x = f(a) = f(b)$ avec $a \in A$, $b \in B$ ;
   si $f$ est injective, $a = b$ donc $a \in A \cap B$, d'où $f(A) \cap f(B) \subset f(A \cap B)$.
 - Réciproque : supposons $\forall A, B \in \mathcal{P}(E)$, $f(A \cap B) = f(A) \cap f(B)$.
@@ -426,7 +426,7 @@ si $x \in g(B)$, $x = g(y)$ avec $y \in B$, et $f(x) = f(g(y)) = y \in B$ donc $
 
 <span class="bloc-titre">Propriétés</span>
 
-- $A = f^{-1}(f(A))$ **si $f$ est injective** ;
+- <span class="trnote" data-type="corrigé" data-page="004verso" data-note="Le scan énonce A ⊂ f⁻¹(f(A)) comme propriété, avec entre crochets « on a égalité partout si f injective ».">$A \subset f^{-1}(f(A))$, avec égalité pour toute partie $A$ **si $f$ est injective**</span> ;
 - $f(f^{-1}(B)) = B \cap f(E)$.
 
 </div>
@@ -438,6 +438,8 @@ Si $x \in A$, alors $y = f(x) \in f(A)$ donc $x \in f^{-1}(f(A))$.
 
 Soit $y \in B \cap f(E)$ : $y \in B$ et $y \in f(E)$ ; soit $y = f(x)$ avec $x \in E$ ;
 alors $x \in f^{-1}(B)$ donc $y \in f(f^{-1}(B))$.
+
+<span class="trnote" data-type="corrigé" data-page="004verso" data-note="Inclusion réciproque ajoutée d'après le scan (la démo du scan la contient) : sans elle, la conclusion ne prouve que B ∩ f(E) ⊂ f(f⁻¹(B)), pas l'égalité.">Réciproquement, si $y \in f(f^{-1}(B))$ : $y = f(x)$ avec $x \in f^{-1}(B)$, donc $f(x) \in B$, d'où $y \in B$ ; de plus $f^{-1}(B) \subset E$ donc $f(f^{-1}(B)) \subset f(E)$ ; ainsi $f(f^{-1}(B)) \subset B \cap f(E)$.</span>
 
 </div>
 

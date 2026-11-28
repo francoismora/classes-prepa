@@ -196,7 +196,7 @@ $H$ est un sous-groupe de $(G, &#42;)$ si et seulement si :
 
 $$\forall a \in H,\ a * 1_H = 1_H * a = a, \qquad \forall a \in G,\ a * 1_G = 1_G * a = a$$
 
-et pour $a \in H$ : $a &#42; 1_G = 1_G &#42; a = a = a &#42; 1_H$, donc par régularité $1_G = 1_H$. Soit $a \in H$, $a'$ son symétrique dans $H$ et $a^{-1}$ son inverse dans $G$ : $a' &#42; a = a &#42; a' = 1_H$ et $a^{-1} &#42; a = a &#42; a^{-1} = 1_G = 1_H$, donc $a &#42; a' = a &#42; a^{-1}$, d'où $a' = a^{-1} \in H$ d'après 2).
+et pour $a \in H$ : $a &#42; 1_G = 1_G &#42; a = a = a &#42; 1_H$, donc par régularité $1_G = 1_H$. Soit $a \in H$, $a'$ son symétrique dans $H$ et $a^{-1}$ son inverse dans $G$ : $a' &#42; a = a &#42; a' = 1_H$ et $a^{-1} &#42; a = a &#42; a^{-1} = 1_G = 1_H$, donc $a &#42; a' = a &#42; a^{-1}$, d'où $a' = a^{-1} \in H$ <span class="trnote" data-type="corrigé" data-page="003recto" data-note="le scan indique « d'après 3) » (car a^{-1} ∈ H par le point 3)">d'après 3)</span>.
 
 **Réciproque.** On suppose 1), 2), 3). $H$ non vide ; la loi s'induit sur $H$, stable pour $&#42;$ d'après 2) ; $\bar{&#42;}$ est associative : $\forall (a, b, c) \in H^3$,
 
@@ -222,7 +222,7 @@ De plus, $a \in H$ et $a^{-1} \in H$ (3) donnent $1_G = a &#42; a^{-1} \in H$ (2
 
 <span class="bloc-titre">Proposition</span>
 
-Les sous-groupes de $(\mathbb{Z}, +)$ sont exactement les $n\mathbb{Z} = &#92;&#123; nk \mid k \in \mathbb{Z} &#92;&#125;$, avec $n \in \mathbb{N}$.
+Les sous-groupes de $(\mathbb{Z}, +)$ sont exactement les $n\mathbb{Z} = &#92;&#123; nk \mid k \in \mathbb{Z} &#92;&#125;$, avec <span class="trnote" data-type="corrigé" data-page="004recto" data-note="énoncé du scan : « n ∈ Z » (la démonstration prend ensuite n ∈ N, les deux donnant les mêmes nZ)">$n \in \mathbb{Z}$</span>.
 
 </div>
 
@@ -482,6 +482,25 @@ $$x * y^{-1} = u_1 * \dots * u_k * \big(v_m^{-1} * v_{m-1}^{-1} * \dots * v_1^{-
 avec, pour chaque $w_i$ : si $w_i = u_j$, $w_i \in A$ ou $w_i^{-1} \in A$ ; si $w_i = v_j^{-1}$, $v_j^{-1} \in A$ ou $(v_j^{-1})^{-1} = v_j \in A$ (car $v_j \in A$ ou $v_j^{-1} \in A$). Donc $x &#42; y^{-1} \in H$ : $H$ est un sous-groupe contenant $A$.
 
 Soit $F$ un sous-groupe contenant $A$ : si $u \in A$, $u \in F$ ; si $u^{-1} \in A$, $u^{-1} \in F$ donc $u \in F$ (car $F$ est un sous-groupe) ; un produit $u_1 &#42; \dots &#42; u_k$ où $u_i \in A$ ou $u_i^{-1} \in A$ est donc un produit d'éléments de $F$, et il appartient à $F$ car $F$ est stable pour $&#42;$. Donc $H \subset F$.
+
+</div>
+
+<div class="trnote-bloc" data-type="corrigé" data-page="008recto" data-note="bloc (proposition + démonstration) omis dans la transcription, rétabli d'après le scan">
+
+<div class="bloc propriete" markdown="1">
+
+<span class="bloc-titre">Proposition</span>
+
+La réunion de $n$ sous-groupes d'un groupe commutatif engendre leur somme.
+
+</div>
+
+<div class="bloc demo" markdown="1">
+<span class="bloc-titre">Démonstration</span>
+
+Soient $H_1, \dots, H_n$ des sous-groupes de $(G, +)$ et $S = H_1 + \dots + H_n$. Si $h_i \in H_i$, alors $h_i + 0 + \dots + 0 \in S$ : $H_i \subset S$, donc $\bigcup_{i=1}^{n} H_i \subset S$ ; $S$ est un sous-groupe contenant $\bigcup_{i=1}^{n} H_i$. Soit $H$ un sous-groupe contenant $\bigcup_{i=1}^{n} H_i$ : pour tout $i$, $H_i \subset H$ ; comme $H$ est stable par $+$, il contient $S$. Donc $S \subset H$ : $S$ est le plus petit sous-groupe contenant $\bigcup_{i=1}^{n} H_i$, c'est-à-dire $\mathrm{gr}\big(\bigcup_{i=1}^{n} H_i\big) = S$.
+
+</div>
 
 </div>
 
@@ -883,7 +902,7 @@ Réciproquement, si 1), 2), 3) : $(B, +)$ est un sous-groupe de $(A, +)$, donc u
 <div class="bloc demo" markdown="1">
 <span class="bloc-titre">Démonstration</span>
 
-Soit $\mathcal{F}$ une famille de sous-anneaux de $A$ et $B = \bigcap&#95;{F \in \mathcal{F}} F$ : pour tout $F \in \mathcal{F}$, $1_A \in F$, donc $1_A \in B$.
+Soit $\mathcal{F}$ une famille de sous-anneaux de $A$ et $B = \bigcap&#95;{F \in \mathcal{F}} F$ : pour tout $F \in \mathcal{F}$, $1_A \in F$, donc $1_A \in B$. <span class="trnote" data-type="corrigé" data-page="013recto" data-note="fin de la démonstration omise, rétablie d'après le scan (stabilité par − et ×)">Soit $(x, y) \in B^2$ : pour tout $F \in \mathcal{F}$, $x \in F$ et $y \in F$ ; comme $F$ est un sous-anneau, $x - y \in F$ et $x \times y \in F$ ; donc $x - y \in B$ et $x \times y \in B$ : $B$ est stable par $-$ et par $\times$, c'est donc un sous-anneau de $A$.</span>
 
 </div>
 

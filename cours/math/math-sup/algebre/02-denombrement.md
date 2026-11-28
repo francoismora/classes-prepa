@@ -110,7 +110,7 @@ Soit $A = &#92;&#123;n \in \mathbb{N} \mid P(n) \text{ est vrai}&#92;&#125;$. $A
 
 <span class="bloc-titre">Exemple</span>
 
-Application de la récurrence à une propriété $H_n$ portant sur « une boîte de $n$ crayons » ($H_1$ vraie ; de $H_n$ on déduit $H&#95;{n+1}$ en considérant les paquets ① ② ③ d'une boîte de $n+1$ crayons). *Passage partiellement illisible sur le scan.*
+Application de la récurrence à une propriété $H_n$ portant sur « une boîte de $n$ crayons » ($H_1$ vraie ; de $H_n$ on déduit $H&#95;{n+1}$ en considérant les paquets (1) (2) (3) d'une boîte de $n+1$ crayons). <span class="trnote" data-type="illisible" data-page="001verso" data-note="Exemple de la boîte de crayons en bas du scan 001verso : le détail des paquets ① ② ③ et le texte manuscrit sont partiellement illisibles">passage partiellement illisible</span>
 
 </div>
 
@@ -224,7 +224,7 @@ Si $b \mid a$ : $a = bq$ avec $q \in \mathbb{N}$, et $a = bq + 0$ avec $0 \leq 0
 
 <span class="bloc-titre">Définition</span>
 
-Un ensemble $E$ est **fini** s'il existe une bijection avec un ensemble $\mathbb{N}&#95;n = &#92;&#123;0, 1, \dots, n-1&#92;&#125;$. On admet que $n$ est unique et on l'appelle le **cardinal** de $E$, noté $\mathrm{Card}&#92;&#44;E = n$ (par convention, $\mathrm{Card}&#92;&#44;\varnothing = 0$).
+Un ensemble $E$ est **fini** s'il existe une bijection avec un ensemble <span class="trnote" data-type="inferé" data-page="003recto" data-note="Le scan écrit seulement « un ens N_n » ; l'explicitation N_n = {0, 1, …, n−1} est inférée du contexte">$\mathbb{N}&#95;n = &#92;&#123;0, 1, \dots, n-1&#92;&#125;$</span>. On admet que $n$ est unique et on l'appelle le **cardinal** de $E$, noté $\mathrm{Card}&#92;&#44;E = n$ (par convention, $\mathrm{Card}&#92;&#44;\varnothing = 0$).
 
 </div>
 
@@ -454,7 +454,7 @@ $$(a+b)^n = C_n^0\, a^n b^0 + C_n^1\, a^{n-1} b^1 + \cdots + C_n^n\, a^0 b^n = \
 
 **Lemme 2.** $\forall p, q \in \mathbb{N},\ a^p b^q = b^q a^p$. Par récurrence (pour $p = 0$ ou $q = 0$ c'est évident ; sinon on applique le lemme 1 avec $b \leftarrow a^p$, ce qui donne $\forall p \geq 1,\ a^p b^q = b^q a^p$).
 
-La formule s'en déduit par récurrence sur $n$, en écrivant $(a+b)^{n+1} = (a+b)^n (a+b)$ et en utilisant la relation de Pascal.
+<span class="trnote" data-type="inferé" data-page="005recto" data-note="Cette phrase de conclusion de la démo n'est pas écrite sur le scan (qui s'arrête au lemme 2) ; inférée du contexte">La formule s'en déduit par récurrence sur $n$, en écrivant $(a+b)^{n+1} = (a+b)^n (a+b)$ et en utilisant la relation de Pascal.</span>
 
 </div>
 

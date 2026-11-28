@@ -218,6 +218,86 @@ ol.enonces ol { list-style-type: lower-alpha; margin-top: 6px; }
 hr { border: none; border-top: 1px solid var(--bord); margin: 34px 0; }
 blockquote { border-left: 3px solid var(--bord); margin: 16px 0; padding: 4px 18px; color: #555; }
 
+/* ---------- annotations de transcription (.trnote) ---------- */
+/* Masquées par défaut : le texte annoté se lit normalement, sans aucun marqueur.
+   Le bouton « Annotations de transcription (n) » (injecté par annotations.js dans
+   l'en-tête du chapitre) ajoute la classe `trnotes-on` au <body> pour révéler
+   soulignements, couleurs par type et infobulles (data-note). */
+.trnote[data-type="inferé"]    { --trnote-c: #a86400; }
+.trnote[data-type="incertain"] { --trnote-c: #b02a2a; }
+.trnote[data-type="illisible"] { --trnote-c: #6b6f76; }
+.trnote[data-type="corrigé"]   { --trnote-c: #1f5fa8; }
+
+body.trnotes-on .trnote {
+  border-bottom: 2px dotted var(--trnote-c, #999);
+  cursor: help;
+  position: relative;
+  outline-offset: 2px;
+}
+/* infobulle au survol / au focus (tap mobile grâce au tabindex posé par annotations.js) */
+body.trnotes-on .trnote:hover::after,
+body.trnotes-on .trnote:focus::after {
+  content: attr(data-note);
+  position: absolute;
+  left: 0;
+  bottom: calc(100% + 6px);
+  z-index: 20;
+  max-width: 270px;
+  white-space: normal;
+  text-align: left;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  font-weight: 400;
+  color: #fff;
+  background: #2b2f36;
+  border-radius: 8px;
+  padding: 7px 11px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  pointer-events: none;
+}
+/* version bloc : encadré + étiquette */
+body.trnotes-on .trnote-bloc {
+  --trnote-c: #6b6f76;
+  border: 1.5px dashed var(--trnote-c);
+  border-radius: 10px;
+  background: #fffdf6;
+  padding: 10px 16px 12px;
+  margin: 18px 0;
+}
+body.trnotes-on .trnote-bloc::before {
+  content: attr(data-note);
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--trnote-c);
+  margin-bottom: 6px;
+}
+.trnote-bloc[data-type="inferé"]    { --trnote-c: #a86400; }
+.trnote-bloc[data-type="incertain"] { --trnote-c: #b02a2a; }
+.trnote-bloc[data-type="illisible"] { --trnote-c: #6b6f76; }
+.trnote-bloc[data-type="corrigé"]   { --trnote-c: #1f5fa8; }
+
+/* barre du bouton d'affichage, dans l'en-tête du chapitre */
+.trnotes-barre { margin: 10px 0 0; }
+.trnotes-bouton {
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 4px 14px;
+  border: 1px solid var(--bord);
+  border-radius: 999px;
+  background: #fff;
+  color: #555;
+  cursor: pointer;
+}
+.trnotes-bouton:hover { border-color: var(--accent); color: var(--accent); }
+.trnotes-bouton[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.trnotes-bouton .n { font-weight: 700; }
+
 @media (max-width: 640px) {
   body { font-size: 17px; }
   .site-nav { width: 100%; margin-top: 6px; }
@@ -226,4 +306,6 @@ blockquote { border-left: 3px solid var(--bord); margin: 16px 0; padding: 4px 18
   .composant .controles { flex-direction: column; align-items: flex-start; gap: 8px; }
   .composant input[type="range"] { width: 100%; max-width: 260px; }
   h1 { font-size: 1.6rem; }
+  body.trnotes-on .trnote:hover::after,
+  body.trnotes-on .trnote:focus::after { max-width: 220px; font-size: 0.78rem; }
 }

@@ -109,7 +109,8 @@ $$I = \int_a^b f(x)\, \mathrm{d}x = \int_a^b f$$
 - si $a > b$ : $\displaystyle\int_a^b f = -\int_b^a f$ ;
 - si $f$ est constante égale à $c$ sur $[a, b]$ :
   $\displaystyle\int_a^b c&#92;&#44;\mathrm{d}x = c&#92;&#44;(b-a)$
-  (car alors $m_i = M_i = c$ pour tout $i$, donc $s(\sigma, f) = S(\sigma, f) = b-a$).
+  (car alors $m_i = M_i = c$ pour tout $i$, donc
+  <span class="trnote" data-type="corrigé" data-page="002" data-note="scan 002 : « ∀σ s(σ) = S(σ) = c(b-a) », le facteur c manquait">$s(\sigma, f) = S(\sigma, f) = c(b-a)$</span>).
 
 </div>
 
@@ -228,7 +229,7 @@ $< \alpha$ : alors $M_i - m_i \leq \dfrac{\varepsilon}{b-a}$ pour tout $i$, donc
 $$S(\sigma, f) - s(\sigma, f) = \sum_{i=1}^n (x_i - x_{i-1})(M_i - m_i)
 \leq \frac{\varepsilon}{b-a} \sum_{i=1}^n (x_i - x_{i-1}) = \varepsilon$$
 
-et la caractérisation du théorème du II s'applique.
+et la caractérisation du <span class="trnote" data-type="corrigé" data-page="008" data-note="cohérence interne : dans ce chapitre le théorème de caractérisation (ε) est au §III « Propriétés fondamentales », pas au §II">théorème du III</span> s'applique.
 
 </div>
 
@@ -662,8 +663,8 @@ $$f(b) = \sum_{k=0}^{n} \frac{f^{(k)}(a)}{k!}\, (b-a)^k
   $\int_a^b f'(t)&#92;&#44;\mathrm{d}t = f(b) - f(a)$ (formule fondamentale).
 - **Hérédité** : supposons la propriété vraie au rang $n$ pour $f$ de classe
   $\mathcal{C}^{n+1}$, et prenons $f$ de classe $\mathcal{C}^{n+2}$. Une intégration
-  par parties avec $u(t) = \dfrac{(b-t)^n}{n!}$ et
-  $\mathrm{d}v = f^{(n+1)}(t)&#92;&#44;\mathrm{d}t$ donne
+  par parties <span class="trnote" data-type="incertain" data-page="014" data-note="u et dv probablement intervertis : la formule affichée exige u = f^{(n+1)}(t), dv = (b-t)^n/n! dt ; scan 014 peu lisible sur ce point">avec $u(t) = \dfrac{(b-t)^n}{n!}$ et
+  $\mathrm{d}v = f^{(n+1)}(t)&#92;&#44;\mathrm{d}t$</span> donne
 
 $$\int_a^b \frac{(b-t)^n}{n!} f^{(n+1)}(t)\, \mathrm{d}t
 = \frac{(b-a)^{n+1}}{(n+1)!}\, f^{(n+1)}(a)
@@ -709,7 +710,7 @@ $$\int_a^b \frac{(b-t)^n}{n!} f^{(n+1)}(t)\, \mathrm{d}t
 <li>Soit $f$ l'application qui à tout $x$ de $[0, 1]$ associe la seconde décimale de sa représentation décimale. Montrer que $f$ est intégrable sur $[0, 1]$ et calculer son intégrale.</li>
 <li>La fonction $f$, définie par $f(x) = (-1)^{E(1/x)}$ (où $E$ désigne la partie entière) pour $x \neq 0$ et $f(0) = 0$, est-elle intégrable sur $[0, 1]$ ?</li>
 <li>Soit $a < b < c < d$ et $f$ intégrable sur $[a, d]$. Montrer que :
-$$\int_a^b f + \int_b^c f + \int_c^d f + \int_d^a f = 0$$</li>
+<span class="trnote" data-type="incertain" data-page="023" data-note="bornes des intégrales lisibles avec doute sur le scan 023 (plusieurs signes ∫ à bornes en a,b,c,d) ; forme canonique de la relation de Chasles retenue">$$\int_a^b f + \int_b^c f + \int_c^d f + \int_d^a f = 0$$</span></li>
 <li>Soit $f$ continue sur $[a, b]$ telle que $\int_a^b f^2 = \int_a^b f^3 = \int_a^b f^4$. Montrer que $f$ est constante, égale à $0$ ou à $1$.</li>
 <li>Soit $f$ continue sur $[a, b]$ telle que, pour tout $k \in &#92;&#123;0, 1, \dots, n&#92;&#125;$,
 $\int_a^b t^k f(t)&#92;&#44; \mathrm{d}t = 0$. Montrer que $f$ admet au moins $n+1$ zéros dans $[a, b]$.</li>
