@@ -359,7 +359,6 @@ $$M' = Q^{-1} M P$$
 <div class="bloc demo" markdown="1">
 <span class="bloc-titre">Démonstration</span>
 
-$\require{AMScd}$
 $$\begin{CD} \mathcal{B} @>>> \mathcal{B}' \\ @VVV @VVV \\ \mathcal{C} @>>> \mathcal{C}' \end{CD}$$
 
 $Y = MX$, $Y' = M'X'$ ; $Y = QY'$, $X = PX'$ ; alors $M'X' = Y' = Q^{-1}Y = Q^{-1}MX = Q^{-1}MPX' = M'X'$, $\forall X$ ; donc $M' = Q^{-1}MP$.
