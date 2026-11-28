@@ -88,7 +88,7 @@ function extraireFormules(md) {
     if (/^\s*\$\$\s*$/.test(brut)) {
       if (ouvertDisplay === null) { ouvertDisplay = true; ligneOuverture = ligne; tampon = []; }
       else {
-        display.push({ ligne: ligneOuverture, tex: decoderEntites(tampon.join("\n")), protege: true, brut: tampon.join("\n") });
+        display.push({ ligne: ligneOuverture, tex: texBlocDisplay(tampon.join("\n")), protege: true, brut: tampon.join("\n") });
         ouvertDisplay = null; tampon = [];
       }
       continue;
@@ -96,12 +96,19 @@ function extraireFormules(md) {
     if (ouvertDisplay !== null) { tampon.push(brut); continue; }
     restes.push({ ligne: ligne, texte: brut });
   }
-  if (ouvertDisplay !== null) { display.push({ ligne: ligneOuverture, tex: decoderEntites(tampon.join("\n")), protege: true, nonFerme: true, brut: tampon.join("\n") }); }
+  if (ouvertDisplay !== null) { display.push({ ligne: ligneOuverture, tex: texBlocDisplay(tampon.join("\n")), protege: true, nonFerme: true, brut: tampon.join("\n") }); }
+  // Émule ce que MathJax reçoit pour un bloc $$…$$ : kramdown reconnaît le bloc math,
+  // échappe & < > dans le HTML (donc une entité &#NN; du .md arrive LITTÉRALE au navigateur
+  // → « Misplaced & ») ; le navigateur décode une fois. Les caractères bruts passent.
+  function texBlocDisplay(brut) {
+    var html = brut.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    return decoderEntites(html);
+  }
   // $$…$$ mono-ligne : extrait ligne par ligne, au dernier $$ de la ligne (glouton,
   // car le contenu peut contenir des $ isolés, ex. \text{($1$ ...)})
   restes = restes.map(function (p) {
     var texte = p.texte.replace(/\$\$(.+)\$\$/g, function (m, tex) {
-      display.push({ ligne: p.ligne, tex: decoderEntites(tex), protege: true, monoLigne: true, brut: tex });
+      display.push({ ligne: p.ligne, tex: texBlocDisplay(tex), protege: true, monoLigne: true, brut: tex });
       return " ";
     });
     return { ligne: p.ligne, texte: texte };
@@ -279,9 +286,24 @@ function validerChapitre(md, options) {
 
   // 6. maths
   var maths = extraireFormules(md);
+  // Suivi des blocs HTML bruts (ol/ul sans markdown="1"…) : à l'intérieur, kramdown ne
+  // découpe pas les tableaux GFM, donc un `|` brut dans un $$ mono-ligne y est sûr.
+  var htmlBrutLignes = {};
+  (function () {
+    var dedans = false;
+    lignes.forEach(function (l, i) {
+      if (/^\s*<\s*(ol|ul|table|dl|blockquote|pre|h[1-6]|hr)\b[^>]*>/i.test(l) && !/markdown\s*=/.test(l)) { dedans = true; }
+      if (/^\s*$/.test(l)) { dedans = false; }
+      htmlBrutLignes[i + 1] = dedans;
+    });
+  })();
   maths.display.forEach(function (f) {
     if (f.nonFerme) { erreur(f.ligne, "bloc $$…$$ ouvert et jamais fermé"); }
-    else if (f.monoLigne && f.brut.indexOf("|") !== -1) { erreur(f.ligne, "`|` brut dans un bloc $$…$$ mono-ligne (tableau GFM parasite) → &#124;"); }
+    else if (f.monoLigne && f.brut.indexOf("|") !== -1) {
+      if (htmlBrutLignes[f.ligne - decal]) { warn(f.ligne, "`|` brut dans un $$ mono-ligne à l'intérieur d'un bloc HTML brut : OK pour kramdown, à surveiller"); }
+      else { erreur(f.ligne, "`|` brut dans un bloc $$…$$ mono-ligne (tableau GFM parasite) → passer le bloc en multi-lignes ($$ seul sur sa ligne)"); }
+    }
+    if (/&#\d+;|&#x[0-9a-fA-F]+;/.test(f.brut)) { warn(f.ligne, "entité &#NN; dans un bloc $$…$$ : kramdown l'échapperait, MathJax verrait « Misplaced & » → écrire le caractère brut"); }
   });
   maths.inline.forEach(function (f) {
     if (f.desequilibre) { erreur(f.ligne, "délimiteur $ non équilibré dans le paragraphe"); return; }

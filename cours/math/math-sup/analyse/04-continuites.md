@@ -25,7 +25,9 @@ On dit que $f$ est continue en $x_0$ ssi $\lim&#95;{x \to x_0, x \in A} f(x)$ ex
 
 Caractérisation :
 
-$$\forall \varepsilon > 0\ \exists \alpha > 0\ \forall x \in A \quad (&#124;x-x_0&#124; < \alpha \Rightarrow &#124;f(x)-f(x_0)&#124; < \varepsilon)$$
+$$
+\forall \varepsilon > 0\ \exists \alpha > 0\ \forall x \in A \quad (|x-x_0| < \alpha \Rightarrow |f(x)-f(x_0)| < \varepsilon)
+$$
 
 <div class="bloc definition" markdown="1">
 
@@ -70,7 +72,9 @@ $\mathbb{1}&#95;{\mathbb{Q}}(x) - \mathbb{1}&#95;{\mathbb{Q}}(y) = 1$, $y \in \m
 </div>
 
 
-$$\ &#124;\mathbb{1}&#95;{\mathbb{Q}}(x) - \mathbb{1}&#95;{\mathbb{Q}}(z)&#124; \le &#124;\mathbb{1}&#95;{\mathbb{Q}}(x)-\ell&#124; + &#124;\mathbb{1}&#95;{\mathbb{Q}}(z)-\ell&#124; < 1\quad \text{absurde}$$
+$$
+\ |\mathbb{1}_{\mathbb{Q}}(x) - \mathbb{1}_{\mathbb{Q}}(z)| \le |\mathbb{1}_{\mathbb{Q}}(x)-\ell| + |\mathbb{1}_{\mathbb{Q}}(z)-\ell| < 1\quad \text{absurde}
+$$
 
 $\mathbb{1}&#95;{\mathbb{Q}}$ n'a de limite en aucun point.
 
@@ -80,7 +84,9 @@ $\mathbb{1}&#95;{\mathbb{Q}}$ n'a de limite en aucun point.
 
 $\frac{1}{x} : \mathbb{R}^{&#42;} \to \mathbb{R}$
 
-$$\left&#124;\frac{1}{x}-\frac{1}{x_0}\right&#124; = \frac{&#124;x-x_0&#124;}{x x_0} < \varepsilon$$
+$$
+\left|\frac{1}{x}-\frac{1}{x_0}\right| = \frac{|x-x_0|}{x x_0} < \varepsilon
+$$
 
 prenons $x > \frac{x_0}{2}$ : $\left&#124;\frac{1}{x}-\frac{1}{x_0}\right&#124; < \frac{2&#124;x-x_0&#124;}{x_0^2}$
 
@@ -96,7 +102,9 @@ $$\alpha = \min\left(\frac{\varepsilon x_0^2}{2}, \frac{x_0}{2}\right)$$
 
 <span class="bloc-titre">Exemple 3</span>
 
-$$&#124;\sin x - \sin x_0&#124; = 2\left&#124;\cos\left(\frac{x+x_0}{2}\right)\right&#124; \left&#124;\sin\left(\frac{x-x_0}{2}\right)\right&#124; \le 2\left&#124;\sin\frac{x-x_0}{2}\right&#124; \le &#124;x-x_0&#124;$$
+$$
+|\sin x - \sin x_0| = 2\left|\cos\left(\frac{x+x_0}{2}\right)\right| \left|\sin\left(\frac{x-x_0}{2}\right)\right| \le 2\left|\sin\frac{x-x_0}{2}\right| \le |x-x_0|
+$$
 
 pour $\varepsilon$ donné on choisit $\alpha = \varepsilon$
 
@@ -195,9 +203,13 @@ Si $f$ et $g$ sont continues en $x_0$, alors $\min(f,g)$ et $\max(f,g)$ sont con
 
 </div>
 
-$$\min(f,g) = \frac{f+g-&#124;f-g&#124;}{2}$$
+$$
+\min(f,g) = \frac{f+g-|f-g|}{2}
+$$
 
-$$\max(f,g) = \frac{f+g+&#124;f-g&#124;}{2}$$
+$$
+\max(f,g) = \frac{f+g+|f-g|}{2}
+$$
 
 
 <div class="bloc exemple" markdown="1">
@@ -277,7 +289,9 @@ $\mathcal{O}$ est un voisinage de $x_0$.
 
 $\exists \alpha > 0\ ]x_0-\alpha, x_0+\alpha[ \subset \mathcal{O}$
 
-$$\forall x \in ]x_0-\alpha, x_0+\alpha[\ :\ f(x) \in \mathcal{O}'\ \text{cad}\ &#124;f(x)-f(x_0)&#124; < \varepsilon$$
+$$
+\forall x \in ]x_0-\alpha, x_0+\alpha[\ :\ f(x) \in \mathcal{O}'\ \text{cad}\ |f(x)-f(x_0)| < \varepsilon
+$$
 
 $f$ est continue en $x_0$ quelconque donc continue sur $\mathbb{R}$.
 
@@ -559,7 +573,9 @@ Si $f$ est continue sur $[a,b]$, $f$ est bornée et atteint ses bornes : $f([a,b
 
 $f$ est continue sur $A$ :
 
-$$\forall x_0 \in A\ \forall \varepsilon > 0\ \exists \alpha > 0\ (&#124;x-x_0&#124; < \alpha,\ x \in A \Rightarrow &#124;f(x)-f(x_0)&#124; < \varepsilon)$$
+$$
+\forall x_0 \in A\ \forall \varepsilon > 0\ \exists \alpha > 0\ (|x-x_0| < \alpha,\ x \in A \Rightarrow |f(x)-f(x_0)| < \varepsilon)
+$$
 
 pour $f = \frac{1}{x}$, $\alpha = \min\left(\frac{x_0}{2}, \frac{\varepsilon x_0^2}{2}\right)$ : $\alpha$ dépend de $x_0$
 
@@ -573,7 +589,9 @@ ici pour $\varepsilon$ fixé $\alpha \to 0$ quand $x_0 \to 0$
 
 On dira que $f$ est uniformément continue sur $A$ si :
 
-$$\forall \varepsilon > 0\ \exists \alpha > 0\ \forall (x,x') \in A^2\quad &#124;x-x'&#124; < \alpha \Rightarrow &#124;f(x)-f(x')&#124; < \varepsilon$$
+$$
+\forall \varepsilon > 0\ \exists \alpha > 0\ \forall (x,x') \in A^2\quad |x-x'| < \alpha \Rightarrow |f(x)-f(x')| < \varepsilon
+$$
 
 </div>
 
@@ -614,7 +632,9 @@ Si $f$ est uniformément continue sur $A$, elle est continue sur $A$.
 
 <span class="bloc-titre">Démonstration</span>
 
-$$\forall \varepsilon > 0\ \exists \alpha > 0\ \forall (x,x') \in A^2\ (&#124;x-x'&#124; < \alpha \Rightarrow &#124;f(x)-f(x')&#124; < \varepsilon)\ (1)$$
+$$
+\forall \varepsilon > 0\ \exists \alpha > 0\ \forall (x,x') \in A^2\ (|x-x'| < \alpha \Rightarrow |f(x)-f(x')| < \varepsilon)\ (1)
+$$
 
 Soit $\varepsilon > 0$ et $x_0 \in A$.
 
@@ -675,13 +695,17 @@ Une fonction continue est u.c. sur tout segment, inclus dans son domaine de déf
 
 $f : I \to \mathbb{R}$ est lipschitzienne de rapport $k > 0$ s'il existe $k > 0$ tel que :
 
-$$\forall x, y \quad &#124;f(x)-f(y)&#124; \le k&#124;x-y&#124;$$
+$$
+\forall x, y \quad |f(x)-f(y)| \le k|x-y|
+$$
 
 </div>
 
 ex : <span class="trnote" data-type="inferé" data-page="011" data-note="fonction valeur absolue">$x \mapsto &#124;x&#124;$</span> est 1-lipschitzienne
 
-$$&#124;&#124;x&#124; - &#124;x'&#124;&#124; \le &#124;x-x'&#124;$$
+$$
+||x| - |x'|| \le |x-x'|
+$$
 
 égalité : <span class="trnote" data-type="inferé" data-page="011" data-note="cohérence : égalité si même signe">si $xx' \ge 0$ alors égalité, si $xx' < 0$ alors pas d'égalité</span>
 
@@ -728,7 +752,9 @@ pour $\varepsilon > 0$ : $&#124;x-y&#124; < \frac{\varepsilon}{k+1} \Rightarrow 
 
 La réciproque est fausse :
 
-$$\left&#124;\frac{\sqrt{x}-\sqrt{y}}{x-y}\right&#124; \to +\infty\ \text{quand } x \to 0$$
+$$
+\left|\frac{\sqrt{x}-\sqrt{y}}{x-y}\right| \to +\infty\ \text{quand } x \to 0
+$$
 
 donc on ne peut pas avoir $&#124;\sqrt{x}&#124; \le k&#124;x&#124;$
 
@@ -769,9 +795,13 @@ récurrence : $u_n$ est définie et $u_n \in I$ ; si $u_n \in I$ alors $f(u_n)$ 
 
 Soit $\ell$ le point fixe.
 
-$$&#124;u&#95;{n+1} - \ell&#124; = &#124;f(u_n) - f(\ell)&#124; \le k&#124;u_n - \ell&#124;$$
+$$
+|u_{n+1} - \ell| = |f(u_n) - f(\ell)| \le k|u_n - \ell|
+$$
 
-$$&#124;u_n - \ell&#124; \le k^n &#124;u_0 - \ell&#124; \quad \text{avec } k < 1$$
+$$
+|u_n - \ell| \le k^n |u_0 - \ell| \quad \text{avec } k < 1
+$$
 
 donc $u_n - \ell \to 0$, $u_n \to \ell$
 
@@ -781,15 +811,25 @@ donc $u_n - \ell \to 0$, $u_n \to \ell$
 
 <span class="bloc-titre">Remarque</span>
 
-$$&#124;u&#95;{n+1} - u_n&#124; \le k&#124;u_n - u&#95;{n-1}&#124;$$
+$$
+|u_{n+1} - u_n| \le k|u_n - u_{n-1}|
+$$
 
-$$\le k^n &#124;u_1 - u_0&#124;$$
+$$
+\le k^n |u_1 - u_0|
+$$
 
-$$&#124;u_n - u_p&#124; \le \sum&#95;{i=p}^{n-1} &#124;u&#95;{i+1} - u_i&#124;$$
+$$
+|u_n - u_p| \le \sum_{i=p}^{n-1} |u_{i+1} - u_i|
+$$
 
-$$&#124;u_n - u_p&#124; \le &#124;u_1 - u_0&#124; \sum&#95;{i=p}^{n-1} k^i$$
+$$
+|u_n - u_p| \le |u_1 - u_0| \sum_{i=p}^{n-1} k^i
+$$
 
-$$&#124;u_n - u_p&#124; \le &#124;u_1 - u_0&#124; k^p \left(\frac{1-k^{n-p}}{1-k}\right) \le \frac{&#124;u_1-u_0&#124;}{1-k} k^p$$
+$$
+|u_n - u_p| \le |u_1 - u_0| k^p \left(\frac{1-k^{n-p}}{1-k}\right) \le \frac{|u_1-u_0|}{1-k} k^p
+$$
 
 en faisant tendre $p \to +\infty$ : $&#124;u_p - \ell&#124; \le \frac{&#124;u_1-u_0&#124;}{1-k} k^p$
 

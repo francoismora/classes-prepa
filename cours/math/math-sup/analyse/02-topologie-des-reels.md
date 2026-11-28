@@ -31,7 +31,9 @@ $$\forall x \in A, \exists \varepsilon > 0, \quad ]x-\varepsilon, x+\varepsilon[
 
 Pour $x \in ]a,b[$, on prend
 
-$$\varepsilon = \dfrac{\min(&#124;x-a&#124;, &#124;x-b&#124;)}{2}$$
+$$
+\varepsilon = \dfrac{\min(|x-a|, |x-b|)}{2}
+$$
 
 </div>
 
@@ -148,11 +150,11 @@ Toute intersection quelconque de fermés est fermée ; une réunion finie de fer
 
 Soit $(F_i)&#95;{i \in I}$ une famille de fermés.
 
-$${}^c\left(\bigcap&#95;{i \in I} F_i\right) = \bigcup&#95;{i \in I} {}^c F_i$$
+$${}^c\left(\bigcap_{i \in I} F_i\right) = \bigcup_{i \in I} {}^c F_i$$
 
 réunion d'ouverts $\Rightarrow$ ouvert.
 
-$${}^c\left(\bigcup&#95;{i \in I} F_i\right) = \bigcap&#95;{i \in I} {}^c F_i$$
+$${}^c\left(\bigcup_{i \in I} F_i\right) = \bigcap_{i \in I} {}^c F_i$$
 
 intersection finie d'ouverts $\Rightarrow$ ouvert.
 

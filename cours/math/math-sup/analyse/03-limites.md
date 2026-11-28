@@ -33,15 +33,21 @@ Différents cas :
 
 - $x_0 \in \mathbb{R}$, $l \in \mathbb{R}$ :
 
-$$\forall \varepsilon > 0, \exists \alpha > 0, \forall x \in A, \quad &#124;x - x_0&#124; \le \alpha \Rightarrow &#124;f(x) - l&#124; \le \varepsilon$$
+$$
+\forall \varepsilon > 0, \exists \alpha > 0, \forall x \in A, \quad |x - x_0| \le \alpha \Rightarrow |f(x) - l| \le \varepsilon
+$$
 
 - $x_0 \in \mathbb{R}$, $l = +\infty$ :
 
-$$\forall b \in \mathbb{R}, \exists \alpha > 0, \forall x \in A, \quad &#124;x - x_0&#124; < \alpha \Rightarrow f(x) > b$$
+$$
+\forall b \in \mathbb{R}, \exists \alpha > 0, \forall x \in A, \quad |x - x_0| < \alpha \Rightarrow f(x) > b
+$$
 
 - $x_0 = +\infty$, $l \in \mathbb{R}$ :
 
-$$\forall \varepsilon > 0, \exists b \in \mathbb{R}, \forall x \in A, \ (x > b \Rightarrow &#124;f(x) - l&#124; \le \varepsilon)$$
+$$
+\forall \varepsilon > 0, \exists b \in \mathbb{R}, \forall x \in A, \ (x > b \Rightarrow |f(x) - l| \le \varepsilon)
+$$
 
 - $x_0 = +\infty$, $l = +\infty$ :
 
@@ -146,11 +152,15 @@ $f(x) \to \ell$ ($x \to x_0$, $x \in A$) ssi pour toute suite $(x_n)$ telle que 
 
 On suppose $\lim\limits&#95;{x \to x_0,\ x \in A} f(x) = \ell$ ; cas $\ell \in \mathbb{R}$, $x_0 \in \mathbb{R}$ :
 
-<span class="trnote" data-type="corrigé" data-page="006" data-note="« &lt; α » corrigé en « ≤ α » : le scan 006 écrit (1) |x−x₀| ≤ α ⇒ |f(x)−l| ≤ ε, cohérent avec la définition du 1er cas.">$$\forall \varepsilon > 0, \exists \alpha > 0, \forall x \in A, \quad &#124;x - x_0&#124; \le \alpha \Rightarrow &#124;f(x) - \ell&#124; \le \varepsilon \quad (1)$$</span>
+<span class="trnote" data-type="corrigé" data-page="006" data-note="« &lt; α » corrigé en « ≤ α » : le scan 006 écrit (1) |x−x₀| ≤ α ⇒ |f(x)−l| ≤ ε, cohérent avec la définition du 1er cas.">$$
+\forall \varepsilon > 0, \exists \alpha > 0, \forall x \in A, \quad |x - x_0| \le \alpha \Rightarrow |f(x) - \ell| \le \varepsilon \quad (1)
+$$</span>
 
 Soit $(x_n)$ avec $x_n \in A$ et $x_n \to x_0$ :
 
-<span class="trnote" data-type="corrigé" data-page="006" data-note="« &lt; ε′ » corrigé en « ≤ ε′ » : le scan 006 écrit (2) |xₙ−x₀| ≤ ε′, cohérent avec la ligne suivante « |xₙ−x₀| ≤ α ».">$$\forall \varepsilon' > 0, \exists N \in \mathbb{N}, \forall n \geq N, \quad &#124;x_n - x_0&#124; \le \varepsilon' \quad (2)$$</span>
+<span class="trnote" data-type="corrigé" data-page="006" data-note="« &lt; ε′ » corrigé en « ≤ ε′ » : le scan 006 écrit (2) |xₙ−x₀| ≤ ε′, cohérent avec la ligne suivante « |xₙ−x₀| ≤ α ».">$$
+\forall \varepsilon' > 0, \exists N \in \mathbb{N}, \forall n \geq N, \quad |x_n - x_0| \le \varepsilon' \quad (2)
+$$</span>
 
 Soit $\varepsilon > 0$ et $\alpha$ associé à $\varepsilon$ dans (1). Appliquons (2) avec $\varepsilon' = \alpha$ : $\exists N \in \mathbb{N}, \forall n \geq N, &#124;x_n - x_0&#124; \le \alpha$, donc $\exists N \in \mathbb{N}, \forall n \geq N, &#124;f(x_n) - \ell&#124; \le \varepsilon$ : $f(x_n) \to \ell$ ($n \to +\infty$).
 
@@ -179,7 +189,7 @@ Soit $f : A \subset \bar{\mathbb{R}} \to \bar{\mathbb{R}}$ ; soit $x_0 \in A \ca
 
 $f(x)$ tend vers $\ell$ à droite quand $x$ tend vers $x_0$ ssi
 
-<span class="trnote" data-type="corrigé" data-page="007" data-note="« x ≥ x₀, » retiré de la définition (redondant avec x ∈ ]x₀,+∞[) : le scan 007 définit la limite à droite par lim_{x→x₀, x∈A∩]x₀,+∞[} ; la variante « x > x₀, x ∈ A » est la ligne « On note aussi » ci-dessous.">$$\lim\limits&#95;{x \to x_0,\ x \in A \cap \left]x_0, +\infty\right[} f(x) = \ell$$</span>
+<span class="trnote" data-type="corrigé" data-page="007" data-note="« x ≥ x₀, » retiré de la définition (redondant avec x ∈ ]x₀,+∞[) : le scan 007 définit la limite à droite par lim_{x→x₀, x∈A∩]x₀,+∞[} ; la variante « x > x₀, x ∈ A » est la ligne « On note aussi » ci-dessous.">$$\lim\limits_{x \to x_0,\ x \in A \cap \left]x_0, +\infty\right[} f(x) = \ell$$</span>
 
 On note aussi $\lim\limits&#95;{x \to x_0,\ x > x_0,\ x \in A} f(x)$, ou $f(x_0 + 0)$.
 
@@ -189,7 +199,7 @@ On note aussi $\lim\limits&#95;{x \to x_0,\ x > x_0,\ x \in A} f(x)$, ou $f(x_0 
 
 $f : A \subset \bar{\mathbb{R}} \to \bar{\mathbb{R}}$, $\ell \in \bar{\mathbb{R}}$, $x_0 \in \left]-\infty, +\infty\right[ \cap \bar{A}$ : $f$ tend vers $\ell$ à gauche quand $x$ tend vers $x_0$ ssi
 
-<span class="trnote" data-type="corrigé" data-page="007" data-note="« x < x₀, » retiré de la définition (redondant avec x ∈ ]−∞,x₀[) : le scan 007 définit la limite à gauche par lim_{x→x₀, x∈A∩]−∞,x₀[} ; la variante « x < x₀, x ∈ A » est la ligne « Notation » ci-dessous.">$$\lim\limits&#95;{x \to x_0,\ x \in A \cap \left]-\infty, x_0\right[} f(x) = \ell$$</span>
+<span class="trnote" data-type="corrigé" data-page="007" data-note="« x < x₀, » retiré de la définition (redondant avec x ∈ ]−∞,x₀[) : le scan 007 définit la limite à gauche par lim_{x→x₀, x∈A∩]−∞,x₀[} ; la variante « x < x₀, x ∈ A » est la ligne « Notation » ci-dessous.">$$\lim\limits_{x \to x_0,\ x \in A \cap \left]-\infty, x_0\right[} f(x) = \ell$$</span>
 
 Notation : $\lim\limits&#95;{x \to x_0,\ x < x_0,\ x \in A} f(x) = \ell$, ou $f(x_0 - 0)$.
 
@@ -385,7 +395,7 @@ La réciproque est fausse sauf si $l = 0$.
 
 Soit $f : \left]a,b\right[ \to \mathbb{R}$, $f$ croissante. Alors $f(x)$ admet une limite quand $x$ tend vers $b$ et cette limite vaut
 
-$$l = \sup&#92;&#123; f(x) \mid x \in \left]a,b\right[ &#92;&#125;$$
+$$l = \sup\{ f(x) \mid x \in \left]a,b\right[ \}$$
 
 </div>
 
@@ -408,7 +418,9 @@ On utilisera la propriété selon :
 
 **1ᵉʳ cas** : $l \in \mathbb{R}$. On veut démontrer
 
-$$\forall \varepsilon > 0, \exists V \in \mathcal{V}(b), \forall x \in \left]a,b\right[,\ x \in V \Rightarrow &#124;f(x) - l&#124; \le \varepsilon$$
+$$
+\forall \varepsilon > 0, \exists V \in \mathcal{V}(b), \forall x \in \left]a,b\right[,\ x \in V \Rightarrow |f(x) - l| \le \varepsilon
+$$
 
 $l = \sup\limits&#95;{x \in \left]a,b\right[} f(x)$ donc $\forall \varepsilon > 0, \exists x_1 \in \left]a,b\right[$ tel que $l - \varepsilon < f(x_1) < l$.
 
@@ -457,7 +469,7 @@ Dans tout le paragraphe on considère $f : A \subset \bar{\mathbb{R}} \to \bar{\
 
 Si $\lim\limits&#95;{x_0} f = l \in \mathbb{R}$ et $\lim\limits&#95;{x_0} g = m \in \mathbb{R}$ alors
 
-$$\lim&#95;{x_0} f + g = l + m \qquad \lim&#95;{x_0} fg = lm \qquad \forall \lambda \in \mathbb{R},\ \lim&#95;{x_0} \lambda f = \lambda l$$
+$$\lim_{x_0} f + g = l + m \qquad \lim_{x_0} fg = lm \qquad \forall \lambda \in \mathbb{R},\ \lim_{x_0} \lambda f = \lambda l$$
 
 </div>
 
@@ -469,7 +481,9 @@ Soit $\varepsilon > 0$ (avec $\varepsilon < 1$). Soit $U \in \mathcal{V}(x_0)$ t
 
 Alors
 
-<span class="trnote" data-type="corrigé" data-page="015" data-note="Facteur « |l+f(x)| » corrigé en « |f(x)| » : le scan 015 écrit |f(x)g(x)−lm| ≤ |m||f(x)−l| + |g(x)−m||f(x)| ≤ |m|ε + (|l|+ε)ε ≤ (|m|+|l|+1)ε (ε&lt;1) — la factorisation fg−lm = m(f−l) + f(g−m) impose |f(x)|.">$$\forall x \in A \cap U \cap U', \quad &#124;f(x)g(x) - lm&#124; \le &#124;m&#124;&#124;f(x)-l&#124; + &#124;g(x)-m&#124;&#124;f(x)&#124; \le (&#124;m&#124;+&#124;l&#124;+1)\varepsilon$$</span>
+<span class="trnote" data-type="corrigé" data-page="015" data-note="Facteur « |l+f(x)| » corrigé en « |f(x)| » : le scan 015 écrit |f(x)g(x)−lm| ≤ |m||f(x)−l| + |g(x)−m||f(x)| ≤ |m|ε + (|l|+ε)ε ≤ (|m|+|l|+1)ε (ε&lt;1) — la factorisation fg−lm = m(f−l) + f(g−m) impose |f(x)|.">$$
+\forall x \in A \cap U \cap U', \quad |f(x)g(x) - lm| \le |m||f(x)-l| + |g(x)-m||f(x)| \le (|m|+|l|+1)\varepsilon
+$$</span>
 
 </div>
 
@@ -564,7 +578,7 @@ Si $f$ et $g$ sont dans $\mathcal{F}&#95;{x_0}$, il existe un voisinage de $x_0$
 Soit $f$ et $g \in \mathcal{F}&#95;{x_0}$. On dit que $f$ est négligeable devant $g$, ou que $g$ est prépondérante devant $f$, ssi
 
 $$\forall \varepsilon > 0, \exists U \in \mathcal{V}(x_0), \forall x 
-\in U \cap A, \quad &#124;f(x)&#124; \le \varepsilon &#124;g(x)&#124;$$
+\in U \cap A, \quad |f(x)| \le \varepsilon |g(x)|$$
 
 </div>
 
@@ -984,7 +998,7 @@ Dans une relation de comparaison, on peut remplacer une fonction $f$ par une fon
 
 <span class="bloc-titre">Démonstration</span>
 
-$$\ln x = \int_1^x \frac{1}{t}&#92;&#44;dt = \int_1^{\sqrt{x}} \frac{1}{t}&#92;&#44;dt + \int&#95;{\sqrt{x}}^x \frac{1}{t}&#92;&#44;dt$$
+$$\ln x = \int_1^x \frac{1}{t}\,dt = \int_1^{\sqrt{x}} \frac{1}{t}\,dt + \int_{\sqrt{x}}^x \frac{1}{t}\,dt$$
 
 Pour $x \geq 1$ : $0 \leq \ln x \leq \sqrt{x} + \frac{1}{\sqrt{x}}(x - \sqrt{x})$, donc $0 \leq \frac{\ln x}{x} \leq \frac{2}{\sqrt{x}} - \frac{1}{x}$.
 
@@ -1031,7 +1045,9 @@ Si $l = +\infty$ : $f = \varphi g$ avec $\varphi \to 1$ ; $\ln f = \ln \varphi +
 
 On dira que $u_n = o(v_n)$ ($u_n$ négligeable devant $v_n$) si
 
-$$\forall \varepsilon > 0, \exists N \in \mathbb{N}, \forall n \geq N, \quad &#124;u_n&#124; \le \varepsilon &#124;v_n&#124;$$
+$$
+\forall \varepsilon > 0, \exists N \in \mathbb{N}, \forall n \geq N, \quad |u_n| \le \varepsilon |v_n|
+$$
 
 </div>
 
@@ -1110,7 +1126,7 @@ $$f : \mathbb{R} 	o \mathbb{R}, \quad x \mapsto \begin{cases} x & \text{si } x \
 </li>
 <li>Soit $g$ et $h$ définies sur $\mathbb{R}$ par :
 
-$$h(x) = \begin{cases} 0 & \text{si } \exists n \in \mathbb{N}^&#42;,\ x = \frac{1}{n} \\ x & \text{sinon} \end{cases} \qquad g(x) = 1 - E(x) \cdot E(1-x)$$
+$$h(x) = \begin{cases} 0 & \text{si } \exists n \in \mathbb{N}^*,\ x = \frac{1}{n} \\ x & \text{sinon} \end{cases} \qquad g(x) = 1 - E(x) \cdot E(1-x)$$
 
 <ol>
 <li>Calculer $g(x)$. Montrer que $\lim\limits&#95;{\substack{x \to 0 \\ x \neq 0}} g(x)$ existe.</li>
@@ -1179,7 +1195,7 @@ $$\sqrt{x^3 + ax^2 + bx + c} - mx\sqrt{x+2}$$
 </li>
 <li>Montrer que
 
-$$\sum&#95;{k=1}^{n} k! \sim n!$$
+$$\sum_{k=1}^{n} k! \sim n!$$
 
 </li>
 <li>Soit $S_n = \sum\limits&#95;{k=1}^{n} \frac{1}{k}$ et $u_n = S_n - \ln(n)$.
