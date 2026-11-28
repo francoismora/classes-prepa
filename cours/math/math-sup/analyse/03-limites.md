@@ -695,7 +695,7 @@ Sur $U \cap V$ : $f_1 f_2 = \varphi_1 \varphi_2&#92;&#44; g_1 g_2$ et $\varphi_1
 
 <span class="bloc-titre">Définition</span>
 
-On dit que $g$ domine $f$ ssi il existe $U \in \mathcal{V}(x_0)$ et $k \in \mathbb{R}_+$ tels que $\forall x \in U$, $&#124;f(x)&#124; \le k&#124;g(x)&#124;$.
+On dit que $g$ domine $f$ ssi il existe $U \in \mathcal{V}(x_0)$ et $k \in \mathbb{R}&#95;+$ tels que $\forall x \in U$, $&#124;f(x)&#124; \le k&#124;g(x)&#124;$.
 
 Notation : $f = O(g)$.
 
@@ -717,7 +717,7 @@ Si $f = o(g)$ et $g = O(h)$ alors $f = o(h)$ ; si $f = O(g)$ et $g = o(h)$ alors
 
 <span class="bloc-titre">Démonstration</span>
 
-$\exists U \in \mathcal{V}(x_0)$ tel que $&#124;g(x)&#124; \le k&#124;h(x)&#124;$ ($k \in \mathbb{R}_+$ fixé) ; et $\forall \varepsilon > 0, \exists V \in \mathcal{V}(x_0)$ tel que $&#124;f(x)&#124; \le \varepsilon &#124;g(x)&#124;$.
+$\exists U \in \mathcal{V}(x_0)$ tel que $&#124;g(x)&#124; \le k&#124;h(x)&#124;$ ($k \in \mathbb{R}&#95;+$ fixé) ; et $\forall \varepsilon > 0, \exists V \in \mathcal{V}(x_0)$ tel que $&#124;f(x)&#124; \le \varepsilon &#124;g(x)&#124;$.
 
 Alors $\forall \varepsilon > 0,\ \forall x \in U \cap V$, $&#124;f(x)&#124; \le \varepsilon k &#124;h(x)&#124;$, donc $f = o(h)$.
 
@@ -943,7 +943,7 @@ $f_i = o(f_1)$ pour $i \geq 2$ ; $f_1 + f_2 + \ldots + f_n = o(f_1)$ (nombre fin
 
 <span class="bloc-titre">Propriété 7</span>
 
-Si $f_i \sim \lambda_i g$, $i \in [\![1,n]\!]$, $\lambda_i \in \mathbb{R}$, avec $\lambda = \sum\limits&#95;{i=1}^{n} \lambda_i$ :
+Si $f_i \sim \lambda_i g$, $i \in [&#92;&#33;[1,n]&#92;&#33;]$, $\lambda_i \in \mathbb{R}$, avec $\lambda = \sum\limits&#95;{i=1}^{n} \lambda_i$ :
 
 - 1ᵉʳ cas : $\lambda \neq 0$ alors $S = \sum\limits&#95;{i=1}^n f_i \sim \lambda g$ ;
 - 2ᵉ cas : $\lambda = 0$ alors $S = o(g)$.
@@ -1024,7 +1024,7 @@ Pour $x > 0$ : $\frac{x^\alpha}{e^{\beta x}} = e^{\alpha \ln x - \beta x} \under
 
 <span class="bloc-titre">Démonstration</span>
 
-$\ln f$ et $\ln g$ sont définies au voisinage de $x_0$ ; $\ln g \to \ln l \neq 0$ ; $\ln g$ ne s'annule pas dans un voisinage de $x_0$ ; $\frac{\ln f}{\ln g} \to \frac{\ln l}{\ln l} = 1$ donc $\ln f \sim \ln g$ (si $l \in \mathbb{R}_+^&#42;$).
+$\ln f$ et $\ln g$ sont définies au voisinage de $x_0$ ; $\ln g \to \ln l \neq 0$ ; $\ln g$ ne s'annule pas dans un voisinage de $x_0$ ; $\frac{\ln f}{\ln g} \to \frac{\ln l}{\ln l} = 1$ donc $\ln f \sim \ln g$ (si $l \in \mathbb{R}&#95;+^&#42;$).
 
 Si $l = +\infty$ : $f = \varphi g$ avec $\varphi \to 1$ ; $\ln f = \ln \varphi + \ln g$ ; $\ln \varphi = o(\ln g)$ car $\ln g \to +\infty$ ; donc $\ln f - \ln g = o(\ln g)$, c'est-à-dire $\ln f \sim \ln g$.
 
@@ -1077,7 +1077,7 @@ On dira que $u_n$ est équivalente à $v_n$ si $u_n - v_n = o(v_n)$ (noté $u_n 
 
 <span class="bloc-titre">Définition 3</span>
 
-On dira que $u_n$ est dominée par $v_n$ ($u_n = O(v_n)$) si $\exists k \in \mathbb{R}_+$ tel que $\exists N \in \mathbb{N}, \forall n \geq N, &#124;u_n&#124; \le k&#124;v_n&#124;$.
+On dira que $u_n$ est dominée par $v_n$ ($u_n = O(v_n)$) si $\exists k \in \mathbb{R}&#95;+$ tel que $\exists N \in \mathbb{N}, \forall n \geq N, &#124;u_n&#124; \le k&#124;v_n&#124;$.
 
 </div>
 

@@ -49,9 +49,9 @@ $L_\sigma$ est la longueur de la ligne brisée $A_0, \dots, A_n$ inscrite dans $
 
 <span class="bloc-titre">Définition</span>
 
-On dit que $\Gamma$ est rectifiable si $\{L_\sigma \mid \sigma \in \gamma([a;b])\}$ est majoré.
+On dit que $\Gamma$ est rectifiable si $&#92;&#123;L_\sigma \mid \sigma \in \gamma([a;b])&#92;&#125;$ est majoré.
 
-La quantité $\ell(\Gamma) = \sup\{L_\sigma \mid \sigma \in \gamma([a;b])\}$
+La quantité $\ell(\Gamma) = \sup&#92;&#123;L_\sigma \mid \sigma \in \gamma([a;b])&#92;&#125;$
 
 </div>
 
@@ -73,15 +73,15 @@ $\Gamma'$ sous-arc de support de $\gamma'([c,d], \vec F)$ avec $[c,d] \subset [a
 
 soit $\sigma'$ subd de $[c,d]$
 
-$\sigma = \sigma' \cup \{a,b\}$ subdivision de $[a,b]$
+$\sigma = \sigma' \cup &#92;&#123;a,b&#92;&#125;$ subdivision de $[a,b]$
 
 $L_\sigma = AC + L_{\sigma'} + DB$
 
 $L_{\sigma'} \le L_\sigma \le \ell(\Gamma)$, $\Gamma$ est rectifiable
 
-donc $\{L_{\sigma'} \mid \sigma' \in \gamma([c,d])\}$ est majoré, $\Gamma'$ est rectifiable
+donc $&#92;&#123;L_{\sigma'} \mid \sigma' \in \gamma([c,d])&#92;&#125;$ est majoré, $\Gamma'$ est rectifiable
 
-et $\ell(\Gamma') = \sup\{L_{\sigma'} \mid \sigma' \in \gamma([c,d])\} \le \ell(\Gamma)$
+et $\ell(\Gamma') = \sup&#92;&#123;L_{\sigma'} \mid \sigma' \in \gamma([c,d])&#92;&#125; \le \ell(\Gamma)$
 
 </div>
 
@@ -119,13 +119,13 @@ $\Gamma_1$ et $\Gamma_2$ sont rectifiables
 
 $L_\sigma \le \ell(\Gamma_1) + \ell(\Gamma_2)$
 
-$\{L_\sigma \mid \sigma \in \gamma([a,b])\}$ majoré par $\ell(\Gamma_1) + \ell(\Gamma_2)$
+$&#92;&#123;L_\sigma \mid \sigma \in \gamma([a,b])&#92;&#125;$ majoré par $\ell(\Gamma_1) + \ell(\Gamma_2)$
 
 donc $\Gamma$ est rectifiable et $\ell(\Gamma) \le \ell(\Gamma_1) + \ell(\Gamma_2)$
 
 (2) $\ell(\Gamma) = \ell(\Gamma_1) + \ell(\Gamma_2)$
 
-Rappel : <span class="trnote" data-type="inferé" data-page="002">$\forall M \in \Gamma,\ \exists t \in [a,b]$ tq $M = \vec F(t)$</span> ; $\ell(\Gamma) = \sup\{L_\sigma \mid \sigma \in \gamma([a,b])\}$
+Rappel : <span class="trnote" data-type="inferé" data-page="002">$\forall M \in \Gamma,\ \exists t \in [a,b]$ tq $M = \vec F(t)$</span> ; $\ell(\Gamma) = \sup&#92;&#123;L_\sigma \mid \sigma \in \gamma([a,b])&#92;&#125;$
 
 Soit $\varepsilon > 0$
 
@@ -151,7 +151,7 @@ $$\ell(\Gamma) = \int_a^b \lVert \vec F'(t)\rVert\,dt$$
 
 <span class="bloc-titre">Remarque</span>
 
-Dans le cas où $\vec F$ <span class="trnote" data-type="corrigé" data-page="002" data-note="Scan 001verso : « F⃗ est C¹ » (introduit F' continue puis la continuité de ‖F'(t)‖) ; « n'est pas C¹ : Γ n'est pas rectifiable » était une inférence erronée (un arc non C¹ peut être rectifiable).">est $C^1$ : $\vec F'$ continue ;</span> $\lVert\cdot\rVert$ (norme euclidienne) est continue, <span class="trnote" data-type="corrigé" data-page="002" data-note="Scan 001verso : « t ↦ ‖F⃗'(t)‖ continue sur [a;b] » — norme et prime omises dans la transcription.">$t \mapsto \lVert\vec F'(t)\rVert$ continue sur $[a;b]$</span>, $t \mapsto \int_a^t \lVert\vec F'(t)\rVert\,dt$ est bien définie.
+Dans le cas où $\vec F$ <span class="trnote" data-type="corrigé" data-page="002" data-note="Scan 001verso : « F⃗ est C¹ » (introduit F' continue puis la continuité de ‖F'(t)‖) ; « n'est pas C¹ : Γ n'est pas rectifiable » était une inférence erronée (un arc non C¹ peut être rectifiable).">est $C^1$ : $\vec F'$ continue ;</span> $\lVert\cdot\rVert$ (norme euclidienne) est continue, <span class="trnote" data-type="corrigé" data-page="002" data-note="Scan 001verso : « t ↦ ‖F⃗'(t)‖ continue sur [a;b] » — norme et prime omises dans la transcription.">$t \mapsto \lVert\vec F'(t)\rVert$ continue sur $[a;b]$</span>, $t \mapsto \int_a^t \lVert\vec F'(t)\rVert&#92;&#44;dt$ est bien définie.
 
 </div>
 
@@ -173,9 +173,9 @@ $$\le \sum_{i=0}^{n-1} \int_{t_i}^{t_{i+1}} \lVert \vec F'(t)\rVert\,dt \le \int
 
 $$L_\sigma \le \sum_{i=0}^{n-1} \int_{t_i}^{t_{i+1}} \lVert \vec F'(t)\rVert\,dt \le \int_a^b \lVert \vec F'(t)\rVert\,dt$$
 
-$\Gamma$ est rectifiable et $\ell(\Gamma) \le \int_a^b \lVert\vec F'(t)\rVert\,dt$
+$\Gamma$ est rectifiable et $\ell(\Gamma) \le \int_a^b \lVert\vec F'(t)\rVert&#92;&#44;dt$
 
-(2) $\ell(\Gamma) = \int_a^b \lVert\vec F'(t)\rVert\,dt$
+(2) $\ell(\Gamma) = \int_a^b \lVert\vec F'(t)\rVert&#92;&#44;dt$
 
 Soit $\ell(t)$ la fonction qui à $t$ associe la longueur de l'arc $\widehat{A(a)A(t)}$ ; $\ell$ est dérivable de dérivée $\lVert\vec F'(t)\rVert$.
 
@@ -183,13 +183,13 @@ Soit $t \in [a,b]$, $h > 0$, $t+h \in [a,b]$
 
 $\ell(t+h) - \ell(t) = \ell(\widehat{A(t)A(t+h)})$
 
-$\lVert \overrightarrow{A(t)A(t+h)}\rVert \le \ell(t+h) - \ell(t) \le \int_t^{t+h} \lVert\vec F'(t)\rVert\,dt$ (d'après, pour $t \le t+h$)
+$\lVert \overrightarrow{A(t)A(t+h)}\rVert \le \ell(t+h) - \ell(t) \le \int_t^{t+h} \lVert\vec F'(t)\rVert&#92;&#44;dt$ (d'après, pour $t \le t+h$)
 
-$\lVert \vec F(t+h) - \vec F(t)\rVert \le \ell(t+h) - \ell(t) \le \int_t^{t+h} \lVert\vec F'(t)\rVert\,dt$
+$\lVert \vec F(t+h) - \vec F(t)\rVert \le \ell(t+h) - \ell(t) \le \int_t^{t+h} \lVert\vec F'(t)\rVert&#92;&#44;dt$
 
-$h \to 0^+$ : $\left\lVert \frac{\vec F(t+h)-\vec F(t)}{h}\right\rVert \le \frac{\ell(t+h)-\ell(t)}{h} \le \frac{1}{h}\int_t^{t+h} \lVert\vec F'(t)\rVert\,dt$
+$h \to 0^+$ : $\left\lVert \frac{\vec F(t+h)-\vec F(t)}{h}\right\rVert \le \frac{\ell(t+h)-\ell(t)}{h} \le \frac{1}{h}\int_t^{t+h} \lVert\vec F'(t)\rVert&#92;&#44;dt$
 
-Théorème de la moyenne : $\lVert\vec F'(t)\rVert$ est continue donc $\frac{1}{h}\int_t^{t+h} \lVert\vec F'(t)\rVert\,dt = \lVert\vec F'(\xi)\rVert$, $\xi \in [t, t+h]$
+Théorème de la moyenne : $\lVert\vec F'(t)\rVert$ est continue donc $\frac{1}{h}\int_t^{t+h} \lVert\vec F'(t)\rVert&#92;&#44;dt = \lVert\vec F'(\xi)\rVert$, $\xi \in [t, t+h]$
 
 $\vec F$ $C^1$ donc $\left\lVert \frac{\vec F(t+h)-\vec F(t)}{h}\right\rVert \xrightarrow[h \to 0]{} \lVert\vec F'(t)\rVert$
 
@@ -199,13 +199,13 @@ On a obtenu pour $h < 0$ le même résultat : $\frac{\ell(t+h)-\ell(t)}{h} \xrig
 
 $\ell$ est dérivable et $\ell'(t) = \lVert\vec F'(t)\rVert$
 
-$\ell(t) = \int_a^t \lVert\vec F'(u)\rVert\,du + c$
+$\ell(t) = \int_a^t \lVert\vec F'(u)\rVert&#92;&#44;du + c$
 
 $\ell(a) = \widehat{AA} = 0$ d'où $c = 0$
 
-$\ell(t) = \int_a^t \lVert\vec F'(t)\rVert\,dt$
+$\ell(t) = \int_a^t \lVert\vec F'(t)\rVert&#92;&#44;dt$
 
-et pour $t = b$ : $\ell(\Gamma) = \int_a^b \lVert\vec F'(t)\rVert\,dt$
+et pour $t = b$ : $\ell(\Gamma) = \int_a^b \lVert\vec F'(t)\rVert&#92;&#44;dt$
 
 </div>
 
@@ -265,7 +265,7 @@ $$\bar y = \iiint_{\text{objet}} y\,\delta(x,y,z)\,dx\,dy\,dz$$
 
 $$\bar z = \iiint_{\text{objet}} z\,\delta(x,y,z)\,dx\,dy\,dz$$
 
-$\Delta$ une droite ou un point : <span class="trnote" data-type="inferé" data-page="004">$I_\Delta = \iiint d(M(x,y,z), \Delta)^2\,\delta(x,y,z)\,dx\,dy\,dz$</span>
+$\Delta$ une droite ou un point : <span class="trnote" data-type="inferé" data-page="004">$I_\Delta = \iiint d(M(x,y,z), \Delta)^2&#92;&#44;\delta(x,y,z)&#92;&#44;dx&#92;&#44;dy&#92;&#44;dz$</span>
 
 </div>
 
@@ -275,7 +275,7 @@ $\Delta$ une droite ou un point : <span class="trnote" data-type="inferé" data-
 
 $\delta(x,y,z) = \frac{M}{\frac{4}{3}\pi R^3} = \delta$ (constante)
 
-$\bar x = \delta\iiint_{\mathcal B} z\,dx\,dy\,dz = 0$ par symétrie
+$\bar x = \delta\iiint_{\mathcal B} z&#92;&#44;dx&#92;&#44;dy&#92;&#44;dz = 0$ par symétrie
 
 $$I_z = \delta\iiint_{\mathcal B} \rho^2\sin^2\varphi\,d\rho\,d\varphi\,d\theta = \delta\int_0^R\int_0^\pi\int_0^{2\pi} \rho^2\sin^2\varphi\,d\rho\,d\varphi\,d\theta = \delta\int_0^R \rho^2\,d\rho \int_0^\pi \sin^2\varphi\,d\varphi \int_0^{2\pi} d\theta$$
 
@@ -289,7 +289,7 @@ $I_0 = I_x + I_y + I_z = 3I_z$, $\quad I_{x_0} = \frac{2}{3}I_z = \frac{2}{5}MR^
 
 <span class="bloc-titre">Paramétrage normal</span>
 
-On pose $s(t) = \int_a^t \lVert\vec F'(u)\rVert\,du$ ; $s$ bij de $[a,b]$ sur $[s(a), s(b)]$ car $s'(t) = \lVert\vec F'(t)\rVert > 0$
+On pose $s(t) = \int_a^t \lVert\vec F'(u)\rVert&#92;&#44;du$ ; $s$ bij de $[a,b]$ sur $[s(a), s(b)]$ car $s'(t) = \lVert\vec F'(t)\rVert > 0$
 
 $\vec F'$ ne s'annule pas (pas de point stationnaire)
 
@@ -299,7 +299,7 @@ $\vec G = \vec F \circ s^{-1}$ est un paramétrage de l'arc $\Gamma$ appelé **p
 
 $s \mapsto \vec G(s)$
 
-<span class="trnote" data-type="inferé" data-page="005">$s(\varphi(s)) = \int_a^{\varphi(s)} \lVert\vec F'(t)\rVert\,dt$, $\vec G = \vec F \circ \varphi^{-1}(s)$</span>
+<span class="trnote" data-type="inferé" data-page="005">$s(\varphi(s)) = \int_a^{\varphi(s)} \lVert\vec F'(t)\rVert&#92;&#44;dt$, $\vec G = \vec F \circ \varphi^{-1}(s)$</span>
 
 $$\vec G'(s) = \frac{\vec F'(\varphi(s))}{\lVert\vec F'(\varphi(s))\rVert}\quad \text{unitaire, dirigé dans le sens de parcours}$$
 

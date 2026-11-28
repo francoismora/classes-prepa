@@ -11,9 +11,9 @@ source: "Math/Math Sup/Analyse/07 Suites d'applications"
 pages: 12
 ---
 
-On se donne une suite d'applications $(f_n)_{n \in \mathbb{N}}$ avec $f_n : I \to \mathbb{R}$, $x \mapsto f_n(x)$.
+On se donne une suite d'applications $(f_n)&#95;{n \in \mathbb{N}}$ avec $f_n : I \to \mathbb{R}$, $x \mapsto f_n(x)$.
 
-ex : $t \mapsto t^n$, $(t^n)_{n \in \mathbb{N}}$ (suite)
+ex : $t \mapsto t^n$, $(t^n)&#95;{n \in \mathbb{N}}$ (suite)
 
 ## I. Convergence simple d'une suite d'applications
 
@@ -50,7 +50,7 @@ Dem : $0 \le &#124;f_n(x) - f(x)&#124; \le \mu_n$ donc $f_n(x) \to f(x)$ quand $
 
 **Csq** : Pour étudier la cv uniforme, on étudie d'abord la convergence simple ; si $(f_n)$ cv simplement vers $f$, on étudie alors $\mu_n = \sup_{x \in I} &#124;f_n(x) - f(x)&#124;$.
 
-ex : $(t^n)_{n \in \mathbb{N}}$ : $f_n(x) - f(x) = t^n - 0$ sur $]0,1[$ = 0 en 1. $\sup_{t \in ]0,1[} &#124;f_n(t) - f(t)&#124; = \sup &#124;t^n&#124; = 1$ donc ce n'est pas uniforme.
+ex : $(t^n)&#95;{n \in \mathbb{N}}$ : $f_n(x) - f(x) = t^n - 0$ sur $]0,1[$ = 0 en 1. $\sup_{t \in ]0,1[} &#124;f_n(t) - f(t)&#124; = \sup &#124;t^n&#124; = 1$ donc ce n'est pas uniforme.
 
 **T1** : Pour montrer une cv uniforme, on essaie de majorer &#124;f_n(x) - f(x)&#124; sur $I$ par une constante $\mu_n$ avec $\mu_n \to 0$ quand $n \to +\infty$.
 
@@ -77,7 +77,7 @@ ex 2 : <span class="trnote" data-type="inferé" data-page="003">$f_n(x) = n^n x 
 - si $x = 0$ : $f_n(0) = 0 \underset{n}{\longrightarrow} 0$
 - $f_n \underset{n}{\longrightarrow} f = 0$
 - $\sup_{x \in [a,b], b > a > 0} &#124;f_n(x)&#124; \le n^n b e^{-na} \to 0$ si $a > 0$
-- d'où $(f_n)$ converge uniformément sur tout $[a,b] \subset \mathbb{R}_+^&#42;$
+- d'où $(f_n)$ converge uniformément sur tout $[a,b] \subset \mathbb{R}&#95;+^&#42;$
 
 $$
 f_n'(x) = n^n e^{-nx} - n^{n+1}x\,e^{-nx} = e^{-nx}\left(n^n - n^{n+1}x\right) = n^n e^{-nx}(1 - nx)
@@ -91,11 +91,11 @@ f_n(x) & 0 \nearrow & \frac{n^{n-1}}{e} & \searrow 0
 \end{array}
 $$
 
-$\mu_n = \frac{n^{n-1}}{e}$ si $n \ge 1$ : il n'y a pas cvu sur $\mathbb{R}_+$
+$\mu_n = \frac{n^{n-1}}{e}$ si $n \ge 1$ : il n'y a pas cvu sur $\mathbb{R}&#95;+$
 
 *(Graphique : pics de $f_n$ de plus en plus écrasés.)* <span class="trnote" data-type="inferé" data-page="004">si $a > 0$ il y a cvu</span> *(sur $[a, +\infty[$).*
 
-*(Graphique : pics de même hauteur se décalant vers la droite — pas de cvu sur $\mathbb{R}_+$.)*
+*(Graphique : pics de même hauteur se décalant vers la droite — pas de cvu sur $\mathbb{R}&#95;+$.)*
 
 **Remarque** sur $[a, +\infty[$ : car pour $n \ge \frac{1}{a}$, <span class="trnote" data-type="corrigé" data-page="004" data-note="Scan 004 (002verso), remarque : « car pour n ≥ 1/a, |f_n(a)| &lt; n^n a e^{-na} » — c'est f_n(a) (maximum sur [a,+∞[), pas f_n(x), qui est écrit sur le scan">$&#124;f_n(a)&#124; < n^n a e^{-na}$</span>
 
@@ -148,26 +148,26 @@ $$
 
 **a) fcts en escalier**
 
-**Def** : On dit que $f : [a,b] \to \mathbb{R}$ est une fonction en escalier s'il existe une subdivision $x_0 < x_1 < \ldots < x_{n+1}$ de $[a,b]$ telle que $f&#124;_{]x_i, x_{i+1}[}$ soit constante.
+**Def** : On dit que $f : [a,b] \to \mathbb{R}$ est une fonction en escalier s'il existe une subdivision $x_0 < x_1 < \ldots < x_{n+1}$ de $[a,b]$ telle que $f&#124;&#95;{]x_i, x_{i+1}[}$ soit constante.
 
 *(Graphique : fonction en escalier.)*
 
-$\mathcal{E}_{[a,b]}$ : l'ensemble des fcts en escalier de $[a,b]$
+$\mathcal{E}&#95;{[a,b]}$ : l'ensemble des fcts en escalier de $[a,b]$
 
-**Prop** : $(\mathcal{E}_{[a,b]}, +, \times)$ est un sous-anneau de $\mathbb{R}^{[a,b]}$
+**Prop** : $(\mathcal{E}&#95;{[a,b]}, +, \times)$ est un sous-anneau de $\mathbb{R}^{[a,b]}$
 
-- $\forall \lambda \in \mathbb{R}$, $\forall f \in \mathcal{E}_{[a,b]}$ : $\lambda f \in \mathcal{E}_{[a,b]}$
-- $\forall f, g \in \mathcal{E}_{[a,b]}$ : $fg \in \mathcal{E}_{[a,b]}$
+- $\forall \lambda \in \mathbb{R}$, $\forall f \in \mathcal{E}&#95;{[a,b]}$ : $\lambda f \in \mathcal{E}&#95;{[a,b]}$
+- $\forall f, g \in \mathcal{E}&#95;{[a,b]}$ : $fg \in \mathcal{E}&#95;{[a,b]}$
 
-Dem : soit $f, g \in \mathcal{E}_{[a,b]}$
+Dem : soit $f, g \in \mathcal{E}&#95;{[a,b]}$
 
 $x_0 = a < x_1 < \ldots < x_n = b$ : subdivision associée à $f$
 
 $y_0 = a < y_1 < \ldots < y_m = b$ : « idem » à $g$
 
-sur $]x_i, x_{i+1}[$ : $\lambda f$ est constante, donc $\lambda f \in \mathcal{E}_{[a,b]}$
+sur $]x_i, x_{i+1}[$ : $\lambda f$ est constante, donc $\lambda f \in \mathcal{E}&#95;{[a,b]}$
 
-Soit $(z_0 < z_1 < \ldots < z_p)$ la subdivision de $[a,b]$ obtenue en réordonnant l'ensemble $&#92;&#123;x_i&#92;&#125;_{i=0,\ldots,n} \cup &#92;&#123;y_j&#92;&#125;_{j=0,\ldots,m}$
+Soit $(z_0 < z_1 < \ldots < z_p)$ la subdivision de $[a,b]$ obtenue en réordonnant l'ensemble $&#92;&#123;x_i&#92;&#125;&#95;{i=0,\ldots,n} \cup &#92;&#123;y_j&#92;&#125;&#95;{j=0,\ldots,m}$
 
 sur $]z_i, z_{i+1}[$ : $f$ et $g$ st constantes car
 
@@ -175,12 +175,12 @@ $]z_i, z_{i+1}[ \subset ]x_j, x_{j+1}[$ et $\subset ]y_k, y_{k+1}[$
 
 donc $f + g$ et $fg$ sont constantes
 
-- donc $\mathcal{E}_{[a,b]}$ est stable par $+$ et $\times$ ($\lambda = -1$)
-- $\mathbb{1}_{[a,b]}$ (fct constante égale à 1) est dans $\mathcal{E}_{[a,b]}$
+- donc $\mathcal{E}&#95;{[a,b]}$ est stable par $+$ et $\times$ ($\lambda = -1$)
+- $\mathbb{1}&#95;{[a,b]}$ (fct constante égale à 1) est dans $\mathcal{E}&#95;{[a,b]}$
 
 **b) fonctions affines par morceaux**
 
-**Def** : $f : [a,b] \to \mathbb{R}$ est affine par morceaux sur $[a,b]$ s'il existe une subdivision $x_0 = a < x_1 < \ldots < x_n = b$ de $[a,b]$ telle que $f&#124;_{]x_i, x_{i+1}[}$ soit affine ($i = 0, \ldots, n-1$)
+**Def** : $f : [a,b] \to \mathbb{R}$ est affine par morceaux sur $[a,b]$ s'il existe une subdivision $x_0 = a < x_1 < \ldots < x_n = b$ de $[a,b]$ telle que $f&#124;&#95;{]x_i, x_{i+1}[}$ soit affine ($i = 0, \ldots, n-1$)
 
 *(Graphique : fonction affine par morceaux.)*
 
@@ -188,13 +188,13 @@ donc $f + g$ et $fg$ sont constantes
 
 **c) fonctions continues par morceaux**
 
-**Def** : $f : [a,b] \to \mathbb{R}$ est continue par morceaux s'il existe une subdivision $x_0 = a < x_1 < \ldots < x_n = b$ telle que $f&#124;_{]x_i, x_{i+1}[}$ soit prolongeable en une fonction continue sur $[x_i, x_{i+1}]$ ($i = 0, \ldots, n-1$)
+**Def** : $f : [a,b] \to \mathbb{R}$ est continue par morceaux s'il existe une subdivision $x_0 = a < x_1 < \ldots < x_n = b$ telle que $f&#124;&#95;{]x_i, x_{i+1}[}$ soit prolongeable en une fonction continue sur $[x_i, x_{i+1}]$ ($i = 0, \ldots, n-1$)
 
 *(Graphique : fonction continue par morceaux.)*
 
 ### 2) Approximation
 
-**Prop 1** : Soit $f$ continue $[a,b] \to \mathbb{R}$. $\forall \varepsilon > 0$, $\exists \varphi_\varepsilon \in \mathcal{E}_{[a,b]}$, $\forall x \in [a,b]$, $&#124;f(x) - \varphi_\varepsilon(x)&#124; < \varepsilon$
+**Prop 1** : Soit $f$ continue $[a,b] \to \mathbb{R}$. $\forall \varepsilon > 0$, $\exists \varphi_\varepsilon \in \mathcal{E}&#95;{[a,b]}$, $\forall x \in [a,b]$, $&#124;f(x) - \varphi_\varepsilon(x)&#124; < \varepsilon$
 
 *(Graphique : approximation de $f$ par une fonction en escalier.)*
 
@@ -209,7 +209,7 @@ Dem : D'après Heine, $f$ est u.c. sur $[a,b]$
 
 *(Graphique : subdivision régulière de $[a,b]$ et approximation de $f$ en escalier.)*
 
-Soit $\varphi_\varepsilon$ fonction en escalier définie par $\varphi_\varepsilon&#124;_{[x_i, x_{i+1}[} = f(x_i)$ ($i = 0, \ldots, n-1$)
+Soit $\varphi_\varepsilon$ fonction en escalier définie par $\varphi_\varepsilon&#124;&#95;{[x_i, x_{i+1}[} = f(x_i)$ ($i = 0, \ldots, n-1$)
 
 sur $]x_i, x_{i+1}[$ : &#124;(f - \varphi_\varepsilon)(x)&#124; = &#124;f(x) - f(x_i)&#124;
 
@@ -217,7 +217,7 @@ or $0 \le x - x_i < x_{i+1} - x_i = \frac{b-a}{n} < \alpha$
 
 donc $\forall x \in [a,b]$, $&#124;f(x) - \varphi_\varepsilon(x)&#124; < \varepsilon$
 
-**Corollaire** : $(\varphi_{\frac{1}{n}})_{n \in \mathbb{N}^&#42;}$ converge uniformément vers $f$
+**Corollaire** : $(\varphi_{\frac{1}{n}})&#95;{n \in \mathbb{N}^&#42;}$ converge uniformément vers $f$
 
 **Prop 2** : Soit $f$ continue sur $[a,b]$. $\forall \varepsilon > 0$, $\exists \psi_\varepsilon$ telle que $\psi_\varepsilon$ soit continue affine par morceaux et $\forall x \in [a,b]$, $&#124;f(x) - \psi_\varepsilon(x)&#124; < \varepsilon$
 

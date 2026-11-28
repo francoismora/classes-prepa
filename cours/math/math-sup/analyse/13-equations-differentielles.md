@@ -101,7 +101,7 @@ Pour trouver $\mathcal{Y}&#95;E$, il faut résoudre $(H)$ et trouver une solutio
 
 si $a(x) \neq 0$ sur $I$ ($a$ ne s'annule pas sur $I$), $\mathcal{Y}&#95;H$ est une droite vectorielle (sur $\mathbb{K}$) de base $e^{-A}$ où $A$ est une primitive de $\frac{b}{a}$ sur $I$.
 
-cad : $\mathcal{Y}&#95;H = \{\lambda e^{-\int \frac{b}{a}} \mid \lambda \in \mathbb{K}\}$.
+cad : $\mathcal{Y}&#95;H = &#92;&#123;\lambda e^{-\int \frac{b}{a}} \mid \lambda \in \mathbb{K}&#92;&#125;$.
 
 </div>
 
@@ -163,7 +163,7 @@ ex : $y' + y = 2$ ;
 
 $y_p = e^{-x}\int_0^x 2e^t dt = 2e^{-x}(e^x - 1) = 2(1 - e^{-x})$
 
-$\mathcal{Y}&#95;E = \{x \mapsto 2 + \lambda e^{-x} \mid \lambda \in \mathbb{C}\}$
+$\mathcal{Y}&#95;E = &#92;&#123;x \mapsto 2 + \lambda e^{-x} \mid \lambda \in \mathbb{C}&#92;&#125;$
 
 </div>
 
@@ -328,9 +328,9 @@ la famille est bien génératrice
 
 <span class="bloc-titre">Solutions de l'équation homogène</span>
 
-si $\Delta > 0$ : $\mathcal{Y}&#95;H = \{\lambda e^{r_1 x} + \mu e^{r_2 x} \mid \lambda,\mu \in \mathbb{K}\}$
+si $\Delta > 0$ : $\mathcal{Y}&#95;H = &#92;&#123;\lambda e^{r_1 x} + \mu e^{r_2 x} \mid \lambda,\mu \in \mathbb{K}&#92;&#125;$
 
-si $\Delta = 0$ : $\mathcal{Y}&#95;H = \{(\lambda + \mu x)e^{r_0 x} \mid \lambda,\mu \in \mathbb{K}\}$
+si $\Delta = 0$ : $\mathcal{Y}&#95;H = &#92;&#123;(\lambda + \mu x)e^{r_0 x} \mid \lambda,\mu \in \mathbb{K}&#92;&#125;$
 
 </div>
 
@@ -340,9 +340,9 @@ si $\Delta = 0$ : $\mathcal{Y}&#95;H = \{(\lambda + \mu x)e^{r_0 x} \mid \lambda
 
 b) sur $\mathbb{R}$ ($(a,b,c) \in \mathbb{R}^3$, $a \neq 0$) :
 
-1er cas $\Delta > 0$ : $r_1, r_2$ 2 sol $\neq$ de (EC) ; $\mathcal{Y}&#95;H = \{\lambda e^{r_1 x} + \mu e^{r_2 x} \mid \lambda,\mu \in \mathbb{R}^2\}$
+1er cas $\Delta > 0$ : $r_1, r_2$ 2 sol $\neq$ de (EC) ; $\mathcal{Y}&#95;H = &#92;&#123;\lambda e^{r_1 x} + \mu e^{r_2 x} \mid \lambda,\mu \in \mathbb{R}^2&#92;&#125;$
 
-si $\Delta = 0$ : $r_0$ racine double de (EC) ; $\mathcal{Y}&#95;H = \{(\lambda + \mu x)e^{r_0 x} \mid \lambda,\mu \in \mathbb{R}^2\}$
+si $\Delta = 0$ : $r_0$ racine double de (EC) ; $\mathcal{Y}&#95;H = &#92;&#123;(\lambda + \mu x)e^{r_0 x} \mid \lambda,\mu \in \mathbb{R}^2&#92;&#125;$
 
 si $\Delta < 0$ : $r = \alpha + i\beta$ et $\bar r$ sont les 2 sol de (EC) ; on considère une sol complexe de (E) :
 
@@ -356,9 +356,9 @@ $y \in \mathrm{Vect}(e^{\alpha x}\cos\beta x, e^{\alpha x}\sin\beta x)$
 
 réciproquement $e^{\alpha x}\cos\beta x$ et $e^{\alpha x}\sin\beta x$ sont solutions de $(H)$ et forment une famille libre
 
-$\mathcal{Y}&#95;H = \{e^{\alpha x}(\lambda\cos\beta x + \mu\sin\beta x) \mid (\lambda,\mu) \in \mathbb{R}^2\}$
+$\mathcal{Y}&#95;H = &#92;&#123;e^{\alpha x}(\lambda\cos\beta x + \mu\sin\beta x) \mid (\lambda,\mu) \in \mathbb{R}^2&#92;&#125;$
 
-$\mathcal{Y}&#95;H = \{\lambda e^{\alpha x}\cos(\beta x + \varphi) \mid \lambda,\varphi \in \mathbb{R}\}$
+$\mathcal{Y}&#95;H = &#92;&#123;\lambda e^{\alpha x}\cos(\beta x + \varphi) \mid \lambda,\varphi \in \mathbb{R}&#92;&#125;$
 
 </div>
 
@@ -584,7 +584,7 @@ $a(x)y'' + b(x)y' + c(x)y = f(x)$
 
 On se place sur $I$ où $a$ ne s'annule pas et $b,c,f$ continues.
 
-Résolution de l'éq. homogène : on admet que c'est un sev de dim 2. Il faut trouver 2 sol indépendantes $y_1, y_2$ ; alors $\mathcal{Y}&#95;H = \{\lambda y_1 + \mu y_2 \mid \lambda,\mu \in \mathbb{K}\}$.
+Résolution de l'éq. homogène : on admet que c'est un sev de dim 2. Il faut trouver 2 sol indépendantes $y_1, y_2$ ; alors $\mathcal{Y}&#95;H = &#92;&#123;\lambda y_1 + \mu y_2 \mid \lambda,\mu \in \mathbb{K}&#92;&#125;$.
 
 </div>
 

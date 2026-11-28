@@ -227,7 +227,7 @@ $$
 
 <span class="bloc-titre">Remarque importante</span>
 
-$\mathrm{Jac}(\varphi) = \dfrac{\partial \varphi_1}{\partial u} \dfrac{\partial \varphi_2}{\partial v} - \dfrac{\partial \varphi_2}{\partial u} \dfrac{\partial \varphi_1}{\partial v}$, donc si $\varphi$ est $C^1$, $\mathrm{Jac}(\varphi)$ est continue à valeurs dans $\mathbb{R}$ ; donc si $\mathrm{Jac}(\varphi)$ ne s'annule pas, il garde un signe constant : $|\mathrm{Jac}\,\varphi(u,v)|$ vaut donc $\pm\,\mathrm{Jac}(\varphi)(u,v)$ sur $\overset{\circ}{K}$, le signe $\pm$ valant $-1$ ou $+1$ indépendamment de $(u,v)$.
+$\mathrm{Jac}(\varphi) = \dfrac{\partial \varphi_1}{\partial u} \dfrac{\partial \varphi_2}{\partial v} - \dfrac{\partial \varphi_2}{\partial u} \dfrac{\partial \varphi_1}{\partial v}$, donc si $\varphi$ est $C^1$, $\mathrm{Jac}(\varphi)$ est continue à valeurs dans $\mathbb{R}$ ; donc si $\mathrm{Jac}(\varphi)$ ne s'annule pas, il garde un signe constant : $&#124;\mathrm{Jac}&#92;&#44;\varphi(u,v)&#124;$ vaut donc $\pm&#92;&#44;\mathrm{Jac}(\varphi)(u,v)$ sur $\overset{\circ}{K}$, le signe $\pm$ valant $-1$ ou $+1$ indépendamment de $(u,v)$.
 
 </div>
 </div>

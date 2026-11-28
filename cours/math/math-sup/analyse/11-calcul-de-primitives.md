@@ -133,7 +133,7 @@ $$
 \int \sqrt{2(x+1)}\,dx \quad \text{sur } \mathbb{R}_+
 $$
 
-On pose $x = sh^2 u \iff u = \operatorname{Argsh}\sqrt{x}$, $u\ge 0$ ; $dx = 2\,sh\,u\,ch\,u\,du$ ;
+On pose $x = sh^2 u \iff u = \operatorname{Argsh}\sqrt{x}$, $u\ge 0$ ; $dx = 2&#92;&#44;sh&#92;&#44;u&#92;&#44;ch&#92;&#44;u&#92;&#44;du$ ;
 
 <span class="trnote" data-type="incertain" data-page="002" data-note="ligne transcrite telle que lue sur le scan 002 ; l'égalité ½∫sh²u ch u du = ¼∫(ch 4u−1)du n'est pas une identité (il faudrait sh²2u = (ch 4u−1)/2) — incohérence présente dans la source elle-même, la chaîne finale restant cohérente avec ¼∫(ch 4u−1)du">
 $$
@@ -141,7 +141,7 @@ F = \frac{1}{2}\int sh^2u\,ch\,u\,du = \frac{1}{4}\int (ch\,4u-1)\,du = \frac{1}
 $$
 </span>
 
-Identités : $sh\,4u = sh(4\operatorname{Argsh}\sqrt{x})$, $sh\,2u = 2\,ch\,u\,sh\,u = 2\sqrt{x}\sqrt{1+x}$, $sh\,u=\sqrt{x}$, $ch\,2u = 1+2sh^2u$, $ch\,u = \sqrt{1+sh^2u}=\sqrt{1+x}$,
+Identités : $sh&#92;&#44;4u = sh(4\operatorname{Argsh}\sqrt{x})$, $sh&#92;&#44;2u = 2&#92;&#44;ch&#92;&#44;u&#92;&#44;sh&#92;&#44;u = 2\sqrt{x}\sqrt{1+x}$, $sh&#92;&#44;u=\sqrt{x}$, $ch&#92;&#44;2u = 1+2sh^2u$, $ch&#92;&#44;u = \sqrt{1+sh^2u}=\sqrt{1+x}$,
 
 d'où :
 
@@ -159,11 +159,11 @@ $$
 
 <span class="bloc-titre">Polynôme en sin et cos</span>
 
-$R = \sum a_{ij}\sin^i x\cos^j x$ ; étude de $\int R(\sin x,\cos x)\,dx$ :
+$R = \sum a_{ij}\sin^i x\cos^j x$ ; étude de $\int R(\sin x,\cos x)&#92;&#44;dx$ :
 
 - si $p$ et $q$ pairs → linéarisation
-- étude de $\int \sin^p x\cos^q x\,dx$
-  - si $p$ impair : $u=\cos x$ ; $F = -\int (1-u^2)^{p'}u^q\,du$
+- étude de $\int \sin^p x\cos^q x&#92;&#44;dx$
+  - si $p$ impair : $u=\cos x$ ; $F = -\int (1-u^2)^{p'}u^q&#92;&#44;du$
   - si $q$ impair : $u=\sin x$
 
 </div>
@@ -222,7 +222,7 @@ $$
 \int \frac{1}{(X-a)^n}\,dX = \frac{1}{1-n}\frac{1}{(X-a)^{n-1}}+c
 $$
 
-- c) type $\displaystyle\int \frac{ax+b}{x^2+px+q}\,dx$ avec $\Delta = p^2-4q<0$ :
+- c) type $\displaystyle\int \frac{ax+b}{x^2+px+q}&#92;&#44;dx$ avec $\Delta = p^2-4q<0$ :
 
 $$
 f(x) = \frac{\frac{a}{2}(2x+p)}{x^2+px+q} + \frac{b-\frac{ap}{2}}{x^2+px+q}
@@ -232,13 +232,13 @@ $$
 \int f(x)\,dx = \frac{a}{2}\ln|x^2+px+q| + \int\frac{c}{x^2+px+q}\,dx + k \quad \text{avec } c=b-\frac{ap}{2}
 $$
 
-ou bien $x^2+px+q = \underbrace{\left(x+\frac{p}{2}\right)^2}_{u} + \underbrace{q-\frac{p^2}{4}}_{a^2}$,
+ou bien $x^2+px+q = \underbrace{\left(x+\frac{p}{2}\right)^2}&#95;{u} + \underbrace{q-\frac{p^2}{4}}&#95;{a^2}$,
 
 $$
 \int\frac{c}{x^2+px+q}\,dx = \frac{c}{a}\operatorname{Arctan}\frac{u}{a}+c = \frac{c}{a}\operatorname{Arctan}\left(\frac{x}{a}+\frac{p}{2a}\right)+c
 $$
 
-- d) type $\displaystyle\int \frac{ax+b}{(x^2+px+q)^n}\,dx$ avec $n\ge 2$ :
+- d) type $\displaystyle\int \frac{ax+b}{(x^2+px+q)^n}&#92;&#44;dx$ avec $n\ge 2$ :
 
 $$
 \int f(x)\,dx = \frac{a}{2}\frac{1}{1-n}\frac{1}{(x^2+px+q)^{n-1}} + \left(b-\frac{ap}{2}\right)\int\frac{1}{(x^2+px+q)^n}\,dx
@@ -250,7 +250,7 @@ $$
 \frac{1}{(x^2+px+q)^n} = \frac{1}{(u^2+a^2)^n} = \frac{1}{a^{2n}\left(1+\left(\frac{u}{a}\right)^2\right)^n} = \frac{1}{a^{2n-1}(1+t^2)^n}
 $$
 
-Calcul de $I_n = \int \frac{1}{(1+t^2)^n}\,dt$.
+Calcul de $I_n = \int \frac{1}{(1+t^2)^n}&#92;&#44;dt$.
 
 </div>
 
@@ -316,7 +316,7 @@ $$
 = \frac{1}{8}\ln|x-1|-\frac{1}{8}\ln|x+1|-\frac{1}{4}\operatorname{Arctan}x-\frac{1}{2}\int\frac{dx}{(x^2+1)^2}
 $$
 
-Pour $\displaystyle\int\frac{dx}{(x^2+1)^2}$ : $x=\tan t$, $t\in]-\frac{\pi}{2},\frac{\pi}{2}[$, $dx=(1+\tan^2t)\,dt=\frac{dt}{\cos^2t}$,
+Pour $\displaystyle\int\frac{dx}{(x^2+1)^2}$ : $x=\tan t$, $t\in]-\frac{\pi}{2},\frac{\pi}{2}[$, $dx=(1+\tan^2t)&#92;&#44;dt=\frac{dt}{\cos^2t}$,
 
 $$
 \int\frac{dx}{x^2+1} = \int\frac{dt}{1+\tan^2t} = \int\cos^2t\,dt = \frac{t}{2}-\frac{1}{4}\sin 2t
@@ -344,9 +344,9 @@ $f = \frac{P(\sin,\cos)}{Q(\sin,\cos)}$ ; ex : $f(x)=\frac{\cos x}{1+\sin x}$
 
 <span class="bloc-titre">Règle de Bioche</span>
 
-- si $\int f(x)\,dx$ est invariant par changement $x\mapsto -x$ : on pose $u=\cos x$
-- si $\int f(x)\,dx$ est invariant par changement $x\mapsto \pi-x$ : on pose $u=\sin x$
-- si $\int f(x)\,dx$ est invariant par changement $x\mapsto \pi+x$ : on pose $u=\tan x$
+- si $\int f(x)&#92;&#44;dx$ est invariant par changement $x\mapsto -x$ : on pose $u=\cos x$
+- si $\int f(x)&#92;&#44;dx$ est invariant par changement $x\mapsto \pi-x$ : on pose $u=\sin x$
+- si $\int f(x)&#92;&#44;dx$ est invariant par changement $x\mapsto \pi+x$ : on pose $u=\tan x$
 - sinon on pose $u=\tan\frac{x}{2}$
 
 </div>
@@ -355,13 +355,13 @@ $f = \frac{P(\sin,\cos)}{Q(\sin,\cos)}$ ; ex : $f(x)=\frac{\cos x}{1+\sin x}$
 
 <span class="bloc-titre">Exemples</span>
 
-ex : $\displaystyle\int\frac{dx}{\cos x}$, on fait $u=\sin x$ ; $\cos^2x = 1-\sin^2x = 1-u^2$ ; $du=\cos x\,dx$
+ex : $\displaystyle\int\frac{dx}{\cos x}$, on fait $u=\sin x$ ; $\cos^2x = 1-\sin^2x = 1-u^2$ ; $du=\cos x&#92;&#44;dx$
 
 $$
 \int\frac{dx}{\cos x} = \int\frac{du}{1-u^2} = \frac{1}{2}\ln\left|\frac{1+u}{1-u}\right|+c = \frac{1}{2}\ln\left|\frac{1+\sin x}{1-\sin x}\right|+c = \frac{1}{2}\ln\left|\frac{1-\cos(x+\frac{\pi}{2})}{1+\cos(x+\frac{\pi}{2})}\right|+c = \frac{1}{2}\ln\left|\tan\left(\frac{x}{2}+\frac{\pi}{4}\right)\right|+c
 $$
 
-ex : $\displaystyle\int\frac{dx}{\sin x}$, $u=\cos x$, $du=-\sin x\,dx$
+ex : $\displaystyle\int\frac{dx}{\sin x}$, $u=\cos x$, $du=-\sin x&#92;&#44;dx$
 
 $$
 \int\frac{dx}{\sin x} = -\int\frac{du}{1-u^2} = -\frac{1}{2}\ln\left|\frac{1+u}{1-u}\right|+c = \frac{1}{2}\ln\left|\frac{1-\cos x}{1+\cos x}\right|+c = \ln\left|\tan\frac{x}{2}\right|+c
@@ -379,7 +379,7 @@ $$
 
 On remplace (sh → sin, ch → cos) et on cherche le changement de variable avec la règle du 2°).
 
-Si on trouve un changement : $u=\cos x \to u=ch\,x$ ; $u=\sin x \to u=sh\,x$ ; $u=\tan x \to u=th\,x$ ; $u=\tan\frac{x}{2} \to u=th\frac{x}{2}$
+Si on trouve un changement : $u=\cos x \to u=ch&#92;&#44;x$ ; $u=\sin x \to u=sh&#92;&#44;x$ ; $u=\tan x \to u=th&#92;&#44;x$ ; $u=\tan\frac{x}{2} \to u=th\frac{x}{2}$
 
 </div>
 
@@ -387,13 +387,13 @@ Si on trouve un changement : $u=\cos x \to u=ch\,x$ ; $u=\sin x \to u=sh\,x$ ; $
 
 <span class="bloc-titre">Exemples</span>
 
-ex : $\displaystyle\int\frac{dx}{ch\,x}$, $u=sh\,x$, $du=ch\,x\,dx$ :
+ex : $\displaystyle\int\frac{dx}{ch&#92;&#44;x}$, $u=sh&#92;&#44;x$, $du=ch&#92;&#44;x&#92;&#44;dx$ :
 
 $$
 P = \int\frac{du}{1+u^2} = \operatorname{Arctan}u+c = \operatorname{Arctan}(sh\,x)+c
 $$
 
-ex : $\displaystyle\int\frac{dx}{sh\,x}$, $u=ch\,x$, $du=sh\,x\,dx$ :
+ex : $\displaystyle\int\frac{dx}{sh&#92;&#44;x}$, $u=ch&#92;&#44;x$, $du=sh&#92;&#44;x&#92;&#44;dx$ :
 
 $$
 \int\frac{du}{u^2-1} = -\frac{1}{2}\ln\left|\frac{1+u}{1-u}\right|+c = \frac{1}{2}\ln\left(\frac{1-ch\,x}{1+ch\,x}\right)+c = \ln\left|th\frac{x}{2}\right|+c
@@ -461,8 +461,8 @@ $$
 ax^2+bx+c = a\left[\left(x+\frac{b}{2a}\right)^2+\frac{4ac-b^2}{4a^2}\right]
 $$
 
-- 1er cas $a>0$, $\Delta<0$ : $u=x+\frac{b}{2a}$, $y=\sqrt{ax^2+bx+c}=\sqrt{a}\sqrt{u^2+\delta^2}$ en posant $\delta=\frac{\sqrt{4ac-b^2}}{2a}$ ; on fait le changement $u=\delta\,sh\,t$, $du=\delta\,ch\,t\,dt$ → on arrive à une fraction en sh et ch
-- 2ème cas $\Delta>0$ : on pose $\delta=\frac{\sqrt{b^2-4ac}}{2a}$, $y=\sqrt{a(u^2-\delta^2)}$ ; on fait le changement $u=\delta\,ch\,t$ ($u\ge\delta$, $\epsilon\in\{-1,1\}$ suivant l'intervalle)
+- 1er cas $a>0$, $\Delta<0$ : $u=x+\frac{b}{2a}$, $y=\sqrt{ax^2+bx+c}=\sqrt{a}\sqrt{u^2+\delta^2}$ en posant $\delta=\frac{\sqrt{4ac-b^2}}{2a}$ ; on fait le changement $u=\delta&#92;&#44;sh&#92;&#44;t$, $du=\delta&#92;&#44;ch&#92;&#44;t&#92;&#44;dt$ → on arrive à une fraction en sh et ch
+- 2ème cas $\Delta>0$ : on pose $\delta=\frac{\sqrt{b^2-4ac}}{2a}$, $y=\sqrt{a(u^2-\delta^2)}$ ; on fait le changement $u=\delta&#92;&#44;ch&#92;&#44;t$ ($u\ge\delta$, $\epsilon\in&#92;&#123;-1,1&#92;&#125;$ suivant l'intervalle)
 - 3ème cas $a<0$ et $\Delta>0$ : $y=\sqrt{-a(\delta^2-u^2)}$ avec $\delta=\frac{\sqrt{b^2-4ac}}{2a}$ ; on fait le changement $u=\delta\sin t$ ($t\in]-\frac{\pi}{2},\frac{\pi}{2}[$) ; on retombe sur une fraction rationnelle
 
 </div>
@@ -595,45 +595,45 @@ $$
 
 <li>Calculer les primitives suivantes après en avoir précisé le domaine de définition :
 <ol type="a">
-<li>$\int x\sqrt{x^2+1}\,dx$</li>
-<li>$\int \sin^5 x\cos^3 x\,dx$</li>
+<li>$\int x\sqrt{x^2+1}&#92;&#44;dx$</li>
+<li>$\int \sin^5 x\cos^3 x&#92;&#44;dx$</li>
 <li>$\int \frac{dx}{x^3+1}$</li>
-<li>$\int \frac{x^4}{(x+1)^2(x^2+1)}\,dx$</li>
+<li>$\int \frac{x^4}{(x+1)^2(x^2+1)}&#92;&#44;dx$</li>
 <li>$\int \frac{dx}{\cos x\sin^2 x}$</li>
 <li>$\int \frac{dx}{\operatorname{ch}x-\operatorname{ch}a}$</li>
 <li>$\int \frac{dx}{ch^3x+sh^3x}$</li>
-<li>$\int \frac{\sin x}{1+\sin x}\,dx$</li>
-<li>$\int \frac{\sqrt{x+1}\,dx}{\sqrt{x^2-3x+2}}$</li>
+<li>$\int \frac{\sin x}{1+\sin x}&#92;&#44;dx$</li>
+<li>$\int \frac{\sqrt{x+1}&#92;&#44;dx}{\sqrt{x^2-3x+2}}$</li>
 <li>$\int \frac{dx}{(x-1)\sqrt{x^2+2x-3}}$</li>
-<li>$\int \frac{x^6\,dx}{\sqrt{x^2+1}}$</li>
+<li>$\int \frac{x^6&#92;&#44;dx}{\sqrt{x^2+1}}$</li>
 <li>$\int \frac{dx}{\sqrt{1+x^2}-\sqrt{x^2-1}}$</li>
-<li>$\int (x^2-x+1)\cos x\,dx$</li>
-<li>$\int \frac{\tan x\,dx}{\sqrt{2+\tan^2 x}}$</li>
-<li>$\int x\,sh\,x\cos x\,dx$</li>
+<li>$\int (x^2-x+1)\cos x&#92;&#44;dx$</li>
+<li>$\int \frac{\tan x&#92;&#44;dx}{\sqrt{2+\tan^2 x}}$</li>
+<li>$\int x&#92;&#44;sh&#92;&#44;x\cos x&#92;&#44;dx$</li>
 <li>$\int \frac{dx}{\sqrt[3]{1-x^3}}$</li>
 </ol>
 </li>
 
 <li>Calculer
 <ol type="a">
-<li>$\int_0^1 \frac{\ln(1+th^2x)}{ch^2x}\,dx$</li>
+<li>$\int_0^1 \frac{\ln(1+th^2x)}{ch^2x}&#92;&#44;dx$</li>
 <li>$\int_0^{2\pi} \frac{dx}{1+\cos x\cos\alpha}$</li>
 </ol>
 </li>
 
-<li>Calculer $I=\int_0^{\pi/2}\frac{\cos x}{\sqrt{1+\sin x\cos x}}\,dx$ et $J=\int_0^{\pi/2}\frac{\sin x}{\sqrt{1+\sin x\cos x}}\,dx$</li>
+<li>Calculer $I=\int_0^{\pi/2}\frac{\cos x}{\sqrt{1+\sin x\cos x}}&#92;&#44;dx$ et $J=\int_0^{\pi/2}\frac{\sin x}{\sqrt{1+\sin x\cos x}}&#92;&#44;dx$</li>
 
-<li>Soit $I_{p,q}(x)=\int_0^x t^p(1-t)^q\,dt$ pour $0<x<1$ et $p>1$.
+<li>Soit $I_{p,q}(x)=\int_0^x t^p(1-t)^q&#92;&#44;dt$ pour $0<x<1$ et $p>1$.
 <ol type="a">
 <li>Déterminer $a$, $b$, $c$ pour que : $\forall x\in]0,1[$, $aI_{p,q}(x)+bI_{p-1,q-1}(x)=x^p(1-x)^q(cx-q)$</li>
-<li>En déduire : $\int_0^x \sqrt[3]{\frac{t^5}{(1-t)^{11}}}\,dt$</li>
+<li>En déduire : $\int_0^x \sqrt[3]{\frac{t^5}{(1-t)^{11}}}&#92;&#44;dt$</li>
 </ol>
 </li>
 
 <li>Soit $P$ le polynôme de $\mathbb{C}[X]$ : $P(z)=\sum_{k=0}^n a_kz^k$, $M(r)=\sup_{\theta\in[0,2\pi]}&#124;P(re^{i\theta})&#124;$
 <ol type="a">
 <li>Justifier l'existence de $M(r)$.</li>
-<li>Calculer $I_k=\frac{1}{2\pi}\int_0^{2\pi}P(re^{i\theta})r^{-k}e^{-ik\theta}\,d\theta$ pour $0\le k\le n$</li>
+<li>Calculer $I_k=\frac{1}{2\pi}\int_0^{2\pi}P(re^{i\theta})r^{-k}e^{-ik\theta}&#92;&#44;d\theta$ pour $0\le k\le n$</li>
 <li>En déduire $&#124;a_k&#124;\le\frac{M(r)}{r^k}$ et que l'on a égalité si et seulement si $P(z)=a_kz^k$</li>
 </ol>
 </li>

@@ -128,7 +128,7 @@ On dit que $f$ est dérivable sur $A \subset I$ si $f$ est dérivable en tout po
 
 </div>
 
-ex : $\sqrt{x}$ est dérivable sur $\mathbb{R}_+^&#42;$ : $(\sqrt{x})' = \frac{1}{2\sqrt{x}}$.
+ex : $\sqrt{x}$ est dérivable sur $\mathbb{R}&#95;+^&#42;$ : $(\sqrt{x})' = \frac{1}{2\sqrt{x}}$.
 
 <div class="bloc definition" markdown="1">
 
@@ -138,7 +138,7 @@ si $f'$ est définie sur $J \subset I$, $J$ intervalle et si $f'$ est dérivable
 
 </div>
 
-ex : $(\sqrt{x})' = \frac{1}{2\sqrt{x}}$ et est dérivable sur $\mathbb{R}_+^&#42;$ de dérivée $-\frac{1}{2}\left(\frac{1}{2} x^{-\frac{3}{2}}\right) = -\frac{1}{4}\frac{1}{x^{3/2}}$.
+ex : $(\sqrt{x})' = \frac{1}{2\sqrt{x}}$ et est dérivable sur $\mathbb{R}&#95;+^&#42;$ de dérivée $-\frac{1}{2}\left(\frac{1}{2} x^{-\frac{3}{2}}\right) = -\frac{1}{4}\frac{1}{x^{3/2}}$.
 
 <div class="bloc definition" markdown="1">
 
@@ -170,7 +170,7 @@ $f$ est de classe $C^\infty$ sur $I$ si $f$ est de classe $C^k$ sur $I$ $\forall
 
 ex :
 
-- $\sqrt{x}$ est $C^\infty$ sur $\mathbb{R}_+^&#42;$ <span class="trnote" data-type="inferé" data-page="004">(ni $C^\infty$ sur $\mathbb{R}$)</span> ;
+- $\sqrt{x}$ est $C^\infty$ sur $\mathbb{R}&#95;+^&#42;$ <span class="trnote" data-type="inferé" data-page="004">(ni $C^\infty$ sur $\mathbb{R}$)</span> ;
 - $f$ :
 
 $$
@@ -397,7 +397,7 @@ On dit que $f$ est un $C^k$ difféomorphisme de $I$ dans $J$ ($k \geq 1$) si $f$
 
 </div>
 
-ex : $x \mapsto x^3$ est un $C^1$ difféomorphisme de $\mathbb{R}^*$ dans $\mathbb{R}^*$.
+ex : $x \mapsto x^3$ est un $C^1$ difféomorphisme de $\mathbb{R}^&#42;$ dans $\mathbb{R}^&#42;$.
 
 <div class="bloc propriete" markdown="1">
 
@@ -425,7 +425,7 @@ si $f' \neq 0$ et $f$ bijective de $I$ sur $J$, $f$ est $C^k$ sur $I$, alors $f^
 
 </div>
 
-$f^{-1}$ est dérivable sur $I$ ; $(f^{-1} \circ f)'(x) = 1 = (f^{-1})'(f(x))\, f'(x)$ ; $f'(x)$ ne s'annule pas sur $I$.
+$f^{-1}$ est dérivable sur $I$ ; $(f^{-1} \circ f)'(x) = 1 = (f^{-1})'(f(x))&#92;&#44; f'(x)$ ; $f'(x)$ ne s'annule pas sur $I$.
 
 ### 5) Calculs de dérivées n-ièmes
 
@@ -710,7 +710,7 @@ $f([a, b]) = [m, M]$ (cas $f$ est continue sur $[a, b]$).
 
 si $m = M$, $f$ est constante et n'importe quel point convient.
 
-si $m \neq M$ : $\{f(a), f(b)\} \neq \{m, M\}$.
+si $m \neq M$ : $&#92;&#123;f(a), f(b)&#92;&#125; \neq &#92;&#123;m, M&#92;&#125;$.
 
 supposons par ex : $f(a) \neq M$. $M = f(x_0) = \max\limits_{x \in [a, b]} f(x)$.
 

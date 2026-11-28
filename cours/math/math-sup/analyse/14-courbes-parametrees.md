@@ -252,7 +252,7 @@ En particulier si $y = f(x)$, une CN pour que $M(x, f(x))$ soit un point d'infle
 
 <span class="bloc-titre">Déf</span>
 
-$\Gamma$ admet une **branche infinie** ($t \to t_0$) si $\|\overrightarrow{OM}(t)\| \to +\infty$ quand $t \to t_0$.
+$\Gamma$ admet une **branche infinie** ($t \to t_0$) si $&#92;&#124;\overrightarrow{OM}(t)&#92;&#124; \to +\infty$ quand $t \to t_0$.
 
 </div>
 
@@ -621,7 +621,7 @@ $$
 \vec u_\theta = \begin{pmatrix} \cos\theta \\ \sin\theta \end{pmatrix}, \quad \vec u'_\theta = \begin{pmatrix} -\sin\theta \\ \cos\theta \end{pmatrix} = \frac{d\vec u_\theta}{d\theta}
 $$
 
-$(\vec u_\theta, \vec u'_\theta) = \frac{\pi}{2}$ (angle droit).
+$(\vec u_\theta, \vec u'&#95;\theta) = \frac{\pi}{2}$ (angle droit).
 
 </div>
 
@@ -652,7 +652,7 @@ $$
 
 $M \neq O$ donc $f(\theta) \neq 0$, d'où $\dfrac{d\overrightarrow{OM}}{d\theta} \neq \vec 0$.
 
-*Schéma : vecteurs $\vec u_\theta$, $\vec u'_\theta$, $\frac{d\overrightarrow{OM}}{d\theta}$.*
+*Schéma : vecteurs $\vec u_\theta$, $\vec u'&#95;\theta$, $\frac{d\overrightarrow{OM}}{d\theta}$.*
 
 </div>
 
