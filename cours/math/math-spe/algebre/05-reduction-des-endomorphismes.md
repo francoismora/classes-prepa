@@ -529,7 +529,7 @@ $$
 <div class="bloc propriete" markdown="1">
 <span class="bloc-titre">Propriété</span>
 
-Soit $E$ un $K$-ev de dim finie, $u \in L(E)$, alors $P_u = P&#95;{{}^t u}$.
+Soit $E$ un $K$-ev de dim finie, $u \in L(E)$, alors $P_u = P&#95;{ {}^t u}$.
 
 </div>
 
@@ -541,7 +541,7 @@ $B = (e_1, \dots, e_n)$ base de $E$, $M = \mathrm{Mat}(u, B, B)$.
 $B^&#42; = (e_1^&#42;, \dots, e_n^&#42;)$ base duale de $E^&#42;$, alors ${}^t M = \mathrm{Mat}({}^t u, B^&#42;, B^&#42;)$.
 
 $$
-P_u(X) = \det(M - X I) = \det {}^t(M - X {}^t I) = \det {}^t(M - X I) = \det(M - X I) = P_{{}^t u}(X)
+P_u(X) = \det(M - X I) = \det {}^t(M - X {}^t I) = \det {}^t(M - X I) = \det(M - X I) = P_{ {}^t u}(X)
 $$
 
 </div>

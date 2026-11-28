@@ -250,6 +250,7 @@ function validerChapitre(md, options) {
     if (/<!--\s*p\.?\s*\d+/.test(l)) { erreur(i + 1 + decal, "marqueur de page oublié (à supprimer au montage) : " + l.trim().slice(0, 40)); }
     var ent = l.match(/&#[0-9]+(?![0-9;])|&#x[0-9a-fA-F]+(?![0-9a-fA-F;])/);
     if (ent) { erreur(i + 1 + decal, "entité HTML mal formée « " + ent[0] + " » (point-virgule manquant)"); }
+    if (/\{\{/.test(l)) { erreur(i + 1 + decal, "accolades doublées « {{" + " » : Jekyll/Liquid les prend pour une balise et le build échoue → écrire « { { » (TeX ignore l'espace)"); }
   });
 
   // 4. blocs : type connu, bloc-titre présent, divs équilibrées
