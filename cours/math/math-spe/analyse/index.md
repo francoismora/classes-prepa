@@ -11,3 +11,4 @@ title: Math Spé — Analyse
 - [04 · Séries de fonctions]({{ site.baseurl }}/cours/math/math-spe/analyse/04-series-de-fonctions/)
 - [05 · Exercices — Séries, suites, etc.]({{ site.baseurl }}/cours/math/math-spe/analyse/05-exercices-series-suites-etc/)
 - [06 · Intégrales]({{ site.baseurl }}/cours/math/math-spe/analyse/06-integrales/)
+- [07 · Propriétés affines des arcs paramétrés]({{ site.baseurl }}/cours/math/math-spe/analyse/07-proprietes-affines-des-arcs-parametres/)
