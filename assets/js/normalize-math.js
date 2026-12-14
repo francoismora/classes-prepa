@@ -58,6 +58,10 @@ function encoderInline(t) {
       var n = t[i + 1];
       if (n === "\\") { out += "\\\\"; i++; continue; }            // \\ (saut de ligne TeX) : tel quel
       if (/[A-Za-z]/.test(n)) { out += "\\" + n; i++; continue; }  // \lettre (\mathbb…) : tel quel
+      // \ suivi d'une entité &#NN; / &#xHH; déjà présente (ex. \&#124; pour \|) :
+      // on encode le backslash et on garde l'entité → &#92;&#NN; (évite le double encodage &#92;&#38;#124;)
+      var ent = t.slice(i + 1).match(/^&#(?:x[0-9a-fA-F]+|\d+);/);
+      if (ent) { out += "&#92;" + ent[0]; i += ent[0].length; continue; }
       if (PONCT.test(n)) { out += "&#92;&#" + n.charCodeAt(0) + ";"; i++; continue; } // \X ponctuation
       out += c; continue;                                          // \ + autre (espace…) : tel quel
     }
@@ -112,11 +116,10 @@ function normaliser(md) {
     if (/^\s*```/.test(brut)) { dansCode = !dansCode; out.push(brut); continue; }
     if (dansCode) { out.push(brut); continue; }
 
-    /* suivi des blocs HTML bruts (même logique que validation.js) */
-    if (ligneOuvreHtmlBrut(brut)) { dansHtmlBrut = true; }
-    else if (/^\s*$/.test(brut)) { dansHtmlBrut = false; }
-    /* (d) blocs HTML et lignes HTML : intouchables */
-    if (dansHtmlBrut || /^\s*</.test(brut)) { out.push(brut); continue; }
+    /* Lignes HTML (<li>, <ol>, <div …>) : la balise est intouchable, MAIS les formules
+       inline $…$ qu'elles contiennent sont encodées quand même (règle 10 : le validateur
+       exige l'encodage dans les <li> des <ol class="enonces">). Les lignes de balise pure
+       ne contiennent pas de $ et passent donc inchangées. */
 
     /* ---- à l'intérieur d'un bloc display ---- */
     if (displayOuvert) {
@@ -200,6 +203,7 @@ function selftest() {
     "## I. Test",
     "",
     "Inline : $a*b$, $u_{n}$, $x|y$, $\\{$, $\\\\{$, et $u_n$ intra-mot.",
+    "Entité après backslash : $\\&#124;x&#124;\\|$,",
     "Code : `$a*b$` intouché.",
     "Ligne impaire : $a*b",
     "",
@@ -223,6 +227,7 @@ function selftest() {
     "## I. Test",
     "",
     "Inline : $a&#42;b$, $u&#95;{n}$, $x&#124;y$, $&#92;&#123;$, $\\\\{$, et $u_n$ intra-mot.",
+    "Entité après backslash : $&#92;&#124;x&#124;&#92;&#124;$,",
     "Code : `$a*b$` intouché.",
     "Ligne impaire : $a*b",
     "",
