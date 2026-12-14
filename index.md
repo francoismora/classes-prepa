@@ -11,7 +11,7 @@ Cours de **Math Sup** et **Math Spé** (1993–1995) en **mathématiques**, **ph
 
 | Matière | Niveaux | Chapitres transcrits |
 |---|---|---|
-| [Mathématiques]({{ site.baseurl }}/cours/math/) | Math Sup, Math Spé | 39 — Math Sup : *Algèbre* (10 chapitres) et *Analyse* (18 chapitres) ; Math Spé : *Algèbre* (10 chapitres) et *Analyse* (1 chapitre) |
+| [Mathématiques]({{ site.baseurl }}/cours/math/) | Math Sup, Math Spé | 40 — Math Sup : *Algèbre* (10 chapitres) et *Analyse* (18 chapitres) ; Math Spé : *Algèbre* (10 chapitres) et *Analyse* (2 chapitres) |
 | Physique | Math Sup, Math Spé | — (à venir) |
 | Chimie | Math Sup, Math Spé | — (à venir) |
 
@@ -112,3 +112,11 @@ Cours de **Math Sup** et **Math Spé** (1993–1995) en **mathématiques**, **ph
   accroissements finis, IAF, Darboux, classes $C^n$), formules de Taylor
   (Taylor-Lagrange, reste intégral, Taylor-Young), comparaisons de fonctions
   ($o$, $O$, $\sim$), exercices et problème (énoncés).
+- **Math Spé · Analyse — [Chapitre 2 : Séries]({{ site.baseurl }}/cours/math/math-spe/analyse/02-series/)**
+  généralités (sommes partielles, critère de Cauchy), séries à termes positifs
+  (comparaison, équivalents), série géométrique et règle de d'Alembert, séries
+  de Riemann et de Bertrand (condensation de Cauchy), comparaisons dans un evn,
+  sommation d'Abel et théorème d'Abel, séries alternées (Leibniz), produit de
+  Cauchy et théorème de Mertens, règle de Raabe-Duhamel, sommation par paquets,
+  espaces $\ell^p$ (Hölder, Minkowski, Banach), valeur approchée d'une somme,
+  réordonnement et convergence commutative.
