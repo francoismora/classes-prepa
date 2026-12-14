@@ -19,18 +19,14 @@ pages: 50
 <li> **II.3.** Calcul de valeurs approchées de $g(x)$ et de $g'(x)$ lorsque $x \in [1,3]$ et d'une valeur approchée de $\alpha$.
 La méthode consiste, cette fois, à évaluer $g$ et $g'$ à l'aide de $f_2$ et à approcher $f_2$ grâce au développement taylorien de $t \mapsto e^t$.
 a) On écrit à nouveau $e^t = S_n(t) + R_n(t)$. Montrer que, pour tout élément $t$ de $[1,3]$ :
-$$
-\frac{t^{n+1}}{(n+1)!} \leq R_n(t) \leq \frac{e^3\, t^{n+1}}{(n+1)!}
-$$
+$\frac{t^{n+1}}{(n+1)!} \leq R_n(t) \leq \frac{e^3&#92;&#44; t^{n+1}}{(n+1)!}$
 b) En déduire un encadrement de la fonction $f_2$ sur l'intervalle $[1,3]$.
 c) Calculer des valeurs approchées des nombres $f_2(2)$, $g(2)$ et $g'(2)$ à la précision $10^{-3}$. Que peut-on en déduire en particulier pour le nombre $\alpha$ ?
 d) Justifier l'encadrement $2,2 < \alpha < 2,4$. Donner une valeur approchée du nombre $g(\alpha)$.
 <li> **II.4.** Dessiner la courbe représentative de la fonction $g$.
 <li> **II.5.** Comportement asymptotique de $g$ et calcul de $g$ et $g'$ pour de grandes valeurs de la variable.
 a) Déterminer deux suites $(a_p)&#95;{p>0}$ et $(b_p)&#95;{p>0}$ de réels telles que, pour tout réel $x > 0$ et pour tout entier $n \geq 1$ :
-$$
-g(x) = \sum_{p=1}^{n} \frac{a_p}{x^p} + b_n e^{-x} + n!\, e^{-x} f_{n+1}(x) \qquad (3)
-$$
+$g(x) = \sum&#95;{p=1}^{n} \frac{a_p}{x^p} + b_n e^{-x} + n!&#92;&#44; e^{-x} f&#95;{n+1}(x) \qquad (3)$
 Dans la suite du problème, on suppose $x$ fixé $> 1$ et on pose : $r_n = n!&#92;&#44; e^{-x} f&#95;{n+1}(x)$.
 b) Montrer que $\lim&#95;{n\to\infty} r_n = +\infty$. Ainsi, l'utilisation de trop grandes valeurs de $n$, dans la formule (3), ne pouvant convenir au calcul approché de $g(x)$, on se propose de déterminer une valeur optimale de $n$, c'est-à-dire un entier $n_x$ minimisant $r_n$.
 c) À l'aide de la relation trouvée dans I.4 a), étudier $\frac{r_n}{r&#95;{n-1}} - 1$ et déterminer un tel entier.
@@ -57,9 +53,7 @@ e) Déterminer enfin à l'aide de ce qui précède des valeurs approchées de $g
 <li> Nature de $\sum u_n$, $u_n = \sqrt[m]{n+1} - \sqrt[n]{n}$.
 <li> Nature de $\sum u_n$, $u_n = (-1)^n \sin\left(\frac{1}{(-1)^n + \sqrt{n}}\right)$, $n \geq 2$.
 <li> Nature de $\sum u_n$, où
-$$
-u_n = \begin{cases} \frac{1}{n^2} & \text{si } n \neq k^2 \\ \frac{1}{n} & \text{si } n \text{ est un carré} \end{cases}
-$$
+$u_n = \begin{cases} \frac{1}{n^2} & \text{si } n \neq k^2 \\ \frac{1}{n} & \text{si } n \text{ est un carré} \end{cases}$
 <li> Nature de la série $\sum u_n$ où $u_n = \left&#124;\sum&#95;{k=n}^{\infty} \frac{(-1)^k}{k}\right&#124;^{\ln n}$
 <li> $u_n = \sum&#95;{k=1}^{n} (-1)^{k+1} \sqrt{k}$. Mq : $u_n \sim (-1)^{n+1} \frac{\sqrt{n}}{2}$.
 <li> Soit $(v_n)&#95;{n\geq 1}$ une suite à valeurs dans $\mathbb{R}&#95;+&#42;$ vérifiant $\forall n \geq 1$, $v&#95;{n+1} - 2v_n = \frac{2^n}{n&#92;&#44; v&#95;{n+1}}$. Rq : $v_n \sim \ln n$.
@@ -70,9 +64,7 @@ $$
 
 <ol class="enonces">
 <li> $f : \mathbb{R} \to \mathbb{R}$,
-$$
-f : x \mapsto \begin{cases} x^3 \sin\frac{1}{x}, & x \neq 0 \\ 0, & x = 0 \end{cases}
-$$
+$f : x \mapsto \begin{cases} x^3 \sin\frac{1}{x}, & x \neq 0 \\ 0, & x = 0 \end{cases}$
 Déterminer le développement limité en 0 du plus élevé possible.
 <li> $(a_n)$, $(b_n)$ deux suites de $\mathbb{R}&#95;+&#42;$ telles que $\lim a_n = a > 0$, $\lim b_n = b > 0$. Calculer $\lim \left(\frac{a_n + b_n}{2}\right)^n$.
 <li> Triangle d'angles $2\alpha$, $2\beta$, $2\gamma$. Mq : $\sin\alpha \sin\beta \sin\gamma \leq \frac{1}{8}$.
@@ -83,9 +75,7 @@ Déterminer le développement limité en 0 du plus élevé possible.
 
 <ol class="enonces">
 <li> Problème E 3070 [1985, 57] (« Bound for a Sum »), proposé par Gérard Letac (Université Paul Sabatier, Toulouse). Soient $a$ et $(t_n)&#95;{n\geq 1}$ des nombres strictement positifs, la suite $(t_n)&#95;{n\geq 1}$ étant bornée. Montrer que
-$$
-t_1^{-a} + \sum_{n=1}^{\infty} t_1 t_2 \cdots t_n t_{n+1}^{-a} \geq \sum_{n=0}^{\infty} \left(\frac{a}{a+1}\right)^{n-a}.
-$$
+$t_1^{-a} + \sum&#95;{n=1}^{\infty} t_1 t_2 \cdots t_n t&#95;{n+1}^{-a} \geq \sum&#95;{n=0}^{\infty} \left(\frac{a}{a+1}\right)^{n-a}.$
 </li>
 </ol>
 
@@ -152,9 +142,7 @@ Enfin on rappelle qu'un polynôme est dit unitaire s'il est non nul et si son te
 1° Prouver que si $n = 2$, alors $P$ vérifie (IS).
 2° Montrer que si $n_0 \geq 2$, alors $P$ et $z_0$ vérifient (IS).
 3° Montrer qu'il existe des nombres complexes $w_1, \ldots, w_m$ non racines de $P$ tels que
-$$
-P' = n a_n \prod_{j=0}^{m} (X - z_j)^{n_j-1} \prod_{j=1}^{m} (X - w_j).
-$$
+$P' = n a_n \prod&#95;{j=0}^{m} (X - z_j)^{n_j-1} \prod&#95;{j=1}^{m} (X - w_j).$
 On conserve dans la suite du I. A. les notations de cette formule.
 4° On suppose $n_0 = 1$. Calculer $\prod&#95;{j=1}^{m} (z_0 - w_j)$ en fonction de $n$ et des $z_i$.
 5° Prouver que si on a $n \geq 2$, alors $P$ vérifie (IS).
@@ -175,9 +163,7 @@ On conserve dans la suite du I. A. les notations de cette formule.
 1° Calculer $T\circ T(w)$ pour $w \in \mathbb{C} - &#92;&#123;1/a&#92;&#125;$, et trouver l'image par $T$ du cercle unité, de son intérieur, et de son extérieur privé du point $1/a$.
 2° Prouver qu'on a $b_0 = 0$, $&#124;b_1&#124; \leq &#124;b_n&#124;$, et $&#124;b&#95;{n-1}&#124; \leq (n-1)&#124;b_n&#124;$.
 On pose
-$$
-R(X) = \sum_{i=1}^{n} \left[ (n-i) b_i X^i + \frac{i b_i}{a} X^{i-1} \right]
-$$
+$R(X) = \sum&#95;{i=1}^{n} \left[ (n-i) b_i X^i + \frac{i b_i}{a} X^{i-1} \right]$
 et on écrit $R(X) = A \prod&#95;{i=1}^{n-1} (X - \gamma_i)$, où $A$ est non nul et où les $\gamma_i$ sont rangés de sorte qu'on ait $&#124;\gamma_1&#124; \leq \cdots \leq &#124;\gamma&#95;{n-1}&#124;$.
 3° Prouver qu'on a $\prod&#95;{i=1}^{n-1} &#124;\gamma_i&#124; \leq \frac{1}{n - a(n-1)}$.
 4° Soit $w \in \mathbb{C} - &#92;&#123;1/a&#92;&#125;$. Calculer $P'(T(w))$ en fonction de $a$, $w$ et $R(w)$.
