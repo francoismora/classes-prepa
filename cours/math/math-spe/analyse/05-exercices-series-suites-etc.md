@@ -15,15 +15,15 @@ pages: 50
 ## I. Problème — valeurs approchées d'une fonction (extrait, page 3 du sujet)
 
 <ol class="enonces">
-<li> b) En déduire un encadrement de la fonction $f_1$ sur $]0,1]$. c) Calculer $g\left(\frac{1}{2}\right)$ et $g'\left(\frac{1}{2}\right)$ à la précision $10^{-3}$.
+<li> b) En déduire un encadrement de la fonction $f_1$ sur $]0,1]$. c) Calculer $g\left(\frac{1}{2}\right)$ et $g'\left(\frac{1}{2}\right)$ à la précision $10^{-3}$.</li>
 <li> **II.3.** Calcul de valeurs approchées de $g(x)$ et de $g'(x)$ lorsque $x \in [1,3]$ et d'une valeur approchée de $\alpha$.
 La méthode consiste, cette fois, à évaluer $g$ et $g'$ à l'aide de $f_2$ et à approcher $f_2$ grâce au développement taylorien de $t \mapsto e^t$.
 a) On écrit à nouveau $e^t = S_n(t) + R_n(t)$. Montrer que, pour tout élément $t$ de $[1,3]$ :
 $\frac{t^{n+1}}{(n+1)!} \leq R_n(t) \leq \frac{e^3&#92;&#44; t^{n+1}}{(n+1)!}$
 b) En déduire un encadrement de la fonction $f_2$ sur l'intervalle $[1,3]$.
 c) Calculer des valeurs approchées des nombres $f_2(2)$, $g(2)$ et $g'(2)$ à la précision $10^{-3}$. Que peut-on en déduire en particulier pour le nombre $\alpha$ ?
-d) Justifier l'encadrement $2,2 < \alpha < 2,4$. Donner une valeur approchée du nombre $g(\alpha)$.
-<li> **II.4.** Dessiner la courbe représentative de la fonction $g$.
+d) Justifier l'encadrement $2,2 < \alpha < 2,4$. Donner une valeur approchée du nombre $g(\alpha)$.</li>
+<li> **II.4.** Dessiner la courbe représentative de la fonction $g$.</li>
 <li> **II.5.** Comportement asymptotique de $g$ et calcul de $g$ et $g'$ pour de grandes valeurs de la variable.
 a) Déterminer deux suites $(a_p)&#95;{p>0}$ et $(b_p)&#95;{p>0}$ de réels telles que, pour tout réel $x > 0$ et pour tout entier $n \geq 1$ :
 $g(x) = \sum&#95;{p=1}^{n} \frac{a_p}{x^p} + b_n e^{-x} + n!&#92;&#44; e^{-x} f&#95;{n+1}(x) \qquad (3)$
@@ -38,10 +38,10 @@ e) Déterminer enfin à l'aide de ce qui précède des valeurs approchées de $g
 ## II. Exercices à préparer à la maison pour le 16/12/94
 
 <ol class="enonces">
-<li> Nature de la suite $(u_n)&#95;{n\geq 1}$ où $u_n = \sqrt{1! + \sqrt{2! + \ldots + \sqrt{n!}}}$.
-<li> $\lim&#95;{x\to 0} \frac{\arctan(x^2 - x^2\cos x)}{(1-\sqrt{\cos x})\ln\frac{\sin x}{x}}$
-<li> $E$ euclidien, <span class="trnote" data-type="illisible" data-page="002" data-note="mot illisible après (x,y)">$A = &#92;&#123;(x,y) \in E^2 \mid (x,y)\ P\ldots&#92;&#125;$</span>. Rq. $A$ ouvert de $E^2$ ?
-<li> $x \in ]0,1[$ ; calculer $\sum&#95;{n=0}^{\infty} \frac{x^n}{1 - x^{2^{n+1}}}$.
+<li> Nature de la suite $(u_n)&#95;{n\geq 1}$ où $u_n = \sqrt{1! + \sqrt{2! + \ldots + \sqrt{n!}}}$.</li>
+<li> $\lim&#95;{x\to 0} \frac{\arctan(x^2 - x^2\cos x)}{(1-\sqrt{\cos x})\ln\frac{\sin x}{x}}$</li>
+<li> $E$ euclidien, <span class="trnote" data-type="illisible" data-page="002" data-note="mot illisible après (x,y)">$A = &#92;&#123;(x,y) \in E^2 \mid (x,y)\ P\ldots&#92;&#125;$</span>. Rq. $A$ ouvert de $E^2$ ?</li>
+<li> $x \in ]0,1[$ ; calculer $\sum&#95;{n=0}^{\infty} \frac{x^n}{1 - x^{2^{n+1}}}$.</li>
 <li> (oral Mines 94) Nature de $\sum&#95;{n\geq 1} u_n$ où $u_n = a^{n^{1/2} - n^{1/3}}$, $a > 0$.
 </li>
 </ol>
@@ -49,13 +49,13 @@ e) Déterminer enfin à l'aide de ce qui précède des valeurs approchées de $g
 ## III. Exercices du TD du 7/12/94
 
 <ol class="enonces">
-<li> $(u_n)&#95;{n\geq 1}$ suite récurrente telle que : 1) $\forall n$, $u_n > 0$ ; 2) $\forall (n,p)$, $u_n \leq \frac{p}{n} + \frac{1}{p}$. Mq : $(u_n)$ converge.
-<li> Nature de $\sum u_n$, $u_n = \sqrt[m]{n+1} - \sqrt[n]{n}$.
-<li> Nature de $\sum u_n$, $u_n = (-1)^n \sin\left(\frac{1}{(-1)^n + \sqrt{n}}\right)$, $n \geq 2$.
+<li> $(u_n)&#95;{n\geq 1}$ suite récurrente telle que : 1) $\forall n$, $u_n > 0$ ; 2) $\forall (n,p)$, $u_n \leq \frac{p}{n} + \frac{1}{p}$. Mq : $(u_n)$ converge.</li>
+<li> Nature de $\sum u_n$, $u_n = \sqrt[m]{n+1} - \sqrt[n]{n}$.</li>
+<li> Nature de $\sum u_n$, $u_n = (-1)^n \sin\left(\frac{1}{(-1)^n + \sqrt{n}}\right)$, $n \geq 2$.</li>
 <li> Nature de $\sum u_n$, où
-$u_n = \begin{cases} \frac{1}{n^2} & \text{si } n \neq k^2 \\ \frac{1}{n} & \text{si } n \text{ est un carré} \end{cases}$
-<li> Nature de la série $\sum u_n$ où $u_n = \left&#124;\sum&#95;{k=n}^{\infty} \frac{(-1)^k}{k}\right&#124;^{\ln n}$
-<li> $u_n = \sum&#95;{k=1}^{n} (-1)^{k+1} \sqrt{k}$. Mq : $u_n \sim (-1)^{n+1} \frac{\sqrt{n}}{2}$.
+$u_n = \begin{cases} \frac{1}{n^2} & \text{si } n \neq k^2 \\ \frac{1}{n} & \text{si } n \text{ est un carré} \end{cases}$</li>
+<li> Nature de la série $\sum u_n$ où $u_n = \left&#124;\sum&#95;{k=n}^{\infty} \frac{(-1)^k}{k}\right&#124;^{\ln n}$</li>
+<li> $u_n = \sum&#95;{k=1}^{n} (-1)^{k+1} \sqrt{k}$. Mq : $u_n \sim (-1)^{n+1} \frac{\sqrt{n}}{2}$.</li>
 <li> Soit $(v_n)&#95;{n\geq 1}$ une suite à valeurs dans $\mathbb{R}&#95;+&#42;$ vérifiant $\forall n \geq 1$, $v&#95;{n+1} - 2v_n = \frac{2^n}{n&#92;&#44; v&#95;{n+1}}$. Rq : $v_n \sim \ln n$.
 </li>
 </ol>
@@ -65,10 +65,10 @@ $u_n = \begin{cases} \frac{1}{n^2} & \text{si } n \neq k^2 \\ \frac{1}{n} & \tex
 <ol class="enonces">
 <li> $f : \mathbb{R} \to \mathbb{R}$,
 $f : x \mapsto \begin{cases} x^3 \sin\frac{1}{x}, & x \neq 0 \\ 0, & x = 0 \end{cases}$
-Déterminer le développement limité en 0 du plus élevé possible.
-<li> $(a_n)$, $(b_n)$ deux suites de $\mathbb{R}&#95;+&#42;$ telles que $\lim a_n = a > 0$, $\lim b_n = b > 0$. Calculer $\lim \left(\frac{a_n + b_n}{2}\right)^n$.
-<li> Triangle d'angles $2\alpha$, $2\beta$, $2\gamma$. Mq : $\sin\alpha \sin\beta \sin\gamma \leq \frac{1}{8}$.
-<li> Nature de $\sum u_n$ où $u_n = \mathrm{Arccos}\left(\frac{\sqrt{3}}{2} + \frac{(-1)^n}{n^\alpha}\right) - \frac{\pi}{6}$ ($\alpha > 0$).
+Déterminer le développement limité en 0 du plus élevé possible.</li>
+<li> $(a_n)$, $(b_n)$ deux suites de $\mathbb{R}&#95;+&#42;$ telles que $\lim a_n = a > 0$, $\lim b_n = b > 0$. Calculer $\lim \left(\frac{a_n + b_n}{2}\right)^n$.</li>
+<li> Triangle d'angles $2\alpha$, $2\beta$, $2\gamma$. Mq : $\sin\alpha \sin\beta \sin\gamma \leq \frac{1}{8}$.</li>
+<li> Nature de $\sum u_n$ où $u_n = \mathrm{Arccos}\left(\frac{\sqrt{3}}{2} + \frac{(-1)^n}{n^\alpha}\right) - \frac{\pi}{6}$ ($\alpha > 0$).</li>
 <li> $f \in \mathcal{C}^2(\mathbb{R},\mathbb{R})$, $f$ et $f''$ bornées sur $\mathbb{R}$. Mq : $f'$ bornée sur $\mathbb{R}$.
 </li>
 </ol>
@@ -104,13 +104,13 @@ Chacune des questions peut être résolue indépendamment des autres à conditio
 </div>
 
 <ol class="enonces">
-<li> 1° Soit $f$ un élément de $\mathcal{C}&#95;2$ et $x_0$ appartenant à $\mathbb{R}$. Montrer que si $f$ admet en $x_0$ un maximum local positif ou nul, on a : $\tilde f(x&#95;0) \leq 0$.
-<li> 2° Montrer qu'il existe $\varphi$ appartenant à $\mathcal{C}&#95;2$ tel que $\forall x \in \mathbb{R}$, $\tilde\varphi(x) > 0$ (on pourra chercher $\varphi$ de la forme <span class="trnote" data-type="inferé" data-page="006">$x \mapsto e^{\lambda x}$</span>).
-<li> 3° Soit $g$ un élément de $\mathcal{P}&#95;2$ tel que $\forall x \in \mathbb{R}$, $\tilde g(x) \geq 0$. Montrer que, pour tout intervalle compact $J$ de $\mathbb{R}$ d'extrémités $\alpha$ et $\beta$, on a $\forall x \in J$, $g(x) \leq \max&#92;&#123;0, g(\alpha), g(\beta)&#92;&#125;$ (on pourra faire intervenir $g + \varepsilon\varphi$, $\varphi$ étant la fonction introduite dans 2°).
-<li> 4° Démontrer $\forall f \in \mathcal{P}&#95;2$, $[\forall x \in \mathbb{R}, \tilde f(x) \geq 0] \Rightarrow [\forall x \in \mathbb{R}, f(x) \leq 0]$. En déduire que l'application $L$ est injective.
-<li> 5° Démontrer $\forall f \in \mathcal{C}&#95;2$, $[\tilde f \in \mathcal{P}, f(0) = f(1), f'(0) = f'(1)] \Rightarrow [f \in \mathcal{P}&#95;2]$.
-<li> 6° Montrer que l'application linéaire de $E$ dans $\mathbb{R}^2$, $f \mapsto (f(0) - f(1), f'(0) - f'(1))$, est un isomorphisme.
-<li> 7° Montrer que l'application $L$ est surjective.
+<li> 1° Soit $f$ un élément de $\mathcal{C}&#95;2$ et $x_0$ appartenant à $\mathbb{R}$. Montrer que si $f$ admet en $x_0$ un maximum local positif ou nul, on a : $\tilde f(x&#95;0) \leq 0$.</li>
+<li> 2° Montrer qu'il existe $\varphi$ appartenant à $\mathcal{C}&#95;2$ tel que $\forall x \in \mathbb{R}$, $\tilde\varphi(x) > 0$ (on pourra chercher $\varphi$ de la forme <span class="trnote" data-type="inferé" data-page="006">$x \mapsto e^{\lambda x}$</span>).</li>
+<li> 3° Soit $g$ un élément de $\mathcal{P}&#95;2$ tel que $\forall x \in \mathbb{R}$, $\tilde g(x) \geq 0$. Montrer que, pour tout intervalle compact $J$ de $\mathbb{R}$ d'extrémités $\alpha$ et $\beta$, on a $\forall x \in J$, $g(x) \leq \max&#92;&#123;0, g(\alpha), g(\beta)&#92;&#125;$ (on pourra faire intervenir $g + \varepsilon\varphi$, $\varphi$ étant la fonction introduite dans 2°).</li>
+<li> 4° Démontrer $\forall f \in \mathcal{P}&#95;2$, $[\forall x \in \mathbb{R}, \tilde f(x) \geq 0] \Rightarrow [\forall x \in \mathbb{R}, f(x) \leq 0]$. En déduire que l'application $L$ est injective.</li>
+<li> 5° Démontrer $\forall f \in \mathcal{C}&#95;2$, $[\tilde f \in \mathcal{P}, f(0) = f(1), f'(0) = f'(1)] \Rightarrow [f \in \mathcal{P}&#95;2]$.</li>
+<li> 6° Montrer que l'application linéaire de $E$ dans $\mathbb{R}^2$, $f \mapsto (f(0) - f(1), f'(0) - f'(1))$, est un isomorphisme.</li>
+<li> 7° Montrer que l'application $L$ est surjective.</li>
 <li> 8° On désigne par $V$ l'application réciproque de $L$, et on considère $\mathcal{P}$ et $\mathcal{P}&#95;2$ comme des espaces normés, la norme sur chacun de ces espaces étant définie par $&#92;&#124;f&#92;&#124; = \sup&#95;{x \in \mathbb{R}} &#124;f(x)&#124;$.
 a) Montrer que $V$ est une application linéaire continue de $\mathcal{P}$ dans $\mathcal{P}&#95;2$ (on pourra utiliser 4°).
 b) Montrer que, s'il existe un réel strictement positif $m$ tel que $\forall x \in \mathbb{R}$, $c(x) \leq -m$, on a $\forall f \in \mathcal{P}$, $&#92;&#124;V(f)&#92;&#124; \leq \frac{1}{m}&#92;&#124;f&#92;&#124;$.
@@ -147,7 +147,7 @@ On conserve dans la suite du I. A. les notations de cette formule.
 4° On suppose $n_0 = 1$. Calculer $\prod&#95;{j=1}^{m} (z_0 - w_j)$ en fonction de $n$ et des $z_i$.
 5° Prouver que si on a $n \geq 2$, alors $P$ vérifie (IS).
 6° Décomposer la fraction rationnelle $P'/P$ en éléments simples.
-7° Soit $j \in &#92;&#123;1, \ldots, m&#92;&#125;$. En considérant $(P'/P)(w_j)$, montrer que $w_j$ est un barycentre à coefficients strictement positifs des $z_i$, et qu'on a &#124;w_j&#124; \leq 1. En déduire que si $z_0 = 0$, alors $P$ et $z_0$ vérifient (IS).
+7° Soit $j \in &#92;&#123;1, \ldots, m&#92;&#125;$. En considérant $(P'/P)(w_j)$, montrer que $w_j$ est un barycentre à coefficients strictement positifs des $z_i$, et qu'on a &#124;w_j&#124; \leq 1. En déduire que si $z_0 = 0$, alors $P$ et $z_0$ vérifient (IS).</li>
 <li> **I. B.** Changons légèrement de notation en posant $P' = n a_n \prod&#95;{i=1}^{m+1} (X - t_i)$, où les $t_i$ sont des nombres complexes. Dans cette partie I. B., on suppose $n_0 = 1$.
 1° Prouver que si on a $\left&#124;\frac{P''(z_i)}{P'(z_i)}\right&#124; \geq n-1$, alors $P$ et $z_i$ vérifient (IS).
 </li>
@@ -158,7 +158,7 @@ On conserve dans la suite du I. A. les notations de cette formule.
 2° Calculer $(P''/P')(z_i)$ en termes des $z_i$ [utiliser le polynôme $P/(X - z_i)$].
 3° Montrer que si $z \in \mathbb{C}$ vérifie $&#124;z&#124; \leq 1$, $z \neq 1$, alors on a $\mathrm{Re}\left(\frac{1}{1-z}\right) \geq \frac{1}{2}$.
 4° On suppose $z_0 = 1$, et on range les $t_i$ de sorte que $\mathrm{Re}\left(\frac{1}{1-t_1}\right) \geq \mathrm{Re}\left(\frac{1}{1-t_i}\right)$ pour $i = 1, \ldots, n-1$. Prouver qu'on a : $\mathrm{Re}\left(\frac{1}{1-t_1}\right) \geq 1$ puis $\left&#124;t_1 - \frac{1}{2}\right&#124; \leq \frac{1}{2}$ et $&#124;t_1 - 1&#124; \leq 1$.
-5° On suppose $z_0$ de module 1. Prouver que $P$ et $z_0$ vérifient (IS). [Utiliser une transformation géométrique simple de $\mathbb{C}$].
+5° On suppose $z_0$ de module 1. Prouver que $P$ et $z_0$ vérifient (IS). [Utiliser une transformation géométrique simple de $\mathbb{C}$].</li>
 <li> **II. — Cas d'une racine réelle.** Dans toute cette partie, on suppose que $n_0 = 1$ et que $z_0$ est un nombre réel $a$ vérifiant $0 < a < 1$. Pour $w \in \mathbb{C} - &#92;&#123;1/a&#92;&#125;$, on pose $T(w) = \frac{w-a}{aw-1}$. On note $\tilde P$ le polynôme de $\mathbb{C}[X]$ tel qu'on ait $\tilde P(X) = (aX-1)^n P\left(\frac{X-a}{aX-1}\right)$, et on écrit $\tilde P(X) = b_n X^n + \cdots + b_0$, $b_i \in \mathbb{C}$.
 1° Calculer $T\circ T(w)$ pour $w \in \mathbb{C} - &#92;&#123;1/a&#92;&#125;$, et trouver l'image par $T$ du cercle unité, de son intérieur, et de son extérieur privé du point $1/a$.
 2° Prouver qu'on a $b_0 = 0$, $&#124;b_1&#124; \leq &#124;b_n&#124;$, et $&#124;b&#95;{n-1}&#124; \leq (n-1)&#124;b_n&#124;$.
@@ -175,10 +175,10 @@ et on écrit $R(X) = A \prod&#95;{i=1}^{n-1} (X - \gamma_i)$, où $A$ est non nu
 </ol>
 
 <ol class="enonces">
-<li> **II. (suite).** 9° Montrer que tout polynôme de $\mathbb{C}[X]$, de degré 5, 6 ou 7, ayant un zéro au moins double de module 1, et toutes ses racines de module au plus 1, vérifie (IS).
+<li> **II. (suite).** 9° Montrer que tout polynôme de $\mathbb{C}[X]$, de degré 5, 6 ou 7, ayant un zéro au moins double de module 1, et toutes ses racines de module au plus 1, vérifie (IS).</li>
 <li> **III. — Continuité des racines d'un polynôme.** On note $\mathbb{C}[X]&#95;n$ l'espace vectoriel des polynômes de $\mathbb{C}[X]$ de degré au plus $n$. Pour $S = \sum&#95;{i=0}^{n} s_i X^i \in \mathbb{C}[X]&#95;n$, on pose &#124;S&#124; = \sum&#95;{i=0}^{n}&#124;s_i&#124;. C'est une norme sur $\mathbb{C}[X]&#95;n$.
 1° Prouver que si $S \in \mathbb{C}[X]$ est de degré $n$, toute racine $z$ de $S$ dans $\mathbb{C}$ vérifie &#124;z&#124; \leq \frac{&#124;S&#124;}{&#124;s_n&#124;}.
-2° Soit $S_k$ une suite de polynômes de degré $n$ qui converge vers $S$, de degré $n$, dans $\mathbb{C}[X]&#95;n$ quand $k$ tend vers l'infini. On pose $S_k = \alpha_k \prod&#95;{i=1}^{n} (X - x&#95;{i,k})$. Soit $z$ une racine de $S$ dans $\mathbb{C}$ et $p$ sa multiplicité. Soit $\varepsilon$ un nombre réel, $\varepsilon > 0$ ; montrer que pour $k$ assez grand, $p$ au moins des nombres complexes $x&#95;{i,k}$ ($i = 1, \ldots, n$) sont à distance au plus $\varepsilon$ de $z$.
+2° Soit $S_k$ une suite de polynômes de degré $n$ qui converge vers $S$, de degré $n$, dans $\mathbb{C}[X]&#95;n$ quand $k$ tend vers l'infini. On pose $S_k = \alpha_k \prod&#95;{i=1}^{n} (X - x&#95;{i,k})$. Soit $z$ une racine de $S$ dans $\mathbb{C}$ et $p$ sa multiplicité. Soit $\varepsilon$ un nombre réel, $\varepsilon > 0$ ; montrer que pour $k$ assez grand, $p$ au moins des nombres complexes $x&#95;{i,k}$ ($i = 1, \ldots, n$) sont à distance au plus $\varepsilon$ de $z$.</li>
 <li> **IV. — Polynômes extrémaux.** Soit $k$ un entier vérifiant $n \geq k+1 \geq 2$. On note $P_n(k)$ la partie de $\mathbb{C}[X]&#95;n$ formée des polynômes unitaires de degré $n$ ayant au plus $k+1$ racines distinctes, toutes de module au plus 1. Pour $S \in P_n(k)$ et pour $z$ une racine de $S$, on note $I_S(z)$ la plus courte distance de $z$ aux racines de $S'$. On note $I(S)$ le plus grand des $I_S(z)$ quand $z$ parcourt l'ensemble des racines de $S$.
 A. 1° Montrer qu'on a $I(S) \leq 2$ pour $S \in P_n(k)$, et qu'il existe un polynôme $S$ de $P_n(n-1)$ tel que $I(S) = 1$. On note $I(P_n(k))$ la borne supérieure des $I(S)$ quand $S$ parcourt $P_n(k)$.
 2° Prouver que si on a $I(P_n(k)) \leq 1$, alors tout polynôme de $P_n(k)$ vérifie (IS).
