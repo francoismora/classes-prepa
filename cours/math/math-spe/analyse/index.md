@@ -12,3 +12,4 @@ title: Math Spé — Analyse
 - [05 · Exercices — Séries, suites, etc.]({{ site.baseurl }}/cours/math/math-spe/analyse/05-exercices-series-suites-etc/)
 - [06 · Intégrales]({{ site.baseurl }}/cours/math/math-spe/analyse/06-integrales/)
 - [07 · Propriétés affines des arcs paramétrés]({{ site.baseurl }}/cours/math/math-spe/analyse/07-proprietes-affines-des-arcs-parametres/)
+- [08 · Courbes en polaire]({{ site.baseurl }}/cours/math/math-spe/analyse/08-courbes-en-polaire/)
