@@ -11,7 +11,7 @@ Cours de **Math Sup** et **Math Spé** (1993–1995) en **mathématiques**, **ph
 
 | Matière | Niveaux | Chapitres transcrits |
 |---|---|---|
-| [Mathématiques]({{ site.baseurl }}/cours/math/) | Math Sup, Math Spé | 41 — Math Sup : *Algèbre* (10 chapitres) et *Analyse* (18 chapitres) ; Math Spé : *Algèbre* (10 chapitres) et *Analyse* (3 chapitres) |
+| [Mathématiques]({{ site.baseurl }}/cours/math/) | Math Sup, Math Spé | 42 — Math Sup : *Algèbre* (10 chapitres) et *Analyse* (18 chapitres) ; Math Spé : *Algèbre* (10 chapitres) et *Analyse* (4 chapitres) |
 | Physique | Math Sup, Math Spé | — (à venir) |
 | Chimie | Math Sup, Math Spé | — (à venir) |
 
@@ -126,3 +126,8 @@ Cours de **Math Sup** et **Math Spé** (1993–1995) en **mathématiques**, **ph
   complétude de $\mathcal{C}_b$), continuité de la limite uniforme, théorème
   d'interversion des limites, intégration et dérivation sous le signe somme
   (théorèmes de Dini et de Weierstrass).
+- **Math Spé · Analyse — [Chapitre 4 : Séries de fonctions]({{ site.baseurl }}/cours/math/math-spe/analyse/04-series-de-fonctions/)**
+  convergence simple, uniforme, normale (critère de Cauchy uniforme), propriétés
+  de la somme (continuité, interversion des limites, intégration, dérivation) ;
+  approximation uniforme sur un segment : fonctions en escalier, continues par
+  morceaux, réglées, théorèmes d'approximation.
