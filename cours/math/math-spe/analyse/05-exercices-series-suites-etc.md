@@ -43,6 +43,7 @@ e) Déterminer enfin à l'aide de ce qui précède des valeurs approchées de $g
 </ol>
 
 ## II. Exercices à préparer à la maison pour le 16/12/94
+
 <ol class="enonces">
 <li> Nature de la suite $(u_n)&#95;{n\geq 1}$ où $u_n = \sqrt{1! + \sqrt{2! + \ldots + \sqrt{n!}}}$.
 
@@ -57,6 +58,7 @@ e) Déterminer enfin à l'aide de ce qui précède des valeurs approchées de $g
 </ol>
 
 ## III. Exercices du TD du 7/12/94
+
 <ol class="enonces">
 <li> $(u_n)&#95;{n\geq 1}$ suite récurrente telle que : 1) $\forall n$, $u_n > 0$ ; 2) $\forall (n,p)$, $u_n \leq \frac{p}{n} + \frac{1}{p}$. Mq : $(u_n)$ converge.
 
@@ -78,6 +80,7 @@ $$
 </ol>
 
 ## IV. Exercices à préparer à la maison pour le 9/12/94
+
 <ol class="enonces">
 <li> $f : \mathbb{R} \to \mathbb{R}$,
 $$
