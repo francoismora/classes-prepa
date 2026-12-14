@@ -11,7 +11,7 @@ Cours de **Math Sup** et **Math Spé** (1993–1995) en **mathématiques**, **ph
 
 | Matière | Niveaux | Chapitres transcrits |
 |---|---|---|
-| [Mathématiques]({{ site.baseurl }}/cours/math/) | Math Sup, Math Spé | 43 — Math Sup : *Algèbre* (10 chapitres) et *Analyse* (18 chapitres) ; Math Spé : *Algèbre* (10 chapitres) et *Analyse* (5 chapitres) |
+| [Mathématiques]({{ site.baseurl }}/cours/math/) | Math Sup, Math Spé | 44 — Math Sup : *Algèbre* (10 chapitres) et *Analyse* (18 chapitres) ; Math Spé : *Algèbre* (10 chapitres) et *Analyse* (6 chapitres) |
 | Physique | Math Sup, Math Spé | — (à venir) |
 | Chimie | Math Sup, Math Spé | — (à venir) |
 

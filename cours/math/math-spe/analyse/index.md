@@ -10,3 +10,4 @@ title: Math Spé — Analyse
 - [03 · Suites d'applications]({{ site.baseurl }}/cours/math/math-spe/analyse/03-suites-d-applications/)
 - [04 · Séries de fonctions]({{ site.baseurl }}/cours/math/math-spe/analyse/04-series-de-fonctions/)
 - [05 · Exercices — Séries, suites, etc.]({{ site.baseurl }}/cours/math/math-spe/analyse/05-exercices-series-suites-etc/)
+- [06 · Intégrales]({{ site.baseurl }}/cours/math/math-spe/analyse/06-integrales/)
