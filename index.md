@@ -11,7 +11,7 @@ Cours de **Math Sup** et **Math Spé** (1993–1995) en **mathématiques**, **ph
 
 | Matière | Niveaux | Chapitres transcrits |
 |---|---|---|
-| [Mathématiques]({{ site.baseurl }}/cours/math/) | Math Sup, Math Spé | 40 — Math Sup : *Algèbre* (10 chapitres) et *Analyse* (18 chapitres) ; Math Spé : *Algèbre* (10 chapitres) et *Analyse* (2 chapitres) |
+| [Mathématiques]({{ site.baseurl }}/cours/math/) | Math Sup, Math Spé | 41 — Math Sup : *Algèbre* (10 chapitres) et *Analyse* (18 chapitres) ; Math Spé : *Algèbre* (10 chapitres) et *Analyse* (3 chapitres) |
 | Physique | Math Sup, Math Spé | — (à venir) |
 | Chimie | Math Sup, Math Spé | — (à venir) |
 
@@ -120,3 +120,9 @@ Cours de **Math Sup** et **Math Spé** (1993–1995) en **mathématiques**, **ph
   Cauchy et théorème de Mertens, règle de Raabe-Duhamel, sommation par paquets,
   espaces $\ell^p$ (Hölder, Minkowski, Banach), valeur approchée d'une somme,
   réordonnement et convergence commutative.
+- **Math Spé · Analyse — [Chapitre 3 : Suites d'applications]({{ site.baseurl }}/cours/math/math-spe/analyse/03-suites-d-applications/)**
+  convergence simple et uniforme (caractérisations, critère de Cauchy uniforme),
+  interprétation fonctionnelle (applications bornées, norme $\|\cdot\|_\infty$,
+  complétude de $\mathcal{C}_b$), continuité de la limite uniforme, théorème
+  d'interversion des limites, intégration et dérivation sous le signe somme
+  (théorèmes de Dini et de Weierstrass).
