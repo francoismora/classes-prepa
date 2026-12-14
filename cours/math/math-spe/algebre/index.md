@@ -10,5 +10,8 @@ title: Math Spé — Algèbre
 - [03 · Matrices]({{ site.baseurl }}/cours/math/math-spe/algebre/03-matrices/)
 - [04 · Les déterminants]({{ site.baseurl }}/cours/math/math-spe/algebre/04-les-determinants/)
 - [05 · Réduction des endomorphismes]({{ site.baseurl }}/cours/math/math-spe/algebre/05-reduction-des-endomorphismes/)
+- [06 · Espaces euclidiens]({{ site.baseurl }}/cours/math/math-spe/algebre/06-espaces-euclidiens/)
+- [07 · Espaces vectoriels normés]({{ site.baseurl }}/cours/math/math-spe/algebre/07-espaces-vectoriels-normes/)
 - [08 · Compléments M′]({{ site.baseurl }}/cours/math/math-spe/algebre/08-complements-m/)
-- autres chapitres à venir
+- [09 · Formes bilinéaires symétriques et formes quadratiques]({{ site.baseurl }}/cours/math/math-spe/algebre/09-formes-bilineaires-symetriques-et-formes-quadratiques/)
+- [10 · Espaces hermitiens]({{ site.baseurl }}/cours/math/math-spe/algebre/10-espaces-hermitiens/)

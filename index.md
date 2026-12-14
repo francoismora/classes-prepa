@@ -11,7 +11,7 @@ Cours de **Math Sup** et **Math Spé** (1993–1995) en **mathématiques**, **ph
 
 | Matière | Niveaux | Chapitres transcrits |
 |---|---|---|
-| [Mathématiques]({{ site.baseurl }}/cours/math/) | Math Sup, Math Spé | 16 — *Algèbre* (10 chapitres) et *Analyse* (6 chapitres), Math Sup |
+| [Mathématiques]({{ site.baseurl }}/cours/math/) | Math Sup, Math Spé | 39 — Math Sup : *Algèbre* (10 chapitres) et *Analyse* (18 chapitres) ; Math Spé : *Algèbre* (10 chapitres) et *Analyse* (1 chapitre) |
 | Physique | Math Sup, Math Spé | — (à venir) |
 | Chimie | Math Sup, Math Spé | — (à venir) |
 
@@ -103,3 +103,12 @@ Cours de **Math Sup** et **Math Spé** (1993–1995) en **mathématiques**, **ph
   éléments simples, décompositions dans $\mathbb{C}(X)$ et $\mathbb{R}(X)$
   (parties polaires, pôles simples/multiples, facteurs quadratiques conjugués),
   décomposition calculée en direct (composant interactif), feuille d'exercices.
+- **Math Spé · Analyse — [Chapitre 1 : Les réels, continuité et dérivation]({{ site.baseurl }}/cours/math/math-spe/analyse/01-les-reels-continuite-et-derivation/)**
+  théorème fondamental sur $\mathbb{R}$, topologie de $\mathbb{R}$ et de
+  $\overline{\mathbb{R}}$, sous-groupes additifs de $\mathbb{R}$, lemmes de
+  Cesàro, valeurs approchées décimales, équations récurrentes linéaires du
+  second ordre, continuité et continuité uniforme (TVI, Heine, prolongements),
+  monotonie et homéomorphismes, dérivation des fonctions vectorielles (Rolle,
+  accroissements finis, IAF, Darboux, classes $C^n$), formules de Taylor
+  (Taylor-Lagrange, reste intégral, Taylor-Young), comparaisons de fonctions
+  ($o$, $O$, $\sim$), exercices et problème (énoncés).
