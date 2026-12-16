@@ -25,3 +25,4 @@ title: Math Spé — Analyse
 - [18 · Formes différentielles de degré 1]({{ site.baseurl }}/cours/math/math-spe/analyse/18-formes-differentielles-de-degre-1/)
 - [19 · Polynômes à plusieurs indéterminées]({{ site.baseurl }}/cours/math/math-spe/analyse/19-polynomes-a-plusieurs-indeterminees/)
 - [20 · Intégrales doubles]({{ site.baseurl }}/cours/math/math-spe/analyse/20-integrales-doubles/)
+- [21 · Intégrales triples]({{ site.baseurl }}/cours/math/math-spe/analyse/21-integrales-triples/)
