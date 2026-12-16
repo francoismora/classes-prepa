@@ -23,3 +23,4 @@ title: Math Spé — Analyse
 - [16 · Systèmes différentiels linéaires]({{ site.baseurl }}/cours/math/math-spe/analyse/16-systemes-differentiels-lineaires/)
 - [17 · Calcul différentiel]({{ site.baseurl }}/cours/math/math-spe/analyse/17-calcul-differentiel/)
 - [18 · Formes différentielles de degré 1]({{ site.baseurl }}/cours/math/math-spe/analyse/18-formes-differentielles-de-degre-1/)
+- [19 · Polynômes à plusieurs indéterminées]({{ site.baseurl }}/cours/math/math-spe/analyse/19-polynomes-a-plusieurs-indeterminees/)
