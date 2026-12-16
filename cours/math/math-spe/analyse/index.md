@@ -21,3 +21,4 @@ title: Math Spé — Analyse
 - [14 · Séries de Fourier]({{ site.baseurl }}/cours/math/math-spe/analyse/14-series-de-fourier/)
 - [15 · Connexité]({{ site.baseurl }}/cours/math/math-spe/analyse/15-connexite/)
 - [16 · Systèmes différentiels linéaires]({{ site.baseurl }}/cours/math/math-spe/analyse/16-systemes-differentiels-lineaires/)
+- [17 · Calcul différentiel]({{ site.baseurl }}/cours/math/math-spe/analyse/17-calcul-differentiel/)
