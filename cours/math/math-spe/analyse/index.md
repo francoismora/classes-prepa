@@ -28,3 +28,4 @@ title: Math Spé — Analyse
 - [21 · Intégrales triples]({{ site.baseurl }}/cours/math/math-spe/analyse/21-integrales-triples/)
 - [22 · Équations différentielles non linéaires]({{ site.baseurl }}/cours/math/math-spe/analyse/22-equations-differentielles-non-lineaires/)
 - [23 · Champs de vecteurs]({{ site.baseurl }}/cours/math/math-spe/analyse/23-champs-de-vecteurs/)
+- [24 · Révisions]({{ site.baseurl }}/cours/math/math-spe/analyse/24-revisions/)
