@@ -20,3 +20,4 @@ title: Math Spé — Analyse
 - [13 · Exercices de géométrie]({{ site.baseurl }}/cours/math/math-spe/analyse/13-exercices-de-geometrie/)
 - [14 · Séries de Fourier]({{ site.baseurl }}/cours/math/math-spe/analyse/14-series-de-fourier/)
 - [15 · Connexité]({{ site.baseurl }}/cours/math/math-spe/analyse/15-connexite/)
+- [16 · Systèmes différentiels linéaires]({{ site.baseurl }}/cours/math/math-spe/analyse/16-systemes-differentiels-lineaires/)
