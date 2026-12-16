@@ -26,3 +26,4 @@ title: Math Spé — Analyse
 - [19 · Polynômes à plusieurs indéterminées]({{ site.baseurl }}/cours/math/math-spe/analyse/19-polynomes-a-plusieurs-indeterminees/)
 - [20 · Intégrales doubles]({{ site.baseurl }}/cours/math/math-spe/analyse/20-integrales-doubles/)
 - [21 · Intégrales triples]({{ site.baseurl }}/cours/math/math-spe/analyse/21-integrales-triples/)
+- [22 · Équations différentielles non linéaires]({{ site.baseurl }}/cours/math/math-spe/analyse/22-equations-differentielles-non-lineaires/)
