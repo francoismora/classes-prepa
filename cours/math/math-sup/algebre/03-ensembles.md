@@ -33,7 +33,9 @@ Une **partie** de $E$ est formée de certains éléments de $E$.
 
 Symbole : $A \subset E$ (« $A$ inclus dans $E$ ») : $A$ est une partie de $E$, c'est-à-dire
 
-$$A \subset B \iff \{x \in A \Rightarrow x \in B\}$$
+$$
+A \subset B \iff \{x \in A \Rightarrow x \in B\}
+$$
 
 </div>
 
@@ -43,7 +45,9 @@ $$A \subset B \iff \{x \in A \Rightarrow x \in B\}$$
 
 Les parties forment un ensemble noté $\mathcal{P}(E)$ :
 
-$$A \subset E \iff A \in \mathcal{P}(E)$$
+$$
+A \subset E \iff A \in \mathcal{P}(E)
+$$
 
 (exemple : si $E = \varnothing$, alors $\mathcal{P}(E) = &#92;&#123;\varnothing&#92;&#125;$).
 
@@ -100,7 +104,9 @@ $\iff x \notin A$ ou $x \notin B \iff x \in E \setminus A$ ou $x \in E \setminus
 
 Soient $E, F$ deux ensembles non vides. $E \times F$ est l'ensemble
 
-$$E \times F = \{(x, y) \mid x \in E,\ y \in F\}$$
+$$
+E \times F = \{(x, y) \mid x \in E,\ y \in F\}
+$$
 
 </div>
 
@@ -125,7 +131,9 @@ Dans toute la suite, $E, F$ désignent deux ensembles non vides.
 
 Une **application** $f$ de $E$ vers $F$ associe à chaque élément de $E$ un **unique** élément de $F$ :
 
-$$f : E \to F, \qquad x \mapsto f(x)$$
+$$
+f : E \to F, \qquad x \mapsto f(x)
+$$
 
 Le **graphe** de $f$ est l'ensemble $&#92;&#123;(x, f(x)) \mid x \in E&#92;&#125; \subset E \times F$.
 
@@ -137,7 +145,9 @@ Le **graphe** de $f$ est l'ensemble $&#92;&#123;(x, f(x)) \mid x \in E&#92;&#125
 
 Soit $A \subset E$. L'application caractéristique de $A$ est
 
-$$\varphi_A : E \to \{0, 1\}, \qquad x \mapsto \begin{cases} 1 & \text{si } x \in A \\ 0 & \text{si } x \notin A \end{cases}$$
+$$
+\varphi_A : E \to \{0, 1\}, \qquad x \mapsto \begin{cases} 1 & \text{si } x \in A \\ 0 & \text{si } x \notin A \end{cases}
+$$
 
 </div>
 
@@ -188,7 +198,9 @@ Ces formules se lisent sur la table de valeurs :
 
 $f : E \to F$ est **injective** si
 
-$$x_1 \neq x_2 \Rightarrow f(x_1) \neq f(x_2)$$
+$$
+x_1 \neq x_2 \Rightarrow f(x_1) \neq f(x_2)
+$$
 
 c'est-à-dire si $f(x_1) = f(x_2) \Rightarrow x_1 = x_2$ : un élément de $F$ ayant un antécédent, il est unique.
 
@@ -295,7 +307,9 @@ La composée de deux bijectives est bijective.
 
 Si $f$ est bijective, on définit l'**application réciproque** $f^{-1}$ de $f$ par
 
-$$f^{-1}(y) = x \iff \begin{cases} y = f(x) \\ x \in E \end{cases} \qquad (y \in F)$$
+$$
+f^{-1}(y) = x \iff \begin{cases} y = f(x) \\ x \in E \end{cases} \qquad (y \in F)
+$$
 
 </div>
 
@@ -341,7 +355,9 @@ et $(f^{-1} \circ f) \circ g = \mathrm{Id}&#95;E \circ g = g$, donc $f^{-1} = g$
 
 Soit $A \subset E$. On appelle **image (directe)** de $A$ par $f$ l'ensemble
 
-$$f(A) = \{f(x) \mid x \in A\}$$
+$$
+f(A) = \{f(x) \mid x \in A\}
+$$
 
 c'est une partie de $F$.
 
@@ -384,7 +400,9 @@ c'est une partie de $F$.
 
 Soit $B \subset F$. On appelle **image réciproque** de $B$ par $f$ l'ensemble
 
-$$f^{-1}(B) = \{x \in E \mid f(x) \in B\} \subset E$$
+$$
+f^{-1}(B) = \{x \in E \mid f(x) \in B\} \subset E
+$$
 
 </div>
 
@@ -486,14 +504,18 @@ $$
 
 Soit $I$ non vide, appelé **ensemble d'indices**. On appelle **famille de parties** une application
 
-$$I \to \mathcal{P}(E), \qquad i \mapsto A_i$$
+$$
+I \to \mathcal{P}(E), \qquad i \mapsto A_i
+$$
 
 où $A_i$ est une partie de $E$. On la note $(A_i)&#95;{i \in I}$.
 
 On définit :
 
-$$\bigcup_{i \in I} A_i = \{x \in E \mid \exists i \in I,\ x \in A_i\}, \qquad
-\bigcap_{i \in I} A_i = \{x \in E \mid \forall i \in I,\ x \in A_i\}$$
+$$
+\bigcup_{i \in I} A_i = \{x \in E \mid \exists i \in I,\ x \in A_i\}, \qquad
+\bigcap_{i \in I} A_i = \{x \in E \mid \forall i \in I,\ x \in A_i\}
+$$
 
 </div>
 
@@ -508,7 +530,9 @@ $$\bigcup_{i \in I} A_i = \{x \in E \mid \exists i \in I,\ x \in A_i\}, \qquad
 - $\displaystyle\left(\bigcap&#95;{i \in I'} A_i\right) \cap \left(\bigcap&#95;{i \in I''} A_i\right) = \bigcap&#95;{i \in I' \cup I''} A_i$ ;
 - si $I \neq \varnothing$ et $J \neq \varnothing$ :
 
-$$\left(\bigcup_{i \in I} A_i\right) \cap \left(\bigcup_{j \in J} B_j\right) = \bigcup_{\substack{i \in I \\ j \in J}} (A_i \cap B_j)$$
+$$
+\left(\bigcup_{i \in I} A_i\right) \cap \left(\bigcup_{j \in J} B_j\right) = \bigcup_{\substack{i \in I \\ j \in J}} (A_i \cap B_j)
+$$
 
 </div>
 
@@ -528,28 +552,38 @@ Exemple : $P : [\exists z \in E,\ z > \sqrt{10}]$ ; alors non $P : [\forall z \i
 
 D'où :
 
-$$\text{non}\left(x \in \bigcup_{i \in I} A_i\right) = \text{non}(\exists i \in I,\ x \in A_i) = (\forall i \in I,\ x \notin A_i) = \left(\forall i \in I,\ x \in E \setminus A_i\right) = x \in \bigcap_{i \in I} (E \setminus A_i)$$
+$$
+\text{non}\left(x \in \bigcup_{i \in I} A_i\right) = \text{non}(\exists i \in I,\ x \in A_i) = (\forall i \in I,\ x \notin A_i) = \left(\forall i \in I,\ x \in E \setminus A_i\right) = x \in \bigcap_{i \in I} (E \setminus A_i)
+$$
 
 **Réunions et intersections indexées.** Posons $U' = \bigcup&#95;{i \in I'} A_i$ et $U'' = \bigcup&#95;{i \in I''} A_i$ (avec $I' \cup I'' \neq \varnothing$ car $I'$ et $I''$ sont non vides) :
 
-$$x \in U' \cup U'' \iff (x \in U') \text{ ou } (x \in U'') \iff (\exists i \in I',\ x \in A_i) \text{ ou } (\exists i \in I'',\ x \in A_i) \iff \exists i \in I' \cup I'',\ x \in A_i \iff x \in \bigcup_{i \in I' \cup I''} A_i$$
+$$
+x \in U' \cup U'' \iff (x \in U') \text{ ou } (x \in U'') \iff (\exists i \in I',\ x \in A_i) \text{ ou } (\exists i \in I'',\ x \in A_i) \iff \exists i \in I' \cup I'',\ x \in A_i \iff x \in \bigcup_{i \in I' \cup I''} A_i
+$$
 
 Pour le produit de réunions, on montre d'abord que, pour $i \in I$ fixé :
 
-$$A_i \cap \bigcup_{j \in J} B_j = \bigcup_{j \in J} (A_i \cap B_j)$$
+$$
+A_i \cap \bigcup_{j \in J} B_j = \bigcup_{j \in J} (A_i \cap B_j)
+$$
 
 car $x \in A_i \cap \bigcup&#95;{j \in J} B_j \iff x \in A_i$ et $(\exists j \in J,\ x \in B_j)
 \iff \exists j \in J\ (x \in A_i \text{ et } x \in B_j)$,
 
 et de même
 
-$$A_i \cup \bigcap_{j \in J} B_j = \bigcap_{j \in J} (A_i \cup B_j)$$
+$$
+A_i \cup \bigcap_{j \in J} B_j = \bigcap_{j \in J} (A_i \cup B_j)
+$$
 
 (car si $x \in A_i \cup \bigcap&#95;{j} B_j$ et $x \notin A_i$, alors $\forall j \in J,\ x \in B_j$, donc $\forall j \in J,\ x \in A_i \cup B_j$ ; réciproquement, si $x \in \bigcap&#95;{j \in J} (A_i \cup B_j)$ et $x \notin \bigcap&#95;{j \in J} B_j$, il existe $j_0 \in J$ avec $x \notin B&#95;{j_0}$, donc $x \in A_i$).
 
 En réunissant sur $i \in I$ :
 
-$$\left(\bigcup_{i \in I} A_i\right) \cap \left(\bigcup_{j \in J} B_j\right) = \bigcup_{j \in J} \left(\bigcup_{i \in I} (A_i \cap B_j)\right) = \bigcup_{\substack{i \in I \\ j \in J}} (A_i \cap B_j)$$
+$$
+\left(\bigcup_{i \in I} A_i\right) \cap \left(\bigcup_{j \in J} B_j\right) = \bigcup_{j \in J} \left(\bigcup_{i \in I} (A_i \cap B_j)\right) = \bigcup_{\substack{i \in I \\ j \in J}} (A_i \cap B_j)
+$$
 
 </div>
 
@@ -592,7 +626,9 @@ $\mathcal{R}$ est une **relation d'équivalence** si elle est réflexive, symét
 
 Si $\mathcal{R}$ est une relation d'équivalence et $x \in E$, la **classe d'équivalence** de $x$ est l'ensemble
 
-$$C_x = \{y \in E \mid x \mathcal{R} y\}$$
+$$
+C_x = \{y \in E \mid x \mathcal{R} y\}
+$$
 
 </div>
 
@@ -668,12 +704,18 @@ Soit $C$ une classe d'équivalence : $C \neq \varnothing$, soit $x \in C$ ; alor
 
 Soit $f$ une application $E \to F$, et $\mathcal{R}$ la relation définie sur $E$ par
 
-$$x \mathcal{R} y \iff f(x) = f(y)$$
+$$
+x \mathcal{R} y \iff f(x) = f(y)
+$$
 
 Alors $\mathcal{R}$ est une relation d'équivalence, et $f$ s'écrit :
 
-$$E \xrightarrow{\pi} E/\mathcal{R} \xrightarrow{\bar{f}} f(E) \xrightarrow{i} F$$
-$$x \longmapsto C_x \longmapsto f(x) \longmapsto f(x)$$
+$$
+E \xrightarrow{\pi} E/\mathcal{R} \xrightarrow{\bar{f}} f(E) \xrightarrow{i} F
+$$
+$$
+x \longmapsto C_x \longmapsto f(x) \longmapsto f(x)
+$$
 
 où $\pi$ est la surjection canonique, $\bar{f}$ est bijective et $i$ est l'injection canonique (inclusion de $f(E)$ dans $F$).
 
@@ -772,7 +814,9 @@ Soit $\mathcal{m}$ l'ensemble des minorants de $A$. Si $\mathcal{m}$ admet un pl
 
 Soit $A \subset E$ et $a \in E$. On dit que $a$ est un élément **maximal** de $A$ (resp. **minimal**) s'il n'existe pas d'élément de $A$ strictement supérieur (resp. inférieur) à $a$ :
 
-$$\forall x \in A,\ a \leq x \Rightarrow x = a \qquad (\text{resp. } \forall x \in A,\ x \leq a \Rightarrow x = a)$$
+$$
+\forall x \in A,\ a \leq x \Rightarrow x = a \qquad (\text{resp. } \forall x \in A,\ x \leq a \Rightarrow x = a)
+$$
 
 </div>
 
@@ -782,7 +826,9 @@ $$\forall x \in A,\ a \leq x \Rightarrow x = a \qquad (\text{resp. } \forall x \
 
 $E = &#92;&#123;a, b, c, d&#92;&#125;$, et $\mathcal{P}(E)$ muni de l'inclusion :
 
-$$\mathcal{P}(E) = \{\{a\}, \{b\}, \{c\}, \{d\}, \{a,b\}, \{a,c\}, \{a,d\}, \{b,c\}, \dots\}$$
+$$
+\mathcal{P}(E) = \{\{a\}, \{b\}, \{c\}, \{d\}, \{a,b\}, \{a,c\}, \{a,d\}, \{b,c\}, \dots\}
+$$
 
 Le seul élément maximal est $&#92;&#123;a, b, c, d&#92;&#125; = E$ ; si $M$ est un minorant de $\mathcal{P}(E)$, alors $M \subset &#92;&#123;a&#92;&#125;$, $M \subset &#92;&#123;b&#92;&#125;$, $M \subset &#92;&#123;c&#92;&#125;$, $M \subset &#92;&#123;d&#92;&#125;$, donc $M = \varnothing$ : le seul élément minimal est $\varnothing$, et $\inf \mathcal{P}(E) = \varnothing$.
 
@@ -811,14 +857,14 @@ $\forall a \in A,\ a \leq M$. Soit $y \in A$ tel que $y \geq M$ ; $y \in A$ donc
 
 <ol class="enonces">
 <li>On définit dans $\mathcal{P}(E)$ la différence symétrique de deux parties par :
-$$A \Delta B = A \setminus B \cup B \setminus A$$
+$A \Delta B = A \setminus B \cup B \setminus A$
 Calculer $A \Delta \varnothing$, $A \Delta A$, $A \Delta B$ quand $A \subset B$, et montrer les propriétés suivantes :
-$$A \Delta B = (A \cup B) \setminus (A \cap B), \qquad A \Delta B = B \Delta A, \qquad A \Delta (B \Delta C) = (A \Delta B) \Delta C, \qquad A \cap (B \Delta C) = (A \cap B) \Delta (A \cap C)$$</li>
+$A \Delta B = (A \cup B) \setminus (A \cap B), \qquad A \Delta B = B \Delta A, \qquad A \Delta (B \Delta C) = (A \Delta B) \Delta C, \qquad A \cap (B \Delta C) = (A \cap B) \Delta (A \cap C)$</li>
 <li>Soit $\mathcal{F}$ une partie de $\mathcal{P}(E)$. Montrer que les propositions suivantes sont équivalentes :
 P) $\forall A \in \mathcal{F},\ \forall B \in \mathcal{F},\ A \cup B \in \mathcal{F}$ et $A \setminus B \in \mathcal{F}$ ;
 Q) $\forall A \in \mathcal{F},\ \forall B \in \mathcal{F},\ A \Delta B \in \mathcal{F}$ et $A \cap B \in \mathcal{F}$.</li>
 <li>Montrer que si $f$ est une application de $E$ vers $F$ et $A, B$ sont des parties de $E$ et $F$ respectivement, alors
-$$f(A \cap f^{-1}(B)) = f(A) \cap B$$</li>
+$f(A \cap f^{-1}(B)) = f(A) \cap B$</li>
 <li>Soit $A, B, C$ trois ensembles et $f : A \to B$, $g : B \to C$, $h : C \to A$ trois applications. On considère alors les trois applications $f \circ h \circ g$, $g \circ f \circ h$, $h \circ g \circ f$. Montrer que :
 <ol>
 <li>si 2 d'entre elles sont surjectives et la troisième injective, alors $f, g, h$ sont bijectives ;</li>
@@ -826,21 +872,21 @@ $$f(A \cap f^{-1}(B)) = f(A) \cap B$$</li>
 </ol>
 </li>
 <li>Soit $A$ et $B$ deux parties d'un ensemble $E$ et $f$ l'application :
-$$\mathcal{P}(E) \to \mathcal{P}(A) \times \mathcal{P}(B), \qquad X \mapsto (X \cap A,\ X \cap B)$$
+$\mathcal{P}(E) \to \mathcal{P}(A) \times \mathcal{P}(B), \qquad X \mapsto (X \cap A,\ X \cap B)$
 Trouver une CNS portant sur $A$ et $B$ pour que $f$ soit injective, puis pour que $f$ soit surjective. Expliciter $f^{-1}$ lorsque $f$ est bijective.</li>
 <li>Montrer que dans $\mathbb{R}^2$, la relation $\mathcal{R}$ définie par $(x, y)&#92;&#44;\mathcal{R}&#92;&#44;(x', y')$ ssi $xy = x'y'$ est une relation d'équivalence et interpréter géométriquement l'ensemble quotient.</li>
 <li>Soit $E$ le demi-plan complexe constitué des nombres $a + ib$ tels que $b > 0$. On définit la relation $\mathcal{R}$ par :
-$$(z\,\mathcal{R}\,z') \iff \left(\exists t \in \mathbb{R},\ z' = \frac{z \cos t - \sin t}{z \sin t + \cos t}\right)$$
+$(z&#92;&#44;\mathcal{R}&#92;&#44;z') \iff \left(\exists t \in \mathbb{R},\ z' = \frac{z \cos t - \sin t}{z \sin t + \cos t}\right)$
 <ol>
 <li>Montrer que $\mathcal{R}$ est bien définie sur $E$, et que c'est une relation d'équivalence.</li>
 <li>Montrer que $(z&#92;&#44;\mathcal{R}&#92;&#44;z') \iff \left&#124;\dfrac{z - i}{z + i}\right&#124; = \left&#124;\dfrac{z' - i}{z' + i}\right&#124;$. Traduire géométriquement cette propriété et trouver les classes d'équivalence modulo $\mathcal{R}$.</li>
 </ol>
 </li>
 <li>Soit $E$ un ensemble ordonné et $A \subset E$ tels que $A$ admette une borne supérieure dans $E$. Soit $x \in E$. Étudier les 4 implications suivantes dans le cas d'un ordre partiel ou total :
-$$(\sup A \geq x) \underset{?}{\Leftarrow} (\exists a \in A,\ a \geq x) \qquad (\sup A > x) \underset{?}{\Leftarrow} (\exists a \in A,\ a > x)$$</li>
+$(\sup A \geq x) \underset{?}{\Leftarrow} (\exists a \in A,\ a \geq x) \qquad (\sup A > x) \underset{?}{\Leftarrow} (\exists a \in A,\ a > x)$</li>
 <li>Soit $A$ et $B$ des parties d'un ensemble ordonné $E$. On suppose que les bornes sup et inf apparaissant ci-dessous existent. Prouver alors que :
-$$\sup(A \cup B) = \sup(\sup A, \sup B), \qquad \inf(A \cup B) = \inf(\inf A, \inf B)$$
-$$\sup(A \cap B) \leq \inf(\sup A, \sup B), \qquad \inf(A \cap B) \geq \sup(\inf A, \inf B)$$
+$\sup(A \cup B) = \sup(\sup A, \sup B), \qquad \inf(A \cup B) = \inf(\inf A, \inf B)$
+$\sup(A \cap B) \leq \inf(\sup A, \sup B), \qquad \inf(A \cap B) \geq \sup(\inf A, \inf B)$
 Prouver qu'il peut y avoir des inégalités strictes dans les deux dernières inégalités, même pour un ordre total.</li>
 <li>Soit $A = \left&#92;&#123; \dfrac{1}{p} + \dfrac{1}{q^2},\ p, q \in \mathbb{N}^&#42; \right&#92;&#125;$.
 <ol>

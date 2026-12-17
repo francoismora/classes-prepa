@@ -20,7 +20,9 @@ $A$ = une matrice à $p$ lignes et $n$ colonnes à coef dans $K$ est une applica
 
 Notation matricielle : on écrit la matrice $\bigl(a&#95;{ij}\bigr)&#95;{(i,j)\in[&#92;&#33;[1,p]&#92;&#33;]\times[&#92;&#33;[1,n]&#92;&#33;]} = (a&#95;{ij})$, et on pose $m&#95;{ij} = a&#95;{ij}$ :
 
-$$\begin{pmatrix} \vdots & m_{ij} & \vdots \end{pmatrix}$$
+$$
+\begin{pmatrix} \vdots & m_{ij} & \vdots \end{pmatrix}
+$$
 
 Cas particulier : lorsque $p = n$, $\mathcal{M}&#95;n(K) =$ ens des mat carrées d'ordre $n$ à coef ds $K$.
 
@@ -35,7 +37,9 @@ $\lambda A = (\lambda a&#95;{ij})$, \quad $A + B = (a&#95;{ij} + b&#95;{ij})$.
 
 Produit : $A \in \mathcal{M}&#95;{p,n}(K)$, $B \in \mathcal{M}&#95;{n,q}(K)$, alors $AB = (c&#95;{ij}) \in \mathcal{M}&#95;{p,q}(K)$ avec
 
-$$c_{ij} = \sum_{k=1}^{n} a_{ik}\,b_{kj}$$
+$$
+c_{ij} = \sum_{k=1}^{n} a_{ik}\,b_{kj}
+$$
 
 (opérations usuelles pour des anneaux).
 
@@ -69,9 +73,13 @@ $K$ corps commutatif. $E$ muni de lois $+$, $\cdot$ (loi externe de dom d'app $K
 
 $A \in \mathcal{M}&#95;n(K)$, $(i,j) \in [&#92;&#33;[1,n]&#92;&#33;]^2$ :
 
-$$E_{ij}A = \begin{pmatrix} 0 & & & 0 \\ \vdots & & & \vdots \\ a_{j1} & a_{j2} & \cdots & a_{jn} \\ \vdots & & & \vdots \\ 0 & & & 0 \end{pmatrix}\ \}^{i\text{ème ligne}}$$
+$$
+E_{ij}A = \begin{pmatrix} 0 & & & 0 \\ \vdots & & & \vdots \\ a_{j1} & a_{j2} & \cdots & a_{jn} \\ \vdots & & & \vdots \\ 0 & & & 0 \end{pmatrix}\ \}^{i\text{ème ligne}}
+$$
 
-$$AE_{ij} = \begin{pmatrix} 0 & \cdots & a_{1i} & \cdots & 0 \\ \vdots & & \vdots & & \vdots \\ 0 & \cdots & a_{ni} & \cdots & 0 \end{pmatrix}\ \}^{j\text{ème colonne}}$$
+$$
+AE_{ij} = \begin{pmatrix} 0 & \cdots & a_{1i} & \cdots & 0 \\ \vdots & & \vdots & & \vdots \\ 0 & \cdots & a_{ni} & \cdots & 0 \end{pmatrix}\ \}^{j\text{ème colonne}}
+$$
 
 </div>
 
@@ -116,7 +124,9 @@ $AV&#95;{ij} = (A - AE&#95;{ii} - AE&#95;{jj}) + AE&#95;{ij} + AE&#95;{ji}$, mat
 
 $A \in \mathcal{M}&#95;n(K)$, $A = (a&#95;{ij})&#95;{(i,j)\in[&#92;&#33;[1,n]&#92;&#33;]^2}$ :
 
-$$\mathrm{tr}(A) = \sum_{i=1}^{n} a_{ii}$$
+$$
+\mathrm{tr}(A) = \sum_{i=1}^{n} a_{ii}
+$$
 
 </div>
 
@@ -222,7 +232,9 @@ $E$ $K$-ev de dim $n$, $\mathcal{B} = (e_1,\dots,e_n)$ base de $E$ ; $F$ $K$-ev 
 
 On appelle **matrice de l'application linéaire** $f$ **relativement aux bases** $\mathcal{B}$ et $\mathcal{B}'$ la matrice $M = (a&#95;{ij})&#95;{\substack{1\le i\le p&#92;&#92; 1\le j\le n}} \in \mathcal{M}&#95;{p,n}(K) = \mathrm{Mat}(f,\mathcal{B},\mathcal{B}')$ où
 
-$$\forall j \in [\![1,n]\!],\quad f(e_j) = \sum_{i=1}^{p} a_{ij}\,e'_i$$
+$$
+\forall j \in [\![1,n]\!],\quad f(e_j) = \sum_{i=1}^{p} a_{ij}\,e'_i
+$$
 
 </div>
 
@@ -231,7 +243,9 @@ $$\forall j \in [\![1,n]\!],\quad f(e_j) = \sum_{i=1}^{p} a_{ij}\,e'_i$$
 
 $E$ $K$-ev de dim $n$, $\mathcal{B}$ base ; $F$ $K$-ev de dim $p$, $\mathcal{B}'$ base ; alors
 
-$$\varphi : \mathcal{L}(E,F) \to \mathcal{M}_{p,n}(K),\quad f \mapsto \mathrm{Mat}(f,\mathcal{B},\mathcal{B}')$$
+$$
+\varphi : \mathcal{L}(E,F) \to \mathcal{M}_{p,n}(K),\quad f \mapsto \mathrm{Mat}(f,\mathcal{B},\mathcal{B}')
+$$
 
 est un isomorphisme d'ev.
 
@@ -256,7 +270,9 @@ Soit $M \in \mathcal{M}&#95;{p,n}(K)$ ; alors $\exists!&#92;&#32;f \in \mathcal{
 
 ex : $E \xrightarrow{f} F \xrightarrow{g} G$, dim $n$, $p$, bases $\mathcal{B}$, $\mathcal{B}'$, $\mathcal{B}''$ :
 
-$$\mathrm{Mat}(g\circ f,\mathcal{B},\mathcal{B}'') = \mathrm{Mat}(g,\mathcal{B}',\mathcal{B}'') \times \mathrm{Mat}(f,\mathcal{B},\mathcal{B}')$$
+$$
+\mathrm{Mat}(g\circ f,\mathcal{B},\mathcal{B}'') = \mathrm{Mat}(g,\mathcal{B}',\mathcal{B}'') \times \mathrm{Mat}(f,\mathcal{B},\mathcal{B}')
+$$
 
 </div>
 
@@ -281,7 +297,9 @@ $\mathrm{Mat}(f,\mathcal{B},\mathcal{B}')$ est appelée **matrice de passage** d
 
 $E$ $K$-ev de dim $n$, $\mathcal{B} = (e_1,\dots,e_n)$ base de $E$ :
 
-$$GL(E) \to GL_n(K),\quad f \mapsto \mathrm{Mat}(f,\mathcal{B},\mathcal{B})$$
+$$
+GL(E) \to GL_n(K),\quad f \mapsto \mathrm{Mat}(f,\mathcal{B},\mathcal{B})
+$$
 
 est un isomorphisme de groupes.
 
@@ -293,7 +311,9 @@ est un isomorphisme de groupes.
 
 $E$ $K$-ev de dim $n$, $\mathcal{B} = (e_1,\dots,e_n)$ base de $E$ ; $F$ $K$-ev de dim $p$, $\mathcal{B}' = (e'&#95;1,\dots,e'&#95;p)$ base de $F$ ; $f \in \mathcal{L}(E,F)$. On pose $\mathcal{B}^&#42; = (e_1^&#42;,\dots,e_n^&#42;)$ et $\mathcal{B}'^&#42; = (e_1'^&#42;,\dots,e_p'^&#42;)$ (bases duales) ; alors
 
-$$\mathrm{Mat}(f) = \bigl(e_i'^*(f(e_j))\bigr)_{(i,j)} = M \in \mathcal{M}_{p,n}(K)$$
+$$
+\mathrm{Mat}(f) = \bigl(e_i'^*(f(e_j))\bigr)_{(i,j)} = M \in \mathcal{M}_{p,n}(K)
+$$
 
 </div>
 
@@ -322,7 +342,9 @@ On a : $E$ $K$-ev de dim $n$, $\mathcal{B} = (e_1,\dots,e_n)$ base de $E$ et $\m
 <div class="bloc propriete" markdown="1">
 <span class="bloc-titre">Corollaire</span>
 
-$$\bigl(P_{\mathcal{B}}^{\mathcal{C}}\bigr)^{-1} = P_{\mathcal{C}}^{\mathcal{B}}$$
+$$
+\bigl(P_{\mathcal{B}}^{\mathcal{C}}\bigr)^{-1} = P_{\mathcal{C}}^{\mathcal{B}}
+$$
 
 </div>
 
@@ -332,15 +354,21 @@ $E$ $K$-ev de dim $n$ : $\mathcal{B} = (e_1,\dots,e_n)$, $\mathcal{B}' = (e'&#95
 
 Prenons $x \in E$, $X = \begin{pmatrix} x_1 &#92;&#92; \vdots &#92;&#92; x_n \end{pmatrix} \in K^n$, $X' = \begin{pmatrix} x'&#95;1 &#92;&#92; \vdots &#92;&#92; x'&#95;n \end{pmatrix} \in K^n$. Alors $x = \sum_i x_i e_i = \sum_i x'&#95;i e'&#95;i$, donc
 
-$$X_{\mathcal{B}} = P_{\mathcal{B}}^{\mathcal{B}'}\,X_{\mathcal{B}'}$$
+$$
+X_{\mathcal{B}} = P_{\mathcal{B}}^{\mathcal{B}'}\,X_{\mathcal{B}'}
+$$
 
 ### Expression analytique d'une appl linéaire
 
-$$E \xrightarrow{f} F$$
+$$
+E \xrightarrow{f} F
+$$
 
 $\mathcal{B}(e_1,\dots,e_n)$, $\mathcal{B}'(e'&#95;1,\dots,e'&#95;p)$ bases. $\forall f \in \mathcal{L}(E,F)$, $x \in E$, $y = f(x)$ ; $M = \mathrm{Mat}(f,\mathcal{B},\mathcal{B}')$ ; $x = \sum x_i e_i$, $y = \sum y_i e'&#95;i$ ; $X = \begin{pmatrix} x_1&#92;&#92;\vdots&#92;&#92;x_n\end{pmatrix} \in K^n$, $Y = \begin{pmatrix} y_1&#92;&#92;\vdots&#92;&#92;y_p\end{pmatrix} \in K^p$ :
 
-$$\bigl(y = f(x)\bigr) \Leftrightarrow \bigl(Y = MX\bigr),\quad M \in \mathcal{M}_{p,n}(K)$$
+$$
+\bigl(y = f(x)\bigr) \Leftrightarrow \bigl(Y = MX\bigr),\quad M \in \mathcal{M}_{p,n}(K)
+$$
 
 
 ### Changement de base
@@ -352,14 +380,18 @@ $\begin{cases} E : \mathcal{B} = (e_1,\dots,e_n),&#92;&#32;\mathcal{B}' = (e'&#9
 
 $P = P&#95;{\mathcal{B}}^{\mathcal{B}'}$, $Q = P&#95;{\mathcal{C}}^{\mathcal{C}'}$ ; $f \in \mathcal{L}(E,F)$, $M = \mathrm{Mat}(f,\mathcal{B},\mathcal{C})$ et $M' = \mathrm{Mat}(f,\mathcal{B}',\mathcal{C}')$ ; alors
 
-$$M' = Q^{-1} M P$$
+$$
+M' = Q^{-1} M P
+$$
 
 </div>
 
 <div class="bloc demo" markdown="1">
 <span class="bloc-titre">Démonstration</span>
 
-$$\begin{CD} \mathcal{B} @>>> \mathcal{B}' \\ @VVV @VVV \\ \mathcal{C} @>>> \mathcal{C}' \end{CD}$$
+$$
+\begin{CD} \mathcal{B} @>>> \mathcal{B}' \\ @VVV @VVV \\ \mathcal{C} @>>> \mathcal{C}' \end{CD}
+$$
 
 $Y = MX$, $Y' = M'X'$ ; $Y = QY'$, $X = PX'$ ; alors $M'X' = Y' = Q^{-1}Y = Q^{-1}MX = Q^{-1}MPX' = M'X'$, $\forall X$ ; donc $M' = Q^{-1}MP$.
 
@@ -370,7 +402,9 @@ $Y = MX$, $Y' = M'X'$ ; $Y = QY'$, $X = PX'$ ; alors $M'X' = Y' = Q^{-1}Y = Q^{-
 
 $M$ et $M' \in \mathcal{M}&#95;{p,n}(K)$ : on dit que $M$ et $M'$ sont **équivalentes** si $\exists Q \in GL_p(K)$ et $P \in GL_n(K)$ :
 
-$$M' = Q^{-1} M P$$
+$$
+M' = Q^{-1} M P
+$$
 
 </div>
 
@@ -379,7 +413,9 @@ $$M' = Q^{-1} M P$$
 
 On dit que 2 matrices $M, M' \in \mathcal{M}&#95;n(K)$ sont **semblables** si $\exists P \in GL_n(K)$ :
 
-$$M' = P M P^{-1}$$
+$$
+M' = P M P^{-1}
+$$
 
 </div>
 
@@ -445,7 +481,9 @@ On appelle $\mathrm{rg}(M) = \mathrm{rg}(f_M)$ où $f_M : K^n \to K^p$, $X \maps
 
 $\mathcal{B} = (e_1,\dots,e_n)$, $\mathcal{B}' = (e'&#95;1,\dots,e'&#95;p)$, $f_M : K^n \to K^p$ ; $M = \bigl(C_1(M) \mid \cdots \mid C_n(M)\bigr)$ avec $C_i(M) = \mathrm{col}&#95;i(M) \in K^p$ :
 
-$$\mathrm{rg}\,f_M = \mathrm{rg}\bigl(f_M(e_1),\dots,f_M(e_n)\bigr) = \dim\mathrm{Vect}\bigl(f_M(e_1),\dots,f_M(e_n)\bigr)$$
+$$
+\mathrm{rg}\,f_M = \mathrm{rg}\bigl(f_M(e_1),\dots,f_M(e_n)\bigr) = \dim\mathrm{Vect}\bigl(f_M(e_1),\dots,f_M(e_n)\bigr)
+$$
 
 $\mathrm{rg}&#92;&#44;M$ = nbr max de vecteurs colonne de $M$ linéairement indépendants.
 
@@ -492,7 +530,9 @@ $\mathrm{rg}&#92;&#44;M$ = nbr max de lignes linéairement indépendantes.
 
 $M \in \mathcal{M}&#95;{p,n}(K)$ :
 
-$$\mathrm{rg}\,M = \mathrm{rg}\,N \Leftrightarrow M \text{ et } N \text{ sont équivalentes}$$
+$$
+\mathrm{rg}\,M = \mathrm{rg}\,N \Leftrightarrow M \text{ et } N \text{ sont équivalentes}
+$$
 
 </div>
 
@@ -517,7 +557,9 @@ $A, B \in \mathcal{M}&#95;n(K)$ : $A$ semblable à $B$ $\Rightarrow$ $A$ équiva
 
 Toute matrice $M \in \mathcal{M}&#95;{p,n}(K)$ de rang $r \in [&#92;&#33;[0,\min(p,n)]&#92;&#33;]$ est équivalente à
 
-$$J_n^r = \begin{pmatrix} I_r & 0 \\ 0 & 0 \end{pmatrix}$$
+$$
+J_n^r = \begin{pmatrix} I_r & 0 \\ 0 & 0 \end{pmatrix}
+$$
 
 </div>
 
@@ -538,7 +580,9 @@ $A \in \mathcal{T}&#95;n^+(K)$ : $A = (a&#95;{ij})$, $a&#95;{ij} = 0$ si $i > j$
 
 Soit $A \in \mathcal{M}&#95;n(K)$, $A = (a&#95;{ij})&#95;{(i,j)\in[&#92;&#33;[1,n]&#92;&#33;]^2}$, avec $L \in \mathcal{T}&#95;n^-(K)$ à coef diagonaux $= 1$ et $U \in \mathcal{T}&#95;n^+(K)$ avec les coef diag $\neq 0$, tq $A = LU$ est unique. $\forall k \in [&#92;&#33;[1,n]&#92;&#33;]$,
 
-$$A_k = \begin{pmatrix} a_{11} & \cdots & a_{1k} \\ \vdots & & \vdots \\ a_{k1} & \cdots & a_{kk} \end{pmatrix} \text{ inversible}$$
+$$
+A_k = \begin{pmatrix} a_{11} & \cdots & a_{1k} \\ \vdots & & \vdots \\ a_{k1} & \cdots & a_{kk} \end{pmatrix} \text{ inversible}
+$$
 
 </div>
 
@@ -547,7 +591,9 @@ $$A_k = \begin{pmatrix} a_{11} & \cdots & a_{1k} \\ \vdots & & \vdots \\ a_{k1} 
 
 $A \in \mathcal{M}&#95;n(K)$, par blocs $A = \begin{pmatrix} A&#95;{11} & A&#95;{12} &#92;&#92; A&#95;{21} & A&#95;{22} \end{pmatrix}$ ($p + q = n$) ; $B = \begin{pmatrix} B&#95;{11} & B&#95;{12} &#92;&#92; B&#95;{21} & B&#95;{22} \end{pmatrix}$ ; alors
 
-$$AB = \begin{pmatrix} A_{11}B_{11} + A_{12}B_{21} & A_{11}B_{12} + A_{12}B_{22} \\ A_{21}B_{11} + A_{22}B_{21} & A_{21}B_{12} + A_{22}B_{22} \end{pmatrix}$$
+$$
+AB = \begin{pmatrix} A_{11}B_{11} + A_{12}B_{21} & A_{11}B_{12} + A_{12}B_{22} \\ A_{21}B_{11} + A_{22}B_{21} & A_{21}B_{12} + A_{22}B_{22} \end{pmatrix}
+$$
 
 </div>
 
@@ -562,7 +608,9 @@ $\det A_k = \det L_k\cdot\det U_k = 1\cdot\prod&#95;{i\le k} u&#95;{ii}$.
 
 2) $\forall k$, $\det A_k \neq 0$ ; récurrence sur la taille de la matrice. $A = (a&#95;{ij})&#95;{i,j\le n}$, $\det A \neq 0$ ; $\forall j \le k$, $\det A_j \neq 0$ et $A_k = L_k U_k$.
 
-$$A_{k+1} = \begin{pmatrix} A_k & C \\ \Lambda & a_{k+1,k+1} \end{pmatrix} = \begin{pmatrix} L_k & 0 \\ X & 1 \end{pmatrix} \begin{pmatrix} U_k & Y \\ 0 & z \end{pmatrix}$$
+$$
+A_{k+1} = \begin{pmatrix} A_k & C \\ \Lambda & a_{k+1,k+1} \end{pmatrix} = \begin{pmatrix} L_k & 0 \\ X & 1 \end{pmatrix} \begin{pmatrix} U_k & Y \\ 0 & z \end{pmatrix}
+$$
 
 $XY + z = a&#95;{k+1,k+1}$ ; $\forall \lambda$, $\det U_k \neq 0$ et $A_k = L_k U_k$ $\Rightarrow$ $\exists!&#92;&#32;X$, $\Lambda = X U_k$ $\Leftrightarrow$ $X = \Lambda U_k^{-1}$ ; $C = L_k Y \Rightarrow Y = L_k^{-1}C$ ; récurrence, unicité.
 
@@ -607,11 +655,15 @@ $A \mapsto T = (A \mid b)$ avec $b = \begin{pmatrix} a&#95;{1,n+1} &#92;&#92; \v
 
 ### Principe du Pivot de Gauss
 
-$$A = \begin{pmatrix} a_{11} & \cdots & a_{1n} \\ a_{21} & & \vdots \\ \vdots & & \vdots \\ a_{p1} & \cdots & a_{pn} \end{pmatrix}, \qquad b = a_{*,n+1}$$
+$$
+A = \begin{pmatrix} a_{11} & \cdots & a_{1n} \\ a_{21} & & \vdots \\ \vdots & & \vdots \\ a_{p1} & \cdots & a_{pn} \end{pmatrix}, \qquad b = a_{*,n+1}
+$$
 
 $A^0 = A$ ;
 
-$$A^1 = \begin{pmatrix} a_{11} & \cdots & a_{1n} \\ 0 & & \\ \vdots & \boxed{\phantom{xxx}} & \\ 0 & & \end{pmatrix}, \qquad L_i \leftarrow L_i - \frac{a_{i1}}{a_{11}}\,L_1$$
+$$
+A^1 = \begin{pmatrix} a_{11} & \cdots & a_{1n} \\ 0 & & \\ \vdots & \boxed{\phantom{xxx}} & \\ 0 & & \end{pmatrix}, \qquad L_i \leftarrow L_i - \frac{a_{i1}}{a_{11}}\,L_1
+$$
 
 
 et on reconnaît l'algorithme avec $A''$.
@@ -671,15 +723,21 @@ $A = \bigl(C_1(A) \mid \cdots \mid C_n(A)\bigr)$, $\forall i \in [&#92;&#33;[1,r
 
 $P = (a&#95;{\alpha_i,\beta_j}) \in GL_r(K)$ ; toute bordante de $P$ n'est pas inversible ; on pose $\mathrm{rg}&#92;&#44;A = r$ ; alors <span class="trnote" data-type="incertain" data-page="012" data-note="scan 012 : lecture incertaine des indices (C_r(P) vs C_{r+1}(P′), Vect(C_1(A)…C_r(A))) — conservé tel quel">$C_r(P) \in \mathrm{Vect}\bigl(C_1(A),\dots,C&#95;{r-1}(A)\bigr)$</span>.
 
-$$A = \begin{pmatrix} P & X \\ Y & Z \end{pmatrix}$$
+$$
+A = \begin{pmatrix} P & X \\ Y & Z \end{pmatrix}
+$$
 
 Soit $P'$ la matrice extraite d'ordre $r+1$, non inversible ; alors $\exists (\alpha_1,\dots,\alpha&#95;{r+1}) \in K^{r+1}$ non tous nuls tq $\sum_i \alpha_i&#92;&#44;C_i(P') = 0$. Supposons que $\alpha&#95;{r+1} = 0$ : alors $\sum&#95;{i\le r} \alpha_i&#92;&#44;C_i(P') = 0$, ce qui contredit l'indépendance de $P$ ; ainsi $\alpha&#95;{r+1} \neq 0$, d'où
 
-$$C_{r+1}(P') = \beta_1\,C_1(P') + \dots + \beta_r\,C_r(P'), \qquad \beta_i = -\frac{\alpha_i}{\alpha_{r+1}}$$
+$$
+C_{r+1}(P') = \beta_1\,C_1(P') + \dots + \beta_r\,C_r(P'), \qquad \beta_i = -\frac{\alpha_i}{\alpha_{r+1}}
+$$
 
 On en déduit les coef $\beta_1,\dots,\beta_r$ sont indépendants de $\lambda$ ; la relation s'étend : $\forall \lambda \in [&#92;&#33;[r+1,p]&#92;&#33;]$,
 
-$$C_{r+1}(P'_\lambda) = \sum_{k=1}^{r} \beta_k\,C_k(P'_\lambda)$$
+$$
+C_{r+1}(P'_\lambda) = \sum_{k=1}^{r} \beta_k\,C_k(P'_\lambda)
+$$
 
 d'où $\mathrm{rg}&#92;&#44;A = r$.
 
@@ -696,14 +754,12 @@ d'où $\mathrm{rg}&#92;&#44;A = r$.
 
 <li>Soient $E$ et $F$ 2 $K$-ev dim finie ; $u, v \in \mathcal{L}(E,F)$. Montrer que :
 
-$$
-\bigl|\mathrm{rg}(u) - \mathrm{rg}(v)\bigr| \le \mathrm{rg}(u+v) \le \min\bigl(\dim E,\ \dim F,\ \mathrm{rg}\,u + \mathrm{rg}\,v\bigr)
-$$
+$\bigl&#124;\mathrm{rg}(u) - \mathrm{rg}(v)\bigr&#124; \le \mathrm{rg}(u+v) \le \min\bigl(\dim E,\ \dim F,\ \mathrm{rg}&#92;&#44;u + \mathrm{rg}&#92;&#44;v\bigr)$
 </li>
 
 <li>(centrale) $E$ $K$-ev dim $n$ ($n \ge 1$) ; $f_1, f_2, \dots, f_n$ $n$ endomorphismes de $E$, nilpotents, et commutant deux à deux. Montrer que :
 
-$$\prod_{i=1}^{n} f_i = 0$$
+$\prod&#95;{i=1}^{n} f_i = 0$
 
 (on pourra commencer par montrer que si $f \in \mathcal{L}(E)$ est nilpotent, et $F$ sev de $E$, $F \neq \emptyset$, $f$-stable, alors $\dim f(F) < \dim F$, puis montrer que si $g_1,\dots,g_n$ sont $n$ endomorphismes de $E$, commutant 2 à 2, et si $g = g_1^{\alpha_1}\cdots g_n^{\alpha_n}$ où les $\alpha_i \in \mathbb{N}$, alors, pour tout $i$, $\mathrm{Im}&#92;&#44;g$ est $g_i$-stable)</li>
 

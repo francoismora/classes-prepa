@@ -21,9 +21,13 @@ pages: 30
 
 On munit $\mathbb{R}^2$ de deux lois $+$ et $\times$ :
 
-$$(a, b) + (c, d) = (a + c,\ b + d)$$
+$$
+(a, b) + (c, d) = (a + c,\ b + d)
+$$
 
-$$(a, b) \times (c, d) = (ac - bd,\ bc + ad)$$
+$$
+(a, b) \times (c, d) = (ac - bd,\ bc + ad)
+$$
 
 </div>
 
@@ -45,14 +49,22 @@ $$(a, b) \times (c, d) = (ac - bd,\ bc + ad)$$
 
 **Associativité** :
 
-$$(a,b) \times \big[(c,d)\times(e,f)\big] = (a,b)\times(ce-df,\ cf+de)$$
-$$= \big(a(ce-df) - b(cf+de),\ b(ce-df) + a(cf+de)\big)$$
-$$= (ace - adf - bcf - bde,\ bce - bdf + acf + ade)$$
+$$
+(a,b) \times \big[(c,d)\times(e,f)\big] = (a,b)\times(ce-df,\ cf+de)
+$$
+$$
+= \big(a(ce-df) - b(cf+de),\ b(ce-df) + a(cf+de)\big)
+$$
+$$
+= (ace - adf - bcf - bde,\ bce - bdf + acf + ade)
+$$
 
 et, de même,
 
-$$\big[(a,b)\times(c,d)\big]\times(e,f) = (ac-bd,\ ad+bc)\times(e,f)$$
-<span class="trnote" data-type="incertain" data-page="001recto" data-note="scan 001recto lu « +bcf » et « dac » ; le développement correct de [(a,b)×(c,d)]×(e,f) est (ace−bde−adf−bcf, acf−bdf+ade+bce) : coquille du manuscrit source, transcription fidèle">$$= (ace - bde - adf + bcf,\ acf - bdf + dac + bce)$$</span>
+$$
+\big[(a,b)\times(c,d)\big]\times(e,f) = (ac-bd,\ ad+bc)\times(e,f)
+$$
+<span class="trnote" data-type="incertain" data-page="001recto" data-note="scan 001recto lu « +bcf » et « dac » ; le développement correct de [(a,b)×(c,d)]×(e,f) est (ace−bde−adf−bcf, acf−bdf+ade+bce) : coquille du manuscrit source, transcription fidèle">$= (ace - bde - adf + bcf,\ acf - bdf + dac + bce)$</span>
 
 <span class="trnote" data-type="inferé" data-page="001recto" data-note="phrase ajoutée par le transcripteur : le scan enchaîne directement sur la distributivité ; l'égalité des deux expressions suppose les signes corrigés (−bcf, ade)">les deux expressions sont égales.</span>
 
@@ -94,7 +106,9 @@ $a$ s'appelle **partie réelle** ($\mathrm{Re}(z)$) et $b$ s'appelle **partie im
 
 Il n'y a qu'un seul nombre $i$, paramètre, avec $i^2 = -1$ :
 
-$$i^2 = -1, \qquad i^3 = -i, \qquad i^4 = 1, \qquad i^{4n} = 1, \qquad i^{4n+1} = i, \qquad i^{4n+2} = -1, \qquad i^{4n+3} = -i$$
+$$
+i^2 = -1, \qquad i^3 = -i, \qquad i^4 = 1, \qquad i^{4n} = 1, \qquad i^{4n+1} = i, \qquad i^{4n+2} = -1, \qquad i^{4n+3} = -i
+$$
 
 </div>
 
@@ -301,7 +315,9 @@ $$
 
 <span class="bloc-titre">Formules d'Euler</span>
 
-$$\cos\theta = \frac{e^{i\theta} + e^{-i\theta}}{2}, \qquad \sin\theta = \frac{e^{i\theta} - e^{-i\theta}}{2i}$$
+$$
+\cos\theta = \frac{e^{i\theta} + e^{-i\theta}}{2}, \qquad \sin\theta = \frac{e^{i\theta} - e^{-i\theta}}{2i}
+$$
 
 </div>
 
@@ -313,7 +329,9 @@ $$\cos\theta = \frac{e^{i\theta} + e^{-i\theta}}{2}, \qquad \sin\theta = \frac{e
 
 <span class="bloc-titre">Propriété (formule de Moivre)</span>
 
-$$\forall n \in \mathbb{Z}, \quad (e^{i\theta})^n = e^{in\theta}$$
+$$
+\forall n \in \mathbb{Z}, \quad (e^{i\theta})^n = e^{in\theta}
+$$
 
 </div>
 
@@ -324,11 +342,15 @@ Si $n = 0$ : $(e^{i\theta})^0 = 1 = e^{i0}$.
 
 Supposons que $(e^{i\theta})^n = e^{in\theta}$ pour un certain $n \geq 0$ :
 
-$$(e^{i\theta})^{n+1} = (e^{i\theta})^n \times e^{i\theta} = e^{in\theta} e^{i\theta} = e^{i(n+1)\theta}$$
+$$
+(e^{i\theta})^{n+1} = (e^{i\theta})^n \times e^{i\theta} = e^{in\theta} e^{i\theta} = e^{i(n+1)\theta}
+$$
 
 Donc $\forall n \in \mathbb{N}$, $e^{in\theta} = (e^{i\theta})^n$. Si $n \in \mathbb{Z}$, alors $-n \in \mathbb{N}$ :
 
-$$(e^{i\theta})^n = (e^{i\theta})^{-(-n)} = \Big[e^{i(-n)\theta}\Big]^{-1} = \Big[e^{-in\theta}\Big]^{-1} = e^{in\theta}$$
+$$
+(e^{i\theta})^n = (e^{i\theta})^{-(-n)} = \Big[e^{i(-n)\theta}\Big]^{-1} = \Big[e^{-in\theta}\Big]^{-1} = e^{in\theta}
+$$
 
 </div>
 
@@ -344,23 +366,35 @@ Si $z = &#124;z&#124;e^{i\theta}$, alors $z^n = &#124;z&#124;^n e^{in\theta}$.
 
 - **Linéarisation** : pour $k \in \mathbb{N}$,
 
-$$\cos^k\theta = \left(\frac{e^{i\theta} + e^{-i\theta}}{2}\right)^k = \frac{1}{2^k}\sum_{i=0}^{k} \binom{k}{i} e^{i\theta i} \times e^{i\theta(k-i)} = \frac{1}{2^k}\sum_{i=0}^{k}\binom{k}{i} e^{i(2i-k)\theta}$$
+$$
+\cos^k\theta = \left(\frac{e^{i\theta} + e^{-i\theta}}{2}\right)^k = \frac{1}{2^k}\sum_{i=0}^{k} \binom{k}{i} e^{i\theta i} \times e^{i\theta(k-i)} = \frac{1}{2^k}\sum_{i=0}^{k}\binom{k}{i} e^{i(2i-k)\theta}
+$$
 
 En utilisant $\binom{k}{i} = \binom{k}{k-i}$ et en regroupant les termes $i$ et $k-i$ :
 
-$$\cos^k\theta = \frac{1}{2^{k-1}}\sum_{i \leq k/2} \binom{k}{i} \cos\big((2i-k)\theta\big)$$
+$$
+\cos^k\theta = \frac{1}{2^{k-1}}\sum_{i \leq k/2} \binom{k}{i} \cos\big((2i-k)\theta\big)
+$$
 
 En particulier, si $n$ est pair, $n = 2n'$ :
 
-$$\cos^n\theta = \frac{1}{2^{n-1}}\sum_{k=0}^{n'-1} \binom{n}{k} \cos\big((2k-n)\theta\big) + \frac{1}{2^n}\binom{n}{n'}$$
+$$
+\cos^n\theta = \frac{1}{2^{n-1}}\sum_{k=0}^{n'-1} \binom{n}{k} \cos\big((2k-n)\theta\big) + \frac{1}{2^n}\binom{n}{n'}
+$$
 
 - $\cos n\theta$ s'exprime comme un polynôme en $\cos\theta$ :
 
-$$e^{in\theta} = (\cos\theta + i\sin\theta)^n = \sum_{k=0}^{n}\binom{n}{k} i^k \sin^k\theta \cos^{n-k}\theta = \cos^n\theta + n\,i\sin\theta\cos^{n-1}\theta + (-1)\binom{n}{2}\sin^2\theta\cos^{n-2}\theta + \dots$$
+$$
+e^{in\theta} = (\cos\theta + i\sin\theta)^n = \sum_{k=0}^{n}\binom{n}{k} i^k \sin^k\theta \cos^{n-k}\theta = \cos^n\theta + n\,i\sin\theta\cos^{n-1}\theta + (-1)\binom{n}{2}\sin^2\theta\cos^{n-2}\theta + \dots
+$$
 
-$$\cos n\theta = \sum_{k' \leq n/2} (-1)^{k'}\binom{n}{2k'} \sin^{2k'}\theta \cos^{n-2k'}\theta = \sum_{k' \leq n/2} (-1)^{k'}\binom{n}{2k'} (1 - \cos^2\theta)^{k'} \cos^{n-2k'}\theta$$
+$$
+\cos n\theta = \sum_{k' \leq n/2} (-1)^{k'}\binom{n}{2k'} \sin^{2k'}\theta \cos^{n-2k'}\theta = \sum_{k' \leq n/2} (-1)^{k'}\binom{n}{2k'} (1 - \cos^2\theta)^{k'} \cos^{n-2k'}\theta
+$$
 
-$$\sin n\theta = \sum_{k' \leq (n-1)/2} (-1)^{k'}\binom{n}{2k'+1} \sin^{2k'+1}\theta \cos^{n-(2k'+1)}\theta$$
+$$
+\sin n\theta = \sum_{k' \leq (n-1)/2} (-1)^{k'}\binom{n}{2k'+1} \sin^{2k'+1}\theta \cos^{n-(2k'+1)}\theta
+$$
 
 ### 2) Racine n-ième
 
@@ -389,7 +423,9 @@ $&#124;z&#124;^{\frac{1}{n}} e^{i(\frac{\theta}{n} + \frac{2k\pi}{n})}$ pour $k 
 
 Posons $r = &#124;z&#124;^{1/n}$ et $u_k = r e^{i(\frac{\theta}{n} + \frac{2k\pi}{n})}$ pour $0 \leq k \leq n-1$. Alors
 
-$$\frac{\theta}{n} + \frac{2k\pi}{n} = \frac{\theta}{n} + \frac{2k'\pi}{n} \ [2\pi] \Leftrightarrow \frac{2(k-k')\pi}{n} = 0 \ [2\pi] \Leftrightarrow k = k'$$
+$$
+\frac{\theta}{n} + \frac{2k\pi}{n} = \frac{\theta}{n} + \frac{2k'\pi}{n} \ [2\pi] \Leftrightarrow \frac{2(k-k')\pi}{n} = 0 \ [2\pi] \Leftrightarrow k = k'
+$$
 
 donc $u_k \neq u&#95;{k'}$ pour $0 \leq k \neq k' \leq n-1$ : on a $n$ racines distinctes.
 
@@ -413,7 +449,9 @@ d'où $u_k \in &#92;&#123;u_0, u_1, \dots, u&#95;{n-1}&#92;&#125;$.
 - Les racines $n$-ièmes de l'unité ($1$) sont $\omega_0 = 1$, $\omega_1 = e^{2i\pi/n}$, $\omega_2 = e^{2\cdot 2i\pi/n} = \omega_1^2$, $\omega_3 = e^{3\cdot 2i\pi/n} = \omega_1^3$, \dots, $\omega&#95;{n-1} = e^{(n-1)2i\pi/n}$ (en notant $\omega = e^{2i\pi/n}$ : $\omega_k = \omega^k$) ;
 - si $z_0$ est une racine $n$-ième de $z$, les racines $n$-ièmes de $z$ sont
 
-$$\{z_0\omega^k,\ 0 \leq k \leq n-1\} = \{z_0,\ z_0\omega,\ z_0\omega^2,\ \dots,\ z_0\omega^{n-1}\}$$
+$$
+\{z_0\omega^k,\ 0 \leq k \leq n-1\} = \{z_0,\ z_0\omega,\ z_0\omega^2,\ \dots,\ z_0\omega^{n-1}\}
+$$
 
 </div>
 
@@ -443,7 +481,9 @@ La somme des racines $n$-ièmes de $z \neq 0$ est nulle ($n \geq 2$).
 <div class="bloc demo" markdown="1">
 <span class="bloc-titre">Démonstration</span>
 
-$$S = \sum_{k=0}^{n-1} z_0\omega^k = z_0\,\frac{\omega^n - 1}{\omega - 1} = 0$$
+$$
+S = \sum_{k=0}^{n-1} z_0\omega^k = z_0\,\frac{\omega^n - 1}{\omega - 1} = 0
+$$
 
 car $\omega \neq 1$ et $n \geq 2$.
 
@@ -453,17 +493,23 @@ car $\omega \neq 1$ et $n \geq 2$.
 
 On recherche les racines sous forme algébrique. Soit $z \neq 0$, $z = A + iB$, et cherchons $u = \alpha + i\beta$ tel que $u^2 = z$ :
 
-$$u^2 = z \Leftrightarrow \alpha^2 - \beta^2 + 2i\alpha\beta = A + iB \Leftrightarrow \begin{cases} \alpha^2 - \beta^2 = A & (1)\\ 2\alpha\beta = B & (2) \end{cases}$$
+$$
+u^2 = z \Leftrightarrow \alpha^2 - \beta^2 + 2i\alpha\beta = A + iB \Leftrightarrow \begin{cases} \alpha^2 - \beta^2 = A & (1)\\ 2\alpha\beta = B & (2) \end{cases}
+$$
 
 On a $\alpha^2 + \beta^2 = &#124;u&#124;^2 = &#124;u^2&#124; = &#124;z&#124; = \sqrt{A^2 + B^2}$. On en déduit $\alpha^2$ et $\beta^2$ ; d'après (2), on connaît le signe de $\alpha \times \beta$ ; on en déduit les deux couples $(\alpha, \beta)$ et $(-\alpha, -\beta)$.
 
 **b) Équation du second degré.** Soit $T = az^2 + bz + c$, avec $a \in \mathbb{C}^&#42;$, $b, c \in \mathbb{C}$ :
 
-$$T = a\left(z^2 + \frac{b}{a}z + \frac{c}{a}\right) = a\left(\left(z + \frac{b}{2a}\right)^2 + \frac{c}{a} - \frac{b^2}{4a^2}\right) = a\left(\left(z + \frac{b}{2a}\right)^2 - \frac{\Delta}{4a^2}\right)$$
+$$
+T = a\left(z^2 + \frac{b}{a}z + \frac{c}{a}\right) = a\left(\left(z + \frac{b}{2a}\right)^2 + \frac{c}{a} - \frac{b^2}{4a^2}\right) = a\left(\left(z + \frac{b}{2a}\right)^2 - \frac{\Delta}{4a^2}\right)
+$$
 
 où $\Delta = b^2 - 4ac$. Soit $\delta$ une racine carrée de $\Delta$ ($\delta^2 = \Delta$). Alors
 
-$$T = a\left(z + \frac{b}{2a} - \frac{\delta}{2a}\right)\left(z + \frac{b}{2a} + \frac{\delta}{2a}\right)$$
+$$
+T = a\left(z + \frac{b}{2a} - \frac{\delta}{2a}\right)\left(z + \frac{b}{2a} + \frac{\delta}{2a}\right)
+$$
 
 Les racines sont $\left&#92;&#123;-\dfrac{b+\delta}{2a},\ -\dfrac{b-\delta}{2a}\right&#92;&#125;$.
 
@@ -473,7 +519,9 @@ Les racines sont $\left&#92;&#123;-\dfrac{b+\delta}{2a},\ -\dfrac{b-\delta}{2a}\
 
 Si $z_1$ et $z_2$ sont les deux solutions :
 
-$$z_1 + z_2 = -\frac{b}{a}, \qquad z_1 z_2 = \frac{c}{a}$$
+$$
+z_1 + z_2 = -\frac{b}{a}, \qquad z_1 z_2 = \frac{c}{a}
+$$
 
 </div>
 
@@ -484,11 +532,15 @@ $$z_1 + z_2 = -\frac{b}{a}, \qquad z_1 z_2 = \frac{c}{a}$$
 - une distance s'écrit comme un module : $&#124;AB&#124; = &#124;b - a&#124;$ pour $A(a)$, $B(b)$ ;
 - un angle de vecteurs s'écrit comme un argument (relation de Chasles) :
 
-$$(\overrightarrow{MA}, \overrightarrow{MB}) = (\overrightarrow{MA}, \vec{u}) + (\vec{u}, \overrightarrow{MB}) \ [2\pi]$$
+$$
+(\overrightarrow{MA}, \overrightarrow{MB}) = (\overrightarrow{MA}, \vec{u}) + (\vec{u}, \overrightarrow{MB}) \ [2\pi]
+$$
 
 - si le vecteur $\overrightarrow{MA}$ a pour coordonnées $x' = a_1 - m_1$, $y' = a_2 - m_2$, on associe au vecteur $\overrightarrow{MA}$ le complexe $z = a - m$. Alors, pour $M \neq A$ et $M \neq B$ :
 
-$$(\overrightarrow{MA}, \overrightarrow{MB}) = \mathrm{Arg}(a - m) - \mathrm{Arg}(b - m) = \mathrm{Arg}\!\left(\frac{a-m}{b-m}\right) \ [2\pi]$$
+$$
+(\overrightarrow{MA}, \overrightarrow{MB}) = \mathrm{Arg}(a - m) - \mathrm{Arg}(b - m) = \mathrm{Arg}\!\left(\frac{a-m}{b-m}\right) \ [2\pi]
+$$
 
 ### 2) Transformations
 
@@ -526,7 +578,9 @@ Multiplier $z$ par $a$ revient à faire subir à $M(z)$ la **similitude** $s\big
 
 **b) Changement d'origine.** Faisons subir à $(O, 1, z)$ la transformation qui amène $O$ sur $\Omega$. Soit $Z$ la nouvelle affixe de $z$ : $Z = z - \omega$, et
 
-$$Z' = z' - \omega = az + b - (a\omega + b) = a(z - \omega) = aZ$$
+$$
+Z' = z' - \omega = az + b - (a\omega + b) = a(z - \omega) = aZ
+$$
 
 <div class="bloc propriete" markdown="1">
 
@@ -545,7 +599,7 @@ $j^2 = e^{4i\pi/3} = \overline{j} = -\dfrac{1}{2} - i\dfrac{\sqrt{3}}{2}$, et $1
 
 Le point invariant $\Omega$ a pour affixe
 
-<span class="trnote" data-type="incertain" data-page="006recto" data-note="scan 006recto : 7/3(−2−j) ; or −2−j = j̄−1, formes équivalentes">$$\omega = j\omega - 7 \Leftrightarrow \omega(1 - j) = -7 \Leftrightarrow \omega = \frac{7}{j-1} = \frac{7}{3}(\overline{j} - 1)$$</span>
+<span class="trnote" data-type="incertain" data-page="006recto" data-note="scan 006recto : 7/3(−2−j) ; or −2−j = j̄−1, formes équivalentes">$\omega = j\omega - 7 \Leftrightarrow \omega(1 - j) = -7 \Leftrightarrow \omega = \frac{7}{j-1} = \frac{7}{3}(\overline{j} - 1)$</span>
 
 La transformation $z \mapsto jz - 7$ est la rotation $\mathrm{Rot}&#92;&#33;\left(\Omega, \dfrac{2\pi}{3}\right)$.
 
@@ -568,7 +622,7 @@ La transformation $z \mapsto jz - 7$ est la rotation $\mathrm{Rot}&#92;&#33;\lef
 <li>Montrer que $\forall a, b, c \in \mathbb{R}&#95;+^&#42;,\ \dfrac{a}{b+c} + \dfrac{b}{a+c} + \dfrac{c}{b+a} \geq \dfrac{3}{2}$. Étudier les cas d'égalité.</li>
 <li>Soient $x_1, x_2, \dots, x_n \in \mathbb{R}$ tels que $\displaystyle\sum&#95;{i=1}^{n} x_i^2 = x_1x_2 + x_2x_3 + \dots + x&#95;{n-1}x_n + x_nx_1$. Montrer que tous les $x_i$ sont égaux.</li>
 <li>Résoudre dans $\mathbb{R}$ les systèmes suivants :
-$$\begin{cases} x + y = 2 \\ \dfrac{1}{x} + \dfrac{1}{y} = \dfrac{1}{2} \end{cases} \qquad \text{et} \qquad \begin{cases} x + y + z = 2 \\ \dfrac{1}{x} + \dfrac{1}{y} + \dfrac{1}{z} = \dfrac{1}{3} \end{cases}$$</li>
+$\begin{cases} x + y = 2 \\ \dfrac{1}{x} + \dfrac{1}{y} = \dfrac{1}{2} \end{cases} \qquad \text{et} \qquad \begin{cases} x + y + z = 2 \\ \dfrac{1}{x} + \dfrac{1}{y} + \dfrac{1}{z} = \dfrac{1}{3} \end{cases}$</li>
 <li>Résoudre : $\cos x - \sin x < 1$.</li>
 <li>
 <ol>
@@ -590,23 +644,23 @@ $$\begin{cases} x + y = 2 \\ \dfrac{1}{x} + \dfrac{1}{y} = \dfrac{1}{2} \end{cas
 
 <ol class="enonces">
 <li>Soit $z$ et $z'$, deux complexes de module 1. Montrer alors que :
-$$Z = \frac{z + z'}{1 + zz'} \in \mathbb{R}$$</li>
+$Z = \frac{z + z'}{1 + zz'} \in \mathbb{R}$</li>
 <li>Montrer que : $\forall u, v \in \mathbb{C}$, $&#124;u + v&#124;^2 + &#124;u - v&#124;^2 = 2(&#124;u&#124;^2 + &#124;v&#124;^2)$. Interpréter.</li>
 <li>Trouver tous les complexes $z$ tels que $&#124;z&#124; = &#124;z - 4&#124;$ et $\arg(z) = \arg(z + 1 - i) \mod 2\pi$.</li>
 <li>Calculer le module et l'argument de $\dfrac{1 + \sin a + i\cos a}{1 + \sin a - i\cos a}$ ($a \in \mathbb{R}$).</li>
 <li>Calculer les deux quantités suivantes :
-$$C_n = 1 + \cos x + \cos 2x + \dots + \cos nx$$
-$$\Sigma_n = 1 + \binom{n}{1}\cos x + \binom{n}{2}\cos 2x + \dots + \binom{n}{n}\cos nx$$</li>
+$C_n = 1 + \cos x + \cos 2x + \dots + \cos nx$
+$\Sigma_n = 1 + \binom{n}{1}\cos x + \binom{n}{2}\cos 2x + \dots + \binom{n}{n}\cos nx$</li>
 <li value="7">Soit $u$ une racine carrée de $z\overline{z'}$. Démontrer que :
-$$|z| + |z'| = \left|\frac{z+z'}{2} - u\right| + \left|\frac{z+z'}{2} + u\right|$$</li>
+$&#124;z&#124; + &#124;z'&#124; = \left&#124;\frac{z+z'}{2} - u\right&#124; + \left&#124;\frac{z+z'}{2} + u\right&#124;$</li>
 <li>Résoudre les équations :
-$$(4+2i)z^2 - 2(3+2i)z + 2 - i = 0$$
-$$z^6 - (3-2i)z^3 + (2-2i) = 0$$</li>
+$(4+2i)z^2 - 2(3+2i)z + 2 - i = 0$
+$z^6 - (3-2i)z^3 + (2-2i) = 0$</li>
 <li>Résoudre dans $\mathbb{C}$ l'équation : $\left(\dfrac{1-iz}{1+iz}\right)^n = \dfrac{1 - i\tan a}{1 + i\tan a}$, $a \in \mathbb{R}$ donné.</li>
 <li>
 <ol>
 <li>Montrer qu'une CNS pour que $A(a)$, $B(b)$, $C(c)$ soient alignés est :
-$$(b\overline{c} - \overline{b}c) - (a\overline{c} - \overline{a}c) + (a\overline{b} - \overline{a}b) = 0$$</li>
+$(b\overline{c} - \overline{b}c) - (a\overline{c} - \overline{a}c) + (a\overline{b} - \overline{a}b) = 0$</li>
 <li>Trouver le lieu des points $M(z)$ tels que les images de $1$, $z$, $1 + z^2$ soient alignées.</li>
 </ol>
 </li>
@@ -624,13 +678,13 @@ $$(b\overline{c} - \overline{b}c) - (a\overline{c} - \overline{a}c) + (a\overlin
 
 <ol class="enonces">
 <li>Soit $(z, a, b) \in \mathbb{C}^3$ et
-$$E = (z + a + b)(z + aj + bj^2)(z + aj^2 + bj)$$
+$E = (z + a + b)(z + aj + bj^2)(z + aj^2 + bj)$
 Développer $E$ selon les puissances de $z$.</li>
 <li>On cherche à résoudre dans $\mathbb{C}$ l'équation $z^3 + pz + q = 0$ (1).
 Montrer qu'on peut trouver $a$ et $b$ tels que, pour tout $z$,
 $z^3 + pz + q = E$. On montrera que $a^3$ et $b^3$ sont solutions de
 
-$$X^2 - qX - \frac{p^3}{27} = 0$$
+$X^2 - qX - \frac{p^3}{27} = 0$
 
 Expliquer alors la méthode de résolution de (1).</li>
 <li>Soit $\Delta = 4p^3 + 27q^2$ (discriminant de (1)).
@@ -641,7 +695,7 @@ Expliquer alors la méthode de résolution de (1).</li>
 </ol>
 </li>
 <li>Expliquer comment ramener l'équation suivante à une équation du type (1) :
-$$z^3 + az^2 + bz + c = 0 \qquad (2)$$</li>
+$z^3 + az^2 + bz + c = 0 \qquad (2)$</li>
 <li>Application : résoudre dans $\mathbb{R}$ :
 <ol>
 <li>$x^3 - 2x + 12 = 0$ ;</li>

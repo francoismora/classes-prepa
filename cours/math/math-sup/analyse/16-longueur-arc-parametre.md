@@ -17,13 +17,17 @@ pages: 6
 
 Soit $\gamma([a;b], \vec F)$ un arc paramétré $C^0$ de $\mathcal E$. $\mathcal E$ désigne le plan de l'espace affine euclidien orienté.
 
-$$\vec F : [a;b] \to \mathcal E,\quad t \mapsto \vec F(t) \quad \text{partout}$$
+$$
+\vec F : [a;b] \to \mathcal E,\quad t \mapsto \vec F(t) \quad \text{partout}
+$$
 
 $\mathcal E$ est rapporté à une base $(O, \vec i, \vec j)$ ou $(O, \vec i, \vec j, \vec k)$.
 
 Support de $\gamma$ :
 
-$$\Gamma = \{M \mid \exists t \in [a;b],\ \overrightarrow{OM} = \vec F(t)\}$$
+$$
+\Gamma = \{M \mid \exists t \in [a;b],\ \overrightarrow{OM} = \vec F(t)\}
+$$
 
 </div>
 
@@ -39,9 +43,9 @@ $\sigma \in \gamma([a;b])$ : $\sigma = (t_0, \dots, t_n)$
 
 $a = t_0 < t_1 < \dots < t_n = b$
 
-On définit $L_\sigma = \sum_{i=0}^{n-1} A_i A_{i+1}$, avec $\overrightarrow{OM_i} = \vec F(t_i)$.
+On définit $L&#95;\sigma = \sum&#95;{i=0}^{n-1} A_i A&#95;{i+1}$, avec $\overrightarrow{OM_i} = \vec F(t_i)$.
 
-$L_\sigma$ est la longueur de la ligne brisée $A_0, \dots, A_n$ inscrite dans $\Gamma$.
+$L&#95;\sigma$ est la longueur de la ligne brisée $A_0, \dots, A_n$ inscrite dans $\Gamma$.
 
 </div>
 
@@ -49,9 +53,9 @@ $L_\sigma$ est la longueur de la ligne brisée $A_0, \dots, A_n$ inscrite dans $
 
 <span class="bloc-titre">Définition</span>
 
-On dit que $\Gamma$ est rectifiable si $&#92;&#123;L_\sigma \mid \sigma \in \gamma([a;b])&#92;&#125;$ est majoré.
+On dit que $\Gamma$ est rectifiable si $&#92;&#123;L&#95;\sigma \mid \sigma \in \gamma([a;b])&#92;&#125;$ est majoré.
 
-La quantité $\ell(\Gamma) = \sup&#92;&#123;L_\sigma \mid \sigma \in \gamma([a;b])&#92;&#125;$
+La quantité $\ell(\Gamma) = \sup&#92;&#123;L&#95;\sigma \mid \sigma \in \gamma([a;b])&#92;&#125;$
 
 </div>
 
@@ -75,13 +79,13 @@ soit $\sigma'$ subd de $[c,d]$
 
 $\sigma = \sigma' \cup &#92;&#123;a,b&#92;&#125;$ subdivision de $[a,b]$
 
-$L_\sigma = AC + L_{\sigma'} + DB$
+$L&#95;\sigma = AC + L&#95;{\sigma'} + DB$
 
-$L_{\sigma'} \le L_\sigma \le \ell(\Gamma)$, $\Gamma$ est rectifiable
+$L&#95;{\sigma'} \le L&#95;\sigma \le \ell(\Gamma)$, $\Gamma$ est rectifiable
 
-donc $&#92;&#123;L_{\sigma'} \mid \sigma' \in \gamma([c,d])&#92;&#125;$ est majoré, $\Gamma'$ est rectifiable
+donc $&#92;&#123;L&#95;{\sigma'} \mid \sigma' \in \gamma([c,d])&#92;&#125;$ est majoré, $\Gamma'$ est rectifiable
 
-et $\ell(\Gamma') = \sup&#92;&#123;L_{\sigma'} \mid \sigma' \in \gamma([c,d])&#92;&#125; \le \ell(\Gamma)$
+et $\ell(\Gamma') = \sup&#92;&#123;L&#95;{\sigma'} \mid \sigma' \in \gamma([c,d])&#92;&#125; \le \ell(\Gamma)$
 
 </div>
 
@@ -107,33 +111,35 @@ $\Gamma_2$ support de $\gamma_2([c,b], \vec F)$
 
 $\sigma \in \gamma([a;b])$, $\sigma = (t_0, \dots, t_n)$
 
-on suppose $t_i < c < t_{i+1}$
+on suppose $t_i < c < t&#95;{i+1}$
 
-$\sigma_1 = (t_0, \dots, t_i, c)$, $\sigma_2 = (c, t_{i+1}, \dots, t_n)$
+$\sigma_1 = (t_0, \dots, t_i, c)$, $\sigma_2 = (c, t&#95;{i+1}, \dots, t_n)$
 
 $\sigma_1 \in \gamma([a,c])$, $\sigma_2 \in \gamma([c,b])$
 
-$$L_\sigma = \sum_{k=0}^{n-1} A_kA_{k+1} \le \sum_{k=0}^{i-1} A_kA_{k+1} + A_iC + CA_{i+1} + \sum_{k=i+1}^{n-1} A_kA_{k+1} \le L_{\sigma_1} + L_{\sigma_2}$$
+$$
+L_\sigma = \sum_{k=0}^{n-1} A_kA_{k+1} \le \sum_{k=0}^{i-1} A_kA_{k+1} + A_iC + CA_{i+1} + \sum_{k=i+1}^{n-1} A_kA_{k+1} \le L_{\sigma_1} + L_{\sigma_2}
+$$
 
 $\Gamma_1$ et $\Gamma_2$ sont rectifiables
 
-$L_\sigma \le \ell(\Gamma_1) + \ell(\Gamma_2)$
+$L&#95;\sigma \le \ell(\Gamma_1) + \ell(\Gamma_2)$
 
-$&#92;&#123;L_\sigma \mid \sigma \in \gamma([a,b])&#92;&#125;$ majoré par $\ell(\Gamma_1) + \ell(\Gamma_2)$
+$&#92;&#123;L&#95;\sigma \mid \sigma \in \gamma([a,b])&#92;&#125;$ majoré par $\ell(\Gamma_1) + \ell(\Gamma_2)$
 
 donc $\Gamma$ est rectifiable et $\ell(\Gamma) \le \ell(\Gamma_1) + \ell(\Gamma_2)$
 
 (2) $\ell(\Gamma) = \ell(\Gamma_1) + \ell(\Gamma_2)$
 
-Rappel : <span class="trnote" data-type="inferé" data-page="002">$\forall M \in \Gamma,\ \exists t \in [a,b]$ tq $M = \vec F(t)$</span> ; $\ell(\Gamma) = \sup&#92;&#123;L_\sigma \mid \sigma \in \gamma([a,b])&#92;&#125;$
+Rappel : <span class="trnote" data-type="inferé" data-page="002">$\forall M \in \Gamma,\ \exists t \in [a,b]$ tq $M = \vec F(t)$</span> ; $\ell(\Gamma) = \sup&#92;&#123;L&#95;\sigma \mid \sigma \in \gamma([a,b])&#92;&#125;$
 
 Soit $\varepsilon > 0$
 
-$\exists \sigma_1 \in \gamma([a,c]),\ \exists \sigma_2 \in \gamma([c,b])$ tq $L_{\sigma_1} > \ell(\Gamma_1) - \frac{\varepsilon}{2}$ et $L_{\sigma_2} > \ell(\Gamma_2) - \frac{\varepsilon}{2}$
+$\exists \sigma_1 \in \gamma([a,c]),\ \exists \sigma_2 \in \gamma([c,b])$ tq $L&#95;{\sigma_1} > \ell(\Gamma_1) - \frac{\varepsilon}{2}$ et $L&#95;{\sigma_2} > \ell(\Gamma_2) - \frac{\varepsilon}{2}$
 
 $\sigma = \sigma_1 \cup \sigma_2$ subd de $[a,b]$
 
-<span class="trnote" data-type="inferé" data-page="002">$L_\sigma = L_{\sigma_1} + L_{\sigma_2} > \ell(\Gamma_1) + \ell(\Gamma_2) - \varepsilon$, d'où $\ell(\Gamma) \ge \ell(\Gamma_1) + \ell(\Gamma_2) - \varepsilon$, donc $\ell(\Gamma) \ge \ell(\Gamma_1) + \ell(\Gamma_2)$</span>
+<span class="trnote" data-type="inferé" data-page="002">$L&#95;\sigma = L&#95;{\sigma_1} + L&#95;{\sigma_2} > \ell(\Gamma_1) + \ell(\Gamma_2) - \varepsilon$, d'où $\ell(\Gamma) \ge \ell(\Gamma_1) + \ell(\Gamma_2) - \varepsilon$, donc $\ell(\Gamma) \ge \ell(\Gamma_1) + \ell(\Gamma_2)$</span>
 
 </div>
 
@@ -143,7 +149,9 @@ $\sigma = \sigma_1 \cup \sigma_2$ subd de $[a,b]$
 
 Si $\vec F$ est $C^1$ sur $[a,b]$, $a < b$, $\Gamma$ est rectifiable et
 
-$$\ell(\Gamma) = \int_a^b \lVert \vec F'(t)\rVert\,dt$$
+$$
+\ell(\Gamma) = \int_a^b \lVert \vec F'(t)\rVert\,dt
+$$
 
 </div>
 
@@ -161,7 +169,9 @@ Dans le cas où $\vec F$ <span class="trnote" data-type="corrigé" data-page="00
 
 Soit $\sigma \in \gamma([a,b])$, $\sigma = (t_0, \dots, t_n)$
 
-$$A_iA_{i+1} = \lVert \overrightarrow{A_iA_{i+1}} \rVert = \lVert \vec F(t_{i+1}) - \vec F(t_i)\rVert = \left\lVert \int_{t_i}^{t_{i+1}} \vec F'(t)\,dt \right\rVert \quad (\vec F\ C^1)$$
+$$
+A_iA_{i+1} = \lVert \overrightarrow{A_iA_{i+1}} \rVert = \lVert \vec F(t_{i+1}) - \vec F(t_i)\rVert = \left\lVert \int_{t_i}^{t_{i+1}} \vec F'(t)\,dt \right\rVert \quad (\vec F\ C^1)
+$$
 
 </div>
 
@@ -169,9 +179,13 @@ $$A_iA_{i+1} = \lVert \overrightarrow{A_iA_{i+1}} \rVert = \lVert \vec F(t_{i+1}
 
 <span class="bloc-titre">Démonstration (suite)</span>
 
-$$\le \sum_{i=0}^{n-1} \int_{t_i}^{t_{i+1}} \lVert \vec F'(t)\rVert\,dt \le \int_a^b \lVert \vec F'(t)\rVert\,dt \qquad (t_i \le t_{i+1})$$
+$$
+\le \sum_{i=0}^{n-1} \int_{t_i}^{t_{i+1}} \lVert \vec F'(t)\rVert\,dt \le \int_a^b \lVert \vec F'(t)\rVert\,dt \qquad (t_i \le t_{i+1})
+$$
 
-$$L_\sigma \le \sum_{i=0}^{n-1} \int_{t_i}^{t_{i+1}} \lVert \vec F'(t)\rVert\,dt \le \int_a^b \lVert \vec F'(t)\rVert\,dt$$
+$$
+L_\sigma \le \sum_{i=0}^{n-1} \int_{t_i}^{t_{i+1}} \lVert \vec F'(t)\rVert\,dt \le \int_a^b \lVert \vec F'(t)\rVert\,dt
+$$
 
 $\Gamma$ est rectifiable et $\ell(\Gamma) \le \int_a^b \lVert\vec F'(t)\rVert&#92;&#44;dt$
 
@@ -217,7 +231,9 @@ $\Gamma$ : $\vec F(t) = \begin{pmatrix} a\cos t &#92;&#92; b\sin t\end{pmatrix}$
 
 <span class="trnote" data-type="corrigé" data-page="003" data-note="Ligne présente sur le scan 002recto mais omise dans la transcription : F⃗'(t) = (−a sin t ; b cos t).">$\vec F'(t) = \begin{pmatrix} -a\sin t &#92;&#92; b\cos t\end{pmatrix}$</span>
 
-$$\ell(\Gamma) = \int_0^{2\pi} \sqrt{a^2\sin^2 t + b^2\cos^2 t}\,dt = \int_0^{2\pi} \sqrt{a^2 + (b^2-a^2)\cos^2 t}\,dt$$
+$$
+\ell(\Gamma) = \int_0^{2\pi} \sqrt{a^2\sin^2 t + b^2\cos^2 t}\,dt = \int_0^{2\pi} \sqrt{a^2 + (b^2-a^2)\cos^2 t}\,dt
+$$
 
 </div>
 
@@ -229,11 +245,15 @@ $$\ell(\Gamma) = \int_0^{2\pi} \sqrt{a^2\sin^2 t + b^2\cos^2 t}\,dt = \int_0^{2\
 
 Soit $\Gamma$ orienté $C^1$ et $A \in \Gamma$. L'abscisse curviligne de $M \in \Gamma$ d'origine $A$ et orientée suivant le sens de $\Gamma$ :
 
-$$s(M) = +\int_{t_A}^{t_M} \lVert \vec F'(t)\rVert\,dt \quad \text{avec } \overrightarrow{OM} = \vec F(M),\ \overrightarrow{OA} = \vec F(A)$$
+$$
+s(M) = +\int_{t_A}^{t_M} \lVert \vec F'(t)\rVert\,dt \quad \text{avec } \overrightarrow{OM} = \vec F(M),\ \overrightarrow{OA} = \vec F(A)
+$$
 
 si $t < t_A$ :
 
-$$s(M) = -\int_{t_M}^{t_A} \lVert \vec F'(t)\rVert\,dt$$
+$$
+s(M) = -\int_{t_M}^{t_A} \lVert \vec F'(t)\rVert\,dt
+$$
 
 </div>
 
@@ -259,13 +279,19 @@ Si $\Gamma$ n'admet pas de point stationnaire, $\varphi$ est un $C^1$ difféomor
 
 $\delta(x,y,z)$ masse volumique du point $(x,y,z)$
 
-$$\bar x = \iiint_{\text{objet}} x\,\delta(x,y,z)\,dx\,dy\,dz$$
+$$
+\bar x = \iiint_{\text{objet}} x\,\delta(x,y,z)\,dx\,dy\,dz
+$$
 
-$$\bar y = \iiint_{\text{objet}} y\,\delta(x,y,z)\,dx\,dy\,dz$$
+$$
+\bar y = \iiint_{\text{objet}} y\,\delta(x,y,z)\,dx\,dy\,dz
+$$
 
-$$\bar z = \iiint_{\text{objet}} z\,\delta(x,y,z)\,dx\,dy\,dz$$
+$$
+\bar z = \iiint_{\text{objet}} z\,\delta(x,y,z)\,dx\,dy\,dz
+$$
 
-$\Delta$ une droite ou un point : <span class="trnote" data-type="inferé" data-page="004">$I_\Delta = \iiint d(M(x,y,z), \Delta)^2&#92;&#44;\delta(x,y,z)&#92;&#44;dx&#92;&#44;dy&#92;&#44;dz$</span>
+$\Delta$ une droite ou un point : <span class="trnote" data-type="inferé" data-page="004">$I&#95;\Delta = \iiint d(M(x,y,z), \Delta)^2&#92;&#44;\delta(x,y,z)&#92;&#44;dx&#92;&#44;dy&#92;&#44;dz$</span>
 
 </div>
 
@@ -275,13 +301,17 @@ $\Delta$ une droite ou un point : <span class="trnote" data-type="inferé" data-
 
 $\delta(x,y,z) = \frac{M}{\frac{4}{3}\pi R^3} = \delta$ (constante)
 
-$\bar x = \delta\iiint_{\mathcal B} z&#92;&#44;dx&#92;&#44;dy&#92;&#44;dz = 0$ par symétrie
+$\bar x = \delta\iiint&#95;{\mathcal B} z&#92;&#44;dx&#92;&#44;dy&#92;&#44;dz = 0$ par symétrie
 
-$$I_z = \delta\iiint_{\mathcal B} \rho^2\sin^2\varphi\,d\rho\,d\varphi\,d\theta = \delta\int_0^R\int_0^\pi\int_0^{2\pi} \rho^2\sin^2\varphi\,d\rho\,d\varphi\,d\theta = \delta\int_0^R \rho^2\,d\rho \int_0^\pi \sin^2\varphi\,d\varphi \int_0^{2\pi} d\theta$$
+$$
+I_z = \delta\iiint_{\mathcal B} \rho^2\sin^2\varphi\,d\rho\,d\varphi\,d\theta = \delta\int_0^R\int_0^\pi\int_0^{2\pi} \rho^2\sin^2\varphi\,d\rho\,d\varphi\,d\theta = \delta\int_0^R \rho^2\,d\rho \int_0^\pi \sin^2\varphi\,d\varphi \int_0^{2\pi} d\theta
+$$
 
-$$= \delta\left(\frac{R^3}{3}\right)(2)(2) = \frac{4}{3}\delta\pi R^5 = \frac{2}{5}MR^2$$
+$$
+= \delta\left(\frac{R^3}{3}\right)(2)(2) = \frac{4}{3}\delta\pi R^5 = \frac{2}{5}MR^2
+$$
 
-$I_0 = I_x + I_y + I_z = 3I_z$, $\quad I_{x_0} = \frac{2}{3}I_z = \frac{2}{5}MR^2$
+$I_0 = I_x + I_y + I_z = 3I_z$, $\quad I&#95;{x_0} = \frac{2}{3}I_z = \frac{2}{5}MR^2$
 
 </div>
 
@@ -301,7 +331,9 @@ $s \mapsto \vec G(s)$
 
 <span class="trnote" data-type="inferé" data-page="005">$s(\varphi(s)) = \int_a^{\varphi(s)} \lVert\vec F'(t)\rVert&#92;&#44;dt$, $\vec G = \vec F \circ \varphi^{-1}(s)$</span>
 
-$$\vec G'(s) = \frac{\vec F'(\varphi(s))}{\lVert\vec F'(\varphi(s))\rVert}\quad \text{unitaire, dirigé dans le sens de parcours}$$
+$$
+\vec G'(s) = \frac{\vec F'(\varphi(s))}{\lVert\vec F'(\varphi(s))\rVert}\quad \text{unitaire, dirigé dans le sens de parcours}
+$$
 
 $\vec G'(s)$ s'appelle le **vecteur tangent**
 
@@ -313,11 +345,15 @@ $\vec G'(s)$ s'appelle le **vecteur tangent**
 
 <span class="bloc-titre">Réduction</span>
 
-$$\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1 \quad \text{avec } a = \sqrt{-\frac{1}{\lambda}},\ b = \sqrt{-\frac{1}{\mu}}$$
+$$
+\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1 \quad \text{avec } a = \sqrt{-\frac{1}{\lambda}},\ b = \sqrt{-\frac{1}{\mu}}
+$$
 
 (1) si $\lambda\mu < 0$, $\psi \neq 0$ : $\mathcal C$ est la réunion de deux droites
 
-$$y = c\sqrt{-\frac{\lambda}{\mu}}\,x,\quad c \in \{-1, 1\}$$
+$$
+y = c\sqrt{-\frac{\lambda}{\mu}}\,x,\quad c \in \{-1, 1\}
+$$
 
 (2) si $\lambda\mu > 0$, $\psi = 0$ : $a = \frac{1}{\sqrt{-\lambda}}$, $b = \frac{1}{\sqrt{-\mu}}$, $\mathcal C$ est une ellipse
 
@@ -361,23 +397,34 @@ $5x^2 + 5y^2 + 6xy - 4x + 4y = 0$, $\quad A = \begin{pmatrix} 5 & 3 &#92;&#92; 3
 
 type : ellipse
 
-$$P = \frac{1}{\sqrt2}\begin{pmatrix} 1 & -1 \\ 1 & 1\end{pmatrix},\quad P^{-1}AP = \begin{pmatrix} 2 & 0 \\ 0 & 8\end{pmatrix}$$
+$$
+P = \frac{1}{\sqrt2}\begin{pmatrix} 1 & -1 \\ 1 & 1\end{pmatrix},\quad P^{-1}AP = \begin{pmatrix} 2 & 0 \\ 0 & 8\end{pmatrix}
+$$
 
-<span class="trnote" data-type="inferé" data-page="006">$$
-\begin{cases} x = \frac{x'-y'}{\sqrt2} \\ y = \frac{x'+y'}{\sqrt2}\end{cases}$$
+<span class="trnote" data-type="inferé" data-page="006">$\begin{cases} x = \frac{x'-y'}{\sqrt2} \\ y = \frac{x'+y'}{\sqrt2}\end{cases}$
 </span>
 
 $\mathcal C$ :
 
-$$2x'^2 + 8y'^2 - 4(x'+y') + 4(y'-x') = 0$$
+$$
+2x'^2 + 8y'^2 - 4(x'+y') + 4(y'-x') = 0
+$$
 
-$$2x'^2 + 8y'^2 - 8x' = 0$$
+$$
+2x'^2 + 8y'^2 - 8x' = 0
+$$
 
-$$2(x'^2 - 4x') + 8y'^2 = 0$$
+$$
+2(x'^2 - 4x') + 8y'^2 = 0
+$$
 
-$$2(x'-2)^2 + 8y'^2 = 8$$
+$$
+2(x'-2)^2 + 8y'^2 = 8
+$$
 
-$$\frac{(x'-2)^2}{4} + y'^2 = 1$$
+$$
+\frac{(x'-2)^2}{4} + y'^2 = 1
+$$
 
 </div>
 
@@ -391,11 +438,15 @@ $\mathcal C$ admet un centre $S$ : $\forall M \in \mathcal C$, le symétrique de
 
 $M(x,y) \in \mathcal C \implies$
 
-$$a(x+x_0)^2 + 2b(x+x_0)(y+y_0) + c(y+y_0)^2 + d(x+x_0) + e(y+y_0) + f = 0$$
+$$
+a(x+x_0)^2 + 2b(x+x_0)(y+y_0) + c(y+y_0)^2 + d(x+x_0) + e(y+y_0) + f = 0
+$$
 
 Par unicité des coefficients, $\forall (x,y) \in \mathcal C$ :
 
-$$\begin{cases} 2ax_0 + 2by_0 + d = 0 \\ 2bx_0 + 2cy_0 + e = 0 \end{cases}$$
+$$
+\begin{cases} 2ax_0 + 2by_0 + d = 0 \\ 2bx_0 + 2cy_0 + e = 0 \end{cases}
+$$
 
 et $(x_0, y_0)$ est donné par la résolution de ce système.
 

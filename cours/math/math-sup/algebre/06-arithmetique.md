@@ -59,7 +59,9 @@ Si $a \mid b$ et $b \mid a$ : $b = ay$ et $a = bx$, donc $b = xy&#92;&#44;b$. Si
 
 Si $a$ divise $x_1, \dots, x_n$, alors pour tout $(u_1, \dots, u_n) \in \mathbb{Z}^n$ :
 
-$$a \mid \sum_{i=1}^{n} u_i\, x_i$$
+$$
+a \mid \sum_{i=1}^{n} u_i\, x_i
+$$
 
 </div>
 
@@ -71,7 +73,9 @@ $$a \mid \sum_{i=1}^{n} u_i\, x_i$$
 
 Pour tout couple $(a, b) \in \mathbb{Z} \times \mathbb{N}^&#42;$, il existe un unique couple $(q, r) \in \mathbb{Z}^2$ tel que
 
-$$a = bq + r, \qquad 0 \leq r < b$$
+$$
+a = bq + r, \qquad 0 \leq r < b
+$$
 
 </div>
 
@@ -83,7 +87,9 @@ $$a = bq + r, \qquad 0 \leq r < b$$
 
 **Existence.** Si $a \in \mathbb{N}$, c'est la division euclidienne dans $\mathbb{N}$. Si $a \notin \mathbb{N}$, alors $-a \in \mathbb{N}$ : écrivons $-a = bq + r$ avec $0 \leq r < b$. Si $r = 0$, $a = b(-q)$ convient. Si $r > 0$ :
 
-$$a = b(-q) - r = b(-q - 1) + (b - r), \qquad 0 < b - r < b$$
+$$
+a = b(-q) - r = b(-q - 1) + (b - r), \qquad 0 < b - r < b
+$$
 
 et le couple $(-q - 1,&#92;&#44; b - r)$ convient.
 
@@ -108,7 +114,9 @@ et le couple $(-q - 1,&#92;&#44; b - r)$ convient.
 
 Soit $(a_1, \dots, a_n) \in \mathbb{Z}^n$. Alors $a_1\mathbb{Z} + a_2\mathbb{Z} + \dots + a_n\mathbb{Z}$ est un sous-groupe de $(\mathbb{Z}, +)$ de la forme $d\mathbb{Z}$ ; un tel $d$ est défini **au signe près**, et on l'appelle le **pgcd** de $(a_1, \dots, a_n)$, noté
 
-$$\operatorname{pgcd}(a_1, \dots, a_n) \quad \text{ou} \quad a_1 \wedge a_2 \wedge \dots \wedge a_n$$
+$$
+\operatorname{pgcd}(a_1, \dots, a_n) \quad \text{ou} \quad a_1 \wedge a_2 \wedge \dots \wedge a_n
+$$
 
 </div>
 
@@ -149,7 +157,9 @@ Posons $\Delta = \operatorname{pgcd}(a_1, \dots, a_n)$ et $\delta = \operatornam
 
 Le pgcd de $(a_1, \dots, a_n)$ ne dépend pas de l'ordre des $a_i$, et
 
-$$\operatorname{pgcd}(a_1, \dots, a_n) = \operatorname{pgcd}\big(\operatorname{pgcd}(a_1, \dots, a_p),\, a_{p+1}, \dots, a_n\big)$$
+$$
+\operatorname{pgcd}(a_1, \dots, a_n) = \operatorname{pgcd}\big(\operatorname{pgcd}(a_1, \dots, a_p),\, a_{p+1}, \dots, a_n\big)
+$$
 
 </div>
 
@@ -167,7 +177,9 @@ $a_1\mathbb{Z} + \dots + a_n\mathbb{Z}$ ne dépend pas de l'ordre des $a_i$. Pos
 
 Pour $k \in \mathbb{N}$ :
 
-$$\operatorname{pgcd}(ka_1, \dots, ka_n) = k \operatorname{pgcd}(a_1, \dots, a_n)$$
+$$
+\operatorname{pgcd}(ka_1, \dots, ka_n) = k \operatorname{pgcd}(a_1, \dots, a_n)
+$$
 
 </div>
 
@@ -185,7 +197,9 @@ Posons $d = \operatorname{pgcd}(ka_1, \dots, ka_n)$ et $d' = \operatorname{pgcd}
 
 Si $d$ est un diviseur commun de $a_1, \dots, a_n$, alors
 
-$$\operatorname{pgcd}\left(\frac{a_1}{d}, \frac{a_2}{d}, \dots, \frac{a_n}{d}\right) = \frac{1}{d}\operatorname{pgcd}(a_1, \dots, a_n)$$
+$$
+\operatorname{pgcd}\left(\frac{a_1}{d}, \frac{a_2}{d}, \dots, \frac{a_n}{d}\right) = \frac{1}{d}\operatorname{pgcd}(a_1, \dots, a_n)
+$$
 
 </div>
 
@@ -195,7 +209,9 @@ $$\operatorname{pgcd}\left(\frac{a_1}{d}, \frac{a_2}{d}, \dots, \frac{a_n}{d}\ri
 
 Soient $a, b \in \mathbb{N} \times \mathbb{N}^&#42;$, $d = a \wedge b$, $a = da'$ et $b = db'$. Alors
 
-$$\operatorname{pgcd}(a, b) = \operatorname{pgcd}(b, r)$$
+$$
+\operatorname{pgcd}(a, b) = \operatorname{pgcd}(b, r)
+$$
 
 où $r$ est le reste de la division euclidienne de $a$ par $b$.
 
@@ -217,11 +233,15 @@ Posons $d' = b \wedge r$, avec $a = bq + r$, $0 \leq r < b$. Comme $d = a \wedge
 
 Soient $a > 0$, $b > 0$. On initialise $r_0 = a$, $r_1 = b$ ; tant que $r_i > 0$, on définit $r&#95;{i+1}$ comme le reste de la division euclidienne de $r&#95;{i-1}$ par $r_i$ (pour $i \geq 1$) :
 
-$$r_{i-1} = r_i q_i + r_{i+1}, \qquad 0 \leq r_{i+1} < r_i$$
+$$
+r_{i-1} = r_i q_i + r_{i+1}, \qquad 0 \leq r_{i+1} < r_i
+$$
 
 L'algorithme s'arrête lorsque $r&#95;{k+1} = 0$ ; alors
 
-$$\operatorname{pgcd}(a, b) = r_k$$
+$$
+\operatorname{pgcd}(a, b) = r_k
+$$
 
 le pgcd est le **dernier reste non nul**.
 
@@ -233,7 +253,9 @@ le pgcd est le **dernier reste non nul**.
 
 Tant qu'elle ne s'annule pas, la suite $(r_i)$ est strictement décroissante ($r&#95;{i+1} < r_i$) et à valeurs dans $\mathbb{N}$ : elle atteint donc $0$ en un nombre fini d'étapes (au bout d'au plus $b$ étapes, puisque $r_k \leq b - k$). Alors $r&#95;{k+1} = 0$, et d'après la propriété 4 :
 
-$$\operatorname{pgcd}(a, b) = \operatorname{pgcd}(r_0, r_1) = \operatorname{pgcd}(r_1, r_2) = \dots = \operatorname{pgcd}(r_k, r_{k+1}) = \operatorname{pgcd}(r_k, 0) = r_k$$
+$$
+\operatorname{pgcd}(a, b) = \operatorname{pgcd}(r_0, r_1) = \operatorname{pgcd}(r_1, r_2) = \dots = \operatorname{pgcd}(r_k, r_{k+1}) = \operatorname{pgcd}(r_k, 0) = r_k
+$$
 
 </div>
 
@@ -247,7 +269,7 @@ $$\operatorname{pgcd}(a, b) = \operatorname{pgcd}(r_0, r_1) = \operatorname{pgcd
 
 On dit que $a_1, \dots, a_n$ sont **premiers entre eux** si $\operatorname{pgcd}(a_1, \dots, a_n) = 1$ ; on dit qu'ils sont **premiers entre eux deux à deux** si
 
-<span class="trnote" data-type="corrigé" data-page="004recto" data-note="scan 004recto : « ∀i,j, i≠j » — la condition i≠j avait été omise">$$\forall i \neq j, \quad \operatorname{pgcd}(a_i, a_j) = 1$$</span>
+<span class="trnote" data-type="corrigé" data-page="004recto" data-note="scan 004recto : « ∀i,j, i≠j » — la condition i≠j avait été omise">$\forall i \neq j, \quad \operatorname{pgcd}(a_i, a_j) = 1$</span>
 
 </div>
 
@@ -267,7 +289,9 @@ Si $a_1, \dots, a_n$ sont premiers entre eux deux à deux, alors ils sont premie
 
 $a_1, \dots, a_n$ sont premiers entre eux **si et seulement si** il existe $(u_1, \dots, u_n) \in \mathbb{Z}^n$ tel que
 
-$$a_1 u_1 + a_2 u_2 + \dots + a_n u_n = 1$$
+$$
+a_1 u_1 + a_2 u_2 + \dots + a_n u_n = 1
+$$
 
 Les $u_i$ s'appellent les **coefficients de Bézout**.
 
@@ -297,7 +321,9 @@ Si $a$ est premier avec $a_1, \dots, a_n$ (chacun), alors $a$ est premier avec l
 
 Récurrence $H_k$ : $a \wedge (a_1 \cdots a_k) = 1$ ($k \geq 1$). $H_1$ est vrai : $a \wedge a_1 = 1$. Supposons $H_k$ pour $1 \leq k \leq n - 1$ ($n \geq 2$) : par Bézout, $au + (a_1 \cdots a_k)v = 1$ avec $u, v \in \mathbb{Z}$ ; de même $a \wedge a&#95;{k+1} = 1$ donne $au' + a&#95;{k+1}v' = 1$. En développant le produit :
 
-$$(au' + a_{k+1}v')(au + (a_1 \cdots a_k)v) = 1$$
+$$
+(au' + a_{k+1}v')(au + (a_1 \cdots a_k)v) = 1
+$$
 
 on obtient $a \times (\dots) + a&#95;{k+1}(a_1 \cdots a_k)(vv') = 1$, donc $a \wedge (a_1 \cdots a&#95;{k+1}) = 1$.
 
@@ -359,14 +385,18 @@ Récurrence $H_k$ : $a_1 \cdots a_k \mid a$. Si $H_k$ est vrai ($1 \leq k \leq n
 
 Soit $(a, b, c) \in (\mathbb{Z} \setminus &#92;&#123;0&#92;&#125;)^3$ et l'équation
 
-$$(1) \qquad ax + by = c$$
+$$
+(1) \qquad ax + by = c
+$$
 
 Posons $d = a \wedge b$, $a = da'$, $b = db'$.
 
 - **1er cas** : si $d \nmid c$, l'équation (1) n'a **pas de solution** ;
 - **2e cas** : si $d \mid c$, en posant $c = dc'$, (1) équivaut à $a'x + b'y = c'$ avec $a' \wedge b' = 1$ ; si $(u_0, v_0) \in \mathbb{Z}^2$ vérifie $u_0 a' + v_0 b' = 1$ (Bézout), alors $(x_0, y_0) = (c'u_0,&#92;&#44; c'v_0)$ est une solution particulière de (1), et les solutions de (1) sont
 
-$$\big\{(x_0 + kb',\ y_0 - ka') \mid k \in \mathbb{Z}\big\}$$
+$$
+\big\{(x_0 + kb',\ y_0 - ka') \mid k \in \mathbb{Z}\big\}
+$$
 
 </div>
 
@@ -384,11 +414,15 @@ L'équation (1) s'écrit $d(a'x + b'y) = c$ : si $d \nmid c$, elle n'a pas de so
 
 $27 = 5 \times 5 + 2$ ; $5 = 2 \times 2 + 1$, donc
 
-$$1 = 5 - 2 \times 2 = 5 - 2(27 - 5 \times 5) = -2 \times 27 + 11 \times 5$$
+$$
+1 = 5 - 2 \times 2 = 5 - 2(27 - 5 \times 5) = -2 \times 27 + 11 \times 5
+$$
 
 Une solution particulière est $(2 \times 178,\ -11 \times 178)$, et les solutions sont de la forme
 
-$$(2 \times 178 + 5k,\ -11 \times 178 - 27k), \qquad k \in \mathbb{Z}$$
+$$
+(2 \times 178 + 5k,\ -11 \times 178 - 27k), \qquad k \in \mathbb{Z}
+$$
 
 </div>
 
@@ -428,7 +462,9 @@ $m\mathbb{Z} \subset a_i\mathbb{Z}$ donc $m \in a_i\mathbb{Z}$, c'est-à-dire $a
 
 Si $a, b \in \mathbb{N}$, $d = a \wedge b$, $a = da'$ et $b = db'$, alors
 
-$$a \vee b = a'b'd \qquad \text{et} \qquad (a \vee b)(a \wedge b) = ab$$
+$$
+a \vee b = a'b'd \qquad \text{et} \qquad (a \vee b)(a \wedge b) = ab
+$$
 
 </div>
 
@@ -446,7 +482,9 @@ Posons $m = a'b'd = ab' = a'b$ : donc $a \mid m$ et $b \mid m$, $m$ est un multi
 
 Si $d$ est un diviseur commun de $a$ et $b$, avec $(a, b) \neq (0, 0)$, alors
 
-$$a \vee b = d\left(\frac{a}{d} \vee \frac{b}{d}\right)$$
+$$
+a \vee b = d\left(\frac{a}{d} \vee \frac{b}{d}\right)
+$$
 
 </div>
 
@@ -456,7 +494,9 @@ $$a \vee b = d\left(\frac{a}{d} \vee \frac{b}{d}\right)$$
 
 D'une part $(a \vee b)(a \wedge b) = ab$. D'autre part $a \wedge b = d\left(\frac{a}{d} \wedge \frac{b}{d}\right)$ et
 
-$$\left(\frac{a}{d} \wedge \frac{b}{d}\right)\left(\frac{a}{d} \vee \frac{b}{d}\right) = \frac{ab}{d^2} = \frac{(a \vee b)(a \wedge b)}{d \times d}$$
+$$
+\left(\frac{a}{d} \wedge \frac{b}{d}\right)\left(\frac{a}{d} \vee \frac{b}{d}\right) = \frac{ab}{d^2} = \frac{(a \vee b)(a \wedge b)}{d \times d}
+$$
 
 Comme $\frac{a}{d} \wedge \frac{b}{d} = \frac{a \wedge b}{d} \neq 0$ (car $(a, b) \neq (0, 0)$), on conclut $\frac{a}{d} \vee \frac{b}{d} = \frac{a \vee b}{d}$.
 
@@ -598,7 +638,9 @@ $p$ divise l'un des facteurs $p_i$ (propriété 5) ; comme $p_i$ est premier et 
 
 Tout $n \in \mathbb{Z} \setminus &#92;&#123;0, 1, -1&#92;&#125;$ s'écrit de manière **unique**
 
-$$n = \varepsilon\, p_1^{\alpha_1} p_2^{\alpha_2} \cdots p_k^{\alpha_k}$$
+$$
+n = \varepsilon\, p_1^{\alpha_1} p_2^{\alpha_2} \cdots p_k^{\alpha_k}
+$$
 
 avec $\varepsilon \in &#92;&#123;+1, -1&#92;&#125;$, $p_i \in \mathcal{P}$ deux à deux distincts et $\alpha_i \geq 1$.
 
@@ -624,7 +666,9 @@ avec $\varepsilon \in &#92;&#123;+1, -1&#92;&#125;$, $p_i \in \mathcal{P}$ deux 
 
 <span class="bloc-titre">Exemple</span>
 
-$$\operatorname{ppcm}(42, 24) = 2^3 \times 3 \times 7 = 168$$
+$$
+\operatorname{ppcm}(42, 24) = 2^3 \times 3 \times 7 = 168
+$$
 
 </div>
 
@@ -638,7 +682,9 @@ $$\operatorname{ppcm}(42, 24) = 2^3 \times 3 \times 7 = 168$$
 
 On définit sur $\mathbb{Z}$ la relation « être congru modulo $n$ » par
 
-$$x \equiv y \pmod{n} \iff n \mid (x - y)$$
+$$
+x \equiv y \pmod{n} \iff n \mid (x - y)
+$$
 
 On notera $\overline{x}$ la classe de $x$ pour cette relation.
 
@@ -694,7 +740,9 @@ Les classes modulo $3$ sont $\overline{0} = &#92;&#123;\dots, -6, -3, 0, 3, 6, \
 
 Si $a_1 \equiv b_1 \pmod{n}$ et $a_2 \equiv b_2 \pmod{n}$, alors
 
-$$a_1 + a_2 \equiv b_1 + b_2 \pmod{n} \qquad \text{et} \qquad a_1 a_2 \equiv b_1 b_2 \pmod{n}$$
+$$
+a_1 + a_2 \equiv b_1 + b_2 \pmod{n} \qquad \text{et} \qquad a_1 a_2 \equiv b_1 b_2 \pmod{n}
+$$
 
 </div>
 
@@ -722,7 +770,9 @@ On note $\mathbb{Z}/n\mathbb{Z}$ l'ensemble des classes d'équivalence modulo $n
 
 On peut définir sur $\mathbb{Z}/n\mathbb{Z}$ les lois internes suivantes :
 
-$$\overline{a} + \overline{b} = \overline{a + b}, \qquad \overline{a} \times \overline{b} = \overline{ab}$$
+$$
+\overline{a} + \overline{b} = \overline{a + b}, \qquad \overline{a} \times \overline{b} = \overline{ab}
+$$
 
 Alors $(\mathbb{Z}/n\mathbb{Z}, +, \times)$ est un **anneau commutatif**.
 
@@ -784,7 +834,9 @@ $(\mathbb{Z}/n\mathbb{Z}, +)$ est un **groupe cyclique d'ordre $n$** ; ses gén�
 
 $\mathbb{Z}/n\mathbb{Z} = &#92;&#123;\overline{0}, \overline{1}, \dots, \overline{n-1}&#92;&#125;$ est engendré par $\overline{1}$ (notation additive). Soit $q \in \mathbb{Z}$ et $\overline{q}$ sa classe ; posons $d = q \wedge n$, $n = n'd$ et $q = dq'$ avec $q' \wedge n' = 1$. Alors
 
-$$k\overline{q} = \overline{0} \iff \overline{kq} = \overline{0} \iff n \mid kq \iff n' \mid q'k \iff n' \mid k$$
+$$
+k\overline{q} = \overline{0} \iff \overline{kq} = \overline{0} \iff n \mid kq \iff n' \mid q'k \iff n' \mid k
+$$
 
 (d'après Gauss, car $n' \wedge q' = 1$, la réciproque étant vraie). L'ordre de $\overline{q}$ est donc $n'$ ; $\overline{q}$ est générateur de $\mathbb{Z}/n\mathbb{Z}$ si et seulement si son ordre est $n$, c'est-à-dire $n' = n$, soit $d = 1$. Les générateurs sont donc les $\overline{q}$ tels que $q \wedge n = 1$.
 
@@ -850,7 +902,9 @@ Si $G$ est un groupe cyclique d'ordre $n$ ($n \geq 2$), alors $G$ est isomorphe 
 
 Écrivons $G = &#92;&#123;1, a, \dots, a^{n-1}&#92;&#125;$ et définissons $\varphi : \mathbb{Z}/n\mathbb{Z} \to G$ par $\varphi(\overline{i}) = a^i$. Si $i \equiv q \pmod{n}$, c'est-à-dire $i = q + kn$ avec $k \in \mathbb{Z}$, alors $a^i = a^{q + kn} = a^q (a^n)^k = a^q$ car $a$ est d'ordre $n$ : $\varphi$ est bien définie ($\varphi(\overline{q})$ est strictement indépendant du choix du représentant). C'est un morphisme de groupes :
 
-$$\varphi(\overline{i} + \overline{q}) = \varphi(\overline{i + q}) = a^{i+q} = a^i a^q = \varphi(\overline{i})\,\varphi(\overline{q})$$
+$$
+\varphi(\overline{i} + \overline{q}) = \varphi(\overline{i + q}) = a^{i+q} = a^i a^q = \varphi(\overline{i})\,\varphi(\overline{q})
+$$
 
 Injectivité : soit $\overline{q} \in \ker \varphi$, c'est-à-dire $a^q = 1$ ; or $n \mid q$ car $a$ est d'ordre $n$, donc $\overline{q} = \overline{0}$ et $\ker \varphi = &#92;&#123;\overline{0}&#92;&#125;$. Enfin $\varphi$ est bijective car $\operatorname{Card} \mathbb{Z}/n\mathbb{Z} = \operatorname{Card} G = n$ : c'est un isomorphisme de $\mathbb{Z}/n\mathbb{Z}$ sur $G$.
 
@@ -870,7 +924,9 @@ Une racine $n$-ième de l'unité est dite **primitive** si elle est génératric
 
 $i = e^{2i\pi/4}$ est une racine primitive $4^{\text{e}}$ ; $1$ et $-1$ ne le sont pas. Les racines primitives $n$-ièmes de l'unité sont les
 
-$$e^{2ik\pi/n} \quad \text{avec } k \wedge n = 1$$
+$$
+e^{2ik\pi/n} \quad \text{avec } k \wedge n = 1
+$$
 
 </div>
 
@@ -880,7 +936,9 @@ $$e^{2ik\pi/n} \quad \text{avec } k \wedge n = 1$$
 
 Soit $\omega = e^{2i\pi/n}$ une racine $n$-ième de l'unité, et écrivons $\omega = \varphi(\overline{q})$ via l'isomorphisme ci-dessus. Alors
 
-$$\omega^k = 1 \iff \varphi(k\overline{q}) = 1 \iff k\overline{q} = \overline{0} \iff n \mid kq$$
+$$
+\omega^k = 1 \iff \varphi(k\overline{q}) = 1 \iff k\overline{q} = \overline{0} \iff n \mid kq
+$$
 
 Donc $\omega$ est d'ordre $n$ (c'est-à-dire primitive) si et seulement si $\overline{q}$ est générateur de $(\mathbb{Z}/n\mathbb{Z}, +)$, c'est-à-dire $q \wedge n = 1$.
 
@@ -902,7 +960,9 @@ Un nombre est divisible par $3$ si et seulement si la somme de ses chiffres est 
 
 Écrivons $n = a_0 + 10 a_1 + 10^2 a_2 + \dots + 10^k a_k$ en base $10$, et $S = a_0 + a_1 + \dots + a_k$. Comme $10 \equiv 1 \pmod{3}$, on a
 
-$$n \equiv a_0 + a_1 + \dots + a_k = S \pmod{3}$$
+$$
+n \equiv a_0 + a_1 + \dots + a_k = S \pmod{3}
+$$
 
 donc $3 \mid n \iff n \equiv 0 \pmod{3} \iff S \equiv 0 \pmod{3}$, c'est-à-dire $3 \mid S$.
 
@@ -938,7 +998,9 @@ $n = \overline{a_k \dots a_1 a_0}$ est divisible par $11$ si et seulement si $a_
 
 Avec $n = a_0 + 10 a_1 + \dots + 10^k a_k$ et $10 \equiv -1 \pmod{11}$ :
 
-$$n \equiv a_0 - a_1 + a_2 - \dots + (-1)^k a_k \pmod{11}$$
+$$
+n \equiv a_0 - a_1 + a_2 - \dots + (-1)^k a_k \pmod{11}
+$$
 
 donc $11 \mid n \iff 11 \mid \sum&#95;{i=0}^{k} (-1)^i a_i$.
 
@@ -964,7 +1026,9 @@ $n = a_0 + 10 a_1 + 100(a_2 + 10 a_3 + \dots)$ donc $n \equiv a_0 + 10 a_1 = \ov
 
 <span class="bloc-titre">Exemple</span>
 
-$$173 = 10^2 + 7 \times 10 + 3 \equiv 1 + 7 + 3 = 11 \equiv 2 \pmod{9}$$
+$$
+173 = 10^2 + 7 \times 10 + 3 \equiv 1 + 7 + 3 = 11 \equiv 2 \pmod{9}
+$$
 
 donc $173 \equiv 2 \pmod{9}$.
 
@@ -1049,7 +1113,7 @@ donc $173 \equiv 2 \pmod{9}$.
 <li>Soit $G$ un groupe fini et $a$ un élément d'ordre $n$. Montrer que $a^d$ est d'ordre $\dfrac{n}{n \wedge d}$. En déduire les sous-groupes d'un groupe d'ordre $p$ premier.</li>
 <li>Soit $F$ et $H$ deux sous-groupes d'un groupe $G$, d'ordres respectifs $r$ et $s$. Montrer que si $r \wedge s = 1$ alors $F \cap H = &#92;&#123;e&#92;&#125;$. On suppose de plus $G$ abélien : montrer que si $x$ est d'ordre $r$ et $y$ d'ordre $s$, alors $xy$ est d'ordre $rs$. Contre-exemple si $r$ et $s$ ne sont pas premiers entre eux.</li>
 <li>Résoudre
-$$\begin{cases} x + y = 10 \\ x \vee y = 21 \end{cases} \qquad \text{et} \qquad \begin{cases} x \wedge y = 24 \\ x \vee y = 2160 \end{cases}$$</li>
+$\begin{cases} x + y = 10 \\ x \vee y = 21 \end{cases} \qquad \text{et} \qquad \begin{cases} x \wedge y = 24 \\ x \vee y = 2160 \end{cases}$</li>
 <li>Montrer que si $p$ est un nombre premier, alors $p \mid \dbinom{p}{k}$ pour $1 \leq k \leq p-1$.</li>
 <li>On suppose que $n$ admet une décomposition en facteurs premiers de la forme $n = p^a q^b r^c$. On suppose que $np^3$ a 18 diviseurs de plus que $n$, que $nq$ a 8 diviseurs de plus que $n$, et que $nr$ a 12 diviseurs de plus que $n$. Calculer $a$, $b$, $c$.</li>
 <li>On veut décomposer $n!$ en facteurs premiers :
@@ -1074,15 +1138,15 @@ $$\begin{cases} x + y = 10 \\ x \vee y = 21 \end{cases} \qquad \text{et} \qquad 
 <li>Soit $p$ premier. Quels sont les éléments de $\mathbb{Z}/p\mathbb{Z}$ qui sont leur propre inverse ? En déduire le théorème de Wilson : « $p$ est premier si et seulement si $(p-1)! + 1 \equiv 0 \ [p]$ ».</li>
 <li>Montrer que si $p$ est premier et ne divise pas $a$, alors $a^{p-1} \equiv 1 \ [p]$ (petit théorème de Fermat). Montrer que la réciproque est fausse.</li>
 <li>Soit $m$ et $n$ deux entiers positifs non nuls, et $f$ l'application qui à une classe $C$ de $\mathbb{Z}/nm\mathbb{Z}$ associe le couple des classes respectives dans $\mathbb{Z}/n\mathbb{Z}$ et $\mathbb{Z}/m\mathbb{Z}$ d'un représentant $x$ de $C$ :
-$$f : \mathbb{Z}/nm\mathbb{Z} \to \mathbb{Z}/n\mathbb{Z} \times \mathbb{Z}/m\mathbb{Z}, \qquad C = \overline{x} \mapsto (\overline{x},\ \overline{x})$$
+$f : \mathbb{Z}/nm\mathbb{Z} \to \mathbb{Z}/n\mathbb{Z} \times \mathbb{Z}/m\mathbb{Z}, \qquad C = \overline{x} \mapsto (\overline{x},\ \overline{x})$
 <ol>
 <li>Montrer que $f$ est bien définie ainsi.</li>
 <li>Montrer que $f$ est un isomorphisme de groupes si $m$ et $n$ sont premiers entre eux.</li>
 <li>Montrer que si $m$ et $n$ sont premiers entre eux et si $a$ et $b$ sont deux entiers relatifs donnés, le système suivant a une unique solution modulo $nm$ (théorème chinois) :
-$$\begin{cases} x \equiv a \ [n] \\ x \equiv b \ [m] \end{cases}$$
+$\begin{cases} x \equiv a \ [n] \\ x \equiv b \ [m] \end{cases}$
 Trouver une expression de $f^{-1}$.</li>
 <li>Résoudre les systèmes :
-$$\begin{cases} x \equiv 4 \ [7] \\ x \equiv 9 \ [11] \end{cases} \qquad \text{et} \qquad \begin{cases} x \equiv 1 \ [8] \\ x \equiv 3 \ [6] \end{cases}$$</li>
+$\begin{cases} x \equiv 4 \ [7] \\ x \equiv 9 \ [11] \end{cases} \qquad \text{et} \qquad \begin{cases} x \equiv 1 \ [8] \\ x \equiv 3 \ [6] \end{cases}$</li>
 <li>Résoudre alors le problème horrible suivant : sur un bateau il y a 19 pirates et un cuisinier (chinois !). Un trésor doit être réparti en parts égales entre les pirates, et les pièces restantes doivent revenir au cuisinier, qui recevrait alors 3 pièces. Mais une dispute éclate et 6 pirates sont tués : le cuisinier est alors en droit de recevoir 4 pièces. Hélas une tempête emporte 7 pirates (mais pas le cuisinier ni le trésor !) : le cuisinier doit alors recevoir 5 pièces. Combien touchera-t-il au minimum s'il décide d'empoisonner les 6 survivants ?</li>
 </ol>
 </li>
@@ -1118,7 +1182,9 @@ $$\begin{cases} x \equiv 4 \ [7] \\ x \equiv 9 \ [11] \end{cases} \qquad \text{e
 
 - 1ère étape : $r_0 := a$, $r_1 := b$ ;
 - 2ème étape : pour $i \geq 1$, tant que $r_i$ est non nul, calculer $r&#95;{i+1}$ tel que
-$$r_{i-1} = r_i\, q_i + r_{i+1} \qquad \text{et} \qquad 0 \leq r_{i+1} < r_i$$
+$$
+r_{i-1} = r_i\, q_i + r_{i+1} \qquad \text{et} \qquad 0 \leq r_{i+1} < r_i
+$$
 
 On note $r_k$ le dernier reste non nul ; on rappelle que $r_k = \operatorname{pgcd}(a, b)$.
 
@@ -1126,10 +1192,10 @@ On note $r_k$ le dernier reste non nul ; on rappelle que $r_k = \operatorname{pg
 <li>Montrer à l'aide de cet algorithme que deux termes consécutifs de la suite de Fibonacci sont premiers entre eux. (Rappel : la suite de Fibonacci est définie par $F_0 = 0$, $F_1 = 1$, et pour $i \geq 1$ : $F&#95;{i+1} = F&#95;{i-1} + F_i$.)</li>
 <li>Montrer que $r_k \geq F_2$ et en déduire, à l'aide d'une récurrence, que $b \geq F&#95;{k+1}$.</li>
 <li>On rappelle que
-$$F_n = \frac{1}{\sqrt{5}}\big(\alpha^n - \beta^n\big), \qquad \alpha = \frac{1+\sqrt{5}}{2}, \quad \beta = \frac{1-\sqrt{5}}{2}$$
+$F_n = \frac{1}{\sqrt{5}}\big(\alpha^n - \beta^n\big), \qquad \alpha = \frac{1+\sqrt{5}}{2}, \quad \beta = \frac{1-\sqrt{5}}{2}$
 Montrer que $F&#95;{k+1} \geq \alpha^{k-1}$ et en déduire que $k - 1 \leq 5\log&#95;{10} b$ (le nombre d'étapes de l'algorithme d'Euclide est majoré par 5 fois le nombre de chiffres de l'écriture décimale de $b$).</li>
 <li>**Coefficients de Bézout.** On introduit, pour $i \leq k$, les quantités $u_i$ et $v_i$ définies par $u_0 = v_1 := 1$, $u_1 = v_0 := 0$ et la formule de récurrence
-$$\begin{cases} u_{i+1} = u_{i-1} - q_i\, u_i \\ v_{i+1} = v_{i-1} - q_i\, v_i \end{cases}$$
+$\begin{cases} u&#95;{i+1} = u&#95;{i-1} - q_i&#92;&#44; u_i \\ v&#95;{i+1} = v&#95;{i-1} - q_i&#92;&#44; v_i \end{cases}$
 Montrer que, pour tout $i \geq 0$, $r_i = u_i&#92;&#44; a + v_i&#92;&#44; b$, et que $\operatorname{pgcd}(a, b) = u_k&#92;&#44; a + v_k&#92;&#44; b$.</li>
 </ol>
 

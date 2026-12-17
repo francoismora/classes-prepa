@@ -179,7 +179,7 @@ $$
 \iint_{K_1} f(x,y) dxdy = \iint_{K_1} dxdy = \int_a^b ( \varphi_2(x) - \varphi_1(x) ) dx \quad (1^{\text{ère}} \text{ formule}) = \text{aire de } K_1
 $$
 
-De même, $\text{aire}(K_2) = \iint_{K_2} dxdy$.
+De même, $\text{aire}(K_2) = \iint&#95;{K_2} dxdy$.
 
 </div>
 
@@ -318,7 +318,7 @@ $$
 
 <span class="bloc-titre">Remarque</span>
 
-$z \mapsto f(x,y,z)$ est continue sur $[\varphi_1(x,y), \varphi_2(x,y)]$, donc $\int_{\varphi_1(x,y)}^{\varphi_2(x,y)} f(x,y,z) dz$ est définie. On montrerait de plus que $(x,y) \mapsto \int_{\varphi_1(x,y)}^{\varphi_2(x,y)} f(x,y,z) dz$ est continue, donc intégrable sur $D$.
+$z \mapsto f(x,y,z)$ est continue sur $[\varphi_1(x,y), \varphi_2(x,y)]$, donc $\int&#95;{\varphi_1(x,y)}^{\varphi_2(x,y)} f(x,y,z) dz$ est définie. On montrerait de plus que $(x,y) \mapsto \int&#95;{\varphi_1(x,y)}^{\varphi_2(x,y)} f(x,y,z) dz$ est continue, donc intégrable sur $D$.
 
 </div>
 
@@ -554,47 +554,35 @@ Calculer $\iiint_D (x^2 + y^2 + z^2)^{-1/2} dxdydz$ sur $D$ : partie de l'espace
 
 <li>Calculer $\iint_K \sin(\frac{\pi x}{2y}) dxdy$ avec :
 
-$$
-K = { 1 \le x \le 4,\ \sqrt{x} \le y \le x,\ y \le 2 }
-$$
+$K = { 1 \le x \le 4,\ \sqrt{x} \le y \le x,\ y \le 2 }$
 
 </li>
 
 <li>Calculer l'aire du domaine $K$ défini par :
 
-$$
-K = { x^2 + y^2 - x \le 0,\ x^2 + y^2 - y \ge 0 }
-$$
+$K = { x^2 + y^2 - x \le 0,\ x^2 + y^2 - y \ge 0 }$
 
 </li>
 
 <li>Calculer $\iint_K (y - x) dxdy$ avec :
 
-$$
-K = { \tfrac{1}{2}x + 4 \ge y \ge \tfrac{1}{2}x - 1,\ -\tfrac{2}{3}x + 5 \ge y \ge -\tfrac{2}{3}x + 1 }
-$$
+$K = { \tfrac{1}{2}x + 4 \ge y \ge \tfrac{1}{2}x - 1,\ -\tfrac{2}{3}x + 5 \ge y \ge -\tfrac{2}{3}x + 1 }$
 
 </li>
 
 <li>Calculer l'aire du domaine $K$ défini par :
 
-$$
-K = { x^2 + y^2 \le 4,\ xy \ge 1 }
-$$
+$K = { x^2 + y^2 \le 4,\ xy \ge 1 }$
 
 </li>
 
 <li>On considère les domaines :
 
-$$
-Q(R) = { x^2 + y^2 \le R^2,\ x \ge 0,\ y \ge 0 } \quad \text{et} \quad C(R) = { 0 \le x \le R,\ 0 \le y \le R }
-$$
+$Q(R) = { x^2 + y^2 \le R^2,\ x \ge 0,\ y \ge 0 } \quad \text{et} \quad C(R) = { 0 \le x \le R,\ 0 \le y \le R }$
 
 et les intégrales suivantes :
 
-$$
-I(R) = \int_0^R e^{-x^2} dx,\quad J(R) = \iint_{Q(R)} e^{-x^2 - y^2} dxdy,\quad K(R) = \iint_{C(R)} e^{-x^2 - y^2} dxdy
-$$
+$I(R) = \int_0^R e^{-x^2} dx,\quad J(R) = \iint&#95;{Q(R)} e^{-x^2 - y^2} dxdy,\quad K(R) = \iint&#95;{C(R)} e^{-x^2 - y^2} dxdy$
 
 a) Calculer $J(R)$.
 
@@ -606,9 +594,7 @@ c) Justifier l'existence et calculer $I = \int_0^{+\infty} e^{-x^2} dx$.
 
 <li>Calculer $\iint_K \frac{dxdy}{\sqrt{1 - x^2 - y^2}}$ avec :
 
-$$
-K = { (x,y) \mid x^2 + y^2 - x \le 0 }
-$$
+$K = { (x,y) \mid x^2 + y^2 - x \le 0 }$
 
 </li>
 
@@ -620,9 +606,7 @@ $$
 
 <li>Calculer le volume de :
 
-$$
-K = { (x,y,z) \mid (x^2 + y^2 - 2Rx \le 0) \wedge (0 \le z \le \sqrt{x^2 + y^2}) }
-$$
+$K = { (x,y,z) \mid (x^2 + y^2 - 2Rx \le 0) \wedge (0 \le z \le \sqrt{x^2 + y^2}) }$
 
 </li>
 
@@ -632,9 +616,7 @@ $$
 
 <li>Calculer l'aire intérieure aux deux ellipses d'équations :
 
-$$
-\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1 \quad \text{et} \quad \frac{x^2}{b^2} + \frac{y^2}{a^2} = 1
-$$
+$\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1 \quad \text{et} \quad \frac{x^2}{b^2} + \frac{y^2}{a^2} = 1$
 
 </li>
 

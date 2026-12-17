@@ -70,9 +70,13 @@ Soient $P = (a_n)&#95;{n \in \mathbb{N}}$ et $Q = (b_n)&#95;{n \in \mathbb{N}}$ 
 
 On définit sur $\mathbb{K}[X]$ les deux lois :
 
-$$P + Q = (c_n)_{n \in \mathbb{N}}, \qquad c_n = a_n + b_n$$
+$$
+P + Q = (c_n)_{n \in \mathbb{N}}, \qquad c_n = a_n + b_n
+$$
 
-$$P \times Q = (d_n)_{n \in \mathbb{N}}, \qquad d_n = \sum_{p+q=n} a_p\, b_q = \sum_{p=0}^{n} a_p\, b_{n-p}$$
+$$
+P \times Q = (d_n)_{n \in \mathbb{N}}, \qquad d_n = \sum_{p+q=n} a_p\, b_q = \sum_{p=0}^{n} a_p\, b_{n-p}
+$$
 
 </div>
 
@@ -82,7 +86,9 @@ $$P \times Q = (d_n)_{n \in \mathbb{N}}, \qquad d_n = \sum_{p+q=n} a_p\, b_q = \
 
 C'est le produit usuel :
 
-$$(a_3 X^3 + a_2 X^2 + a_1 X + a_0)(b_1 X + b_0) = a_3 b_1 X^4 + (a_3 b_0 + a_2 b_1) X^3 + (a_2 b_0 + a_1 b_1) X^2 + (a_1 b_0 + a_0 b_1) X + a_0 b_0$$
+$$
+(a_3 X^3 + a_2 X^2 + a_1 X + a_0)(b_1 X + b_0) = a_3 b_1 X^4 + (a_3 b_0 + a_2 b_1) X^3 + (a_2 b_0 + a_1 b_1) X^2 + (a_1 b_0 + a_0 b_1) X + a_0 b_0
+$$
 
 </div>
 
@@ -116,13 +122,19 @@ $\times$ est commutative car $\sum&#95;{k=0}^{n} a_k b&#95;{n-k} = \sum&#95;{k'=
 
 $\times$ est associative : soient $P = (a_n)$, $Q = (b_n)$, $R = (c_n)$ dans $\mathbb{K}[X]$, et posons $PQ = (d_n)$, $(QR) = (e_n)$, $P(QR) = (f_n)$, $(PQ)R = (g_n)$. Alors
 
-$$e_n = \sum_{k+l=n} b_k c_l$$
+$$
+e_n = \sum_{k+l=n} b_k c_l
+$$
 
-$$f_n = \sum_{i+j=n} a_i e_j = \sum_{i+j=n} a_i \Big( \sum_{k+l=j} b_k c_l \Big) = \sum_{\substack{i+j=n \\ k+l=j}} a_i b_k c_l = \sum_{i+k+l=n} a_i b_k c_l$$
+$$
+f_n = \sum_{i+j=n} a_i e_j = \sum_{i+j=n} a_i \Big( \sum_{k+l=j} b_k c_l \Big) = \sum_{\substack{i+j=n \\ k+l=j}} a_i b_k c_l = \sum_{i+k+l=n} a_i b_k c_l
+$$
 
 et de même $g_n = \sum&#95;{i+k+l=n} c_i a_k b_l$ ; en posant $i = l'$, $k = i'$, $l = k'$ :
 
-$$g_n = \sum_{i'+k'+l'=n} a_{i'} b_{k'} c_{l'} = f_n$$
+$$
+g_n = \sum_{i'+k'+l'=n} a_{i'} b_{k'} c_{l'} = f_n
+$$
 
 donc $(PQ)R = P(QR)$.
 
@@ -150,7 +162,9 @@ Pour tout $\lambda \in \mathbb{K}$, on définit $\lambda P$ par $\lambda P = (\l
 
 <span class="bloc-titre">Proposition</span>
 
-$$\lambda(P+Q) = \lambda P + \lambda Q, \qquad (\lambda + \mu)P = \lambda P + \mu P, \qquad 1_{\mathbb{K}} \cdot P = P, \qquad (\lambda\mu)P = \lambda(\mu P), \qquad \lambda(PQ) = (\lambda P)Q$$
+$$
+\lambda(P+Q) = \lambda P + \lambda Q, \qquad (\lambda + \mu)P = \lambda P + \mu P, \qquad 1_{\mathbb{K}} \cdot P = P, \qquad (\lambda\mu)P = \lambda(\mu P), \qquad \lambda(PQ) = (\lambda P)Q
+$$
 
 On dit que $(\mathbb{K}[X], +, \times, \cdot)$ est une **$\mathbb{K}$-algèbre**.
 
@@ -160,13 +174,17 @@ On dit que $(\mathbb{K}[X], +, \times, \cdot)$ est une **$\mathbb{K}$-algèbre**
 
 On désigne par $X$ le polynôme $(0, 1, \dots) = (a_n)$.
 
-$$X^2 = X \times X = (d_n), \qquad d_n = \sum_{k=0}^{n} a_k a_{n-k} = a_1 a_{n-1} \text{ pour } n \geq 1, \qquad d_0 = 0$$
+$$
+X^2 = X \times X = (d_n), \qquad d_n = \sum_{k=0}^{n} a_k a_{n-k} = a_1 a_{n-1} \text{ pour } n \geq 1, \qquad d_0 = 0
+$$
 
 (car $a_0 = 0$ et $a_k = 0$ si $k \neq 1$) : ainsi $d_n = 0$ sauf si $n = 2$, et $X^2 = (0, 0, 1, \dots)$.
 
 Par récurrence :
 
-$$X^n = (\underbrace{0, \dots, 0}_{n \text{ zéros}}, 1, 0, \dots)$$
+$$
+X^n = (\underbrace{0, \dots, 0}_{n \text{ zéros}}, 1, 0, \dots)
+$$
 
 <div class="bloc propriete" markdown="1">
 
@@ -174,7 +192,9 @@ $$X^n = (\underbrace{0, \dots, 0}_{n \text{ zéros}}, 1, 0, \dots)$$
 
 Tout polynôme $P = (a_n)&#95;{n \in \mathbb{N}} \in \mathbb{K}[X]$ s'écrit
 
-$$P = \sum_{k \in \mathbb{N}} a_k X^k$$
+$$
+P = \sum_{k \in \mathbb{N}} a_k X^k
+$$
 
 et l'écriture est **unique**.
 
@@ -189,7 +209,9 @@ $\sum&#95;{k \in \mathbb{N}} a_k X^k$ désigne la somme finie $S = 0$ si $P = 0$
 - si $P = 0$ : $P = \sum&#95;{k \in \mathbb{N}} 0&#92;&#44; X^k$ ;
 - si $P \neq 0$, soit $p = \deg P$ :
 
-$$P = (a_0, a_1, \dots, a_p, 0, \dots) = (a_0, 0, \dots) + a_1 (0, 1, 0, \dots) + \dots + a_p (\underbrace{0, \dots, 0}_{p \text{ zéros}}, 1, 0, \dots) = a_0 X^0 + a_1 X^1 + \dots + a_p X^p$$
+$$
+P = (a_0, a_1, \dots, a_p, 0, \dots) = (a_0, 0, \dots) + a_1 (0, 1, 0, \dots) + \dots + a_p (\underbrace{0, \dots, 0}_{p \text{ zéros}}, 1, 0, \dots) = a_0 X^0 + a_1 X^1 + \dots + a_p X^p
+$$
 
 </div>
 
@@ -199,7 +221,9 @@ $$P = (a_0, a_1, \dots, a_p, 0, \dots) = (a_0, 0, \dots) + a_1 (0, 1, 0, \dots) 
 
 Si $P = \sum&#95;{k \in \mathbb{N}} a_k X^k = \sum&#95;{i \in \mathbb{N}} b_i X^i$ (les deux sommes désignant une somme finie), écrivons $P = \sum&#95;{k=0}^{p} a_k X^k = \sum&#95;{i=0}^{q} b_i X^i$. Soit $m = \min(p, q)$ ; supposons par exemple $m = p$. Alors
 
-$$\sum_{k=0}^{m} a_k X^k - \sum_{i=0}^{m} b_i X^i - \sum_{i=m+1}^{q} b_i X^i = 0, \qquad \text{soit} \qquad \sum_{i=0}^{m} (a_i - b_i) X^i - \sum_{i=m+1}^{q} b_i X^i = 0$$
+$$
+\sum_{k=0}^{m} a_k X^k - \sum_{i=0}^{m} b_i X^i - \sum_{i=m+1}^{q} b_i X^i = 0, \qquad \text{soit} \qquad \sum_{i=0}^{m} (a_i - b_i) X^i - \sum_{i=m+1}^{q} b_i X^i = 0
+$$
 
 Le polynôme $S = (a_0 - b_0, \dots, a_m - b_m, -b&#95;{m+1}, \dots, -b_q, 0, \dots)$ est nul, donc $\forall i \leq m,\ a_i = b_i$ ; $\forall i \geq m+1,\ b_i = 0$ ; or $\forall i \geq m+1,\ a_i = 0$. Finalement $\forall i \in \mathbb{N},\ a_i = b_i$.
 
@@ -227,11 +251,15 @@ On écrira désormais un polynôme $P = \sum&#95;{k=0}^{n} a_k X^k$ :
 
 <span class="bloc-titre">Proposition</span>
 
-$$\deg(P + Q) \leq \max(\deg P, \deg Q)$$
+$$
+\deg(P + Q) \leq \max(\deg P, \deg Q)
+$$
 
 avec **égalité** si $\deg P \neq \deg Q$, et
 
-$$\deg(PQ) = \deg P + \deg Q$$
+$$
+\deg(PQ) = \deg P + \deg Q
+$$
 
 (avec les conventions usuelles, notamment $\deg 0 = -\infty$).
 
@@ -247,7 +275,9 @@ Supposons $\deg P < \deg Q = q$ : alors $c_q = a_q + b_q = b_q$ car $a_q = 0$ (c
 
 **2) deg$(PQ)$.** Si $P = 0$ ou $Q = 0$, $PQ = 0$. Si $P$ et $Q$ sont non nuls, soient $p = \deg P$ et $q = \deg Q$. Si $n > p + q$, $c_n = 0$. Et
 
-$$c_{p+q} = \sum_{k=0}^{p+q} a_k b_{p+q-k}$$
+$$
+c_{p+q} = \sum_{k=0}^{p+q} a_k b_{p+q-k}
+$$
 
 : si $k > p$, $a_k = 0$ ; si $p + q - k > q$, $b&#95;{p+q-k} = 0$. Il reste $c&#95;{p+q} = a_p b_q$. Or $a_p \neq 0$, $b_q \neq 0$ et $a_p, b_q \in \mathbb{K}$ : $\mathbb{K}$ étant un corps est intègre, donc $a_p b_q \neq 0$. Ainsi $c&#95;{p+q} \neq 0$ et $\deg(PQ) \geq p + q$, d'où l'égalité.
 
@@ -317,7 +347,9 @@ Réciproquement, si $P$ est inversible dans $\mathbb{K}[X]$, il existe $Q \in \m
 
 Soit $(A, B) \in \mathbb{K}[X]^2$, avec $B \neq 0$ : alors il existe un unique couple $(Q, R)$ tel que
 
-$$A = BQ + R \qquad \text{et} \qquad \deg R < \deg B$$
+$$
+A = BQ + R \qquad \text{et} \qquad \deg R < \deg B
+$$
 
 </div>
 
@@ -327,11 +359,15 @@ $$A = BQ + R \qquad \text{et} \qquad \deg R < \deg B$$
 
 **Unicité.** Si $A = BQ + R = BQ' + R'$, alors $B(Q - Q') = R' - R$. Si $Q = Q'$, alors $R = R'$. Sinon :
 
-$$\deg\big(B(Q - Q')\big) = \deg B + \deg(Q - Q') \geq \deg B$$
+$$
+\deg\big(B(Q - Q')\big) = \deg B + \deg(Q - Q') \geq \deg B
+$$
 
 (car $\deg B \in \mathbb{N}$ puisque $B \neq 0$, et $\deg(Q - Q') \in \mathbb{N}$), tandis que
 
-$$\deg(R' - R) \leq \max(\deg R', \deg(-R)) \leq \max(\deg R', \deg R) < \deg B$$
+$$
+\deg(R' - R) \leq \max(\deg R', \deg(-R)) \leq \max(\deg R', \deg R) < \deg B
+$$
 
 d'où $\deg(R' - R) < \deg B \leq \deg\big(B(Q - Q')\big)$, ce qui est absurde.
 
@@ -341,15 +377,21 @@ d'où $\deg(R' - R) < \deg B \leq \deg\big(B(Q - Q')\big)$, ce qui est absurde.
 - si $A \neq 0$ et $\deg A < \deg B$, le couple $(0, A)$ convient ;
 - si $\deg A \geq \deg B = p$, posons $R_0 = A$ et
 
-$$R_1 = A - \frac{a_n}{b_p}\, B\, X^{n-p}$$
+$$
+R_1 = A - \frac{a_n}{b_p}\, B\, X^{n-p}
+$$
 
 (c'est un polynôme car $b_p \neq 0$ et $n \geq p$), c'est-à-dire
 
-$$R_1 = \Big(a_{n-1} - \frac{a_n}{b_p} b_{p-1}\Big) X^{n-1} + \Big(a_{n-2} - \frac{a_n}{b_p} b_{p-2}\Big) X^{n-2} + \dots + \Big(a_{n-p} - \frac{a_n}{b_p} b_0\Big) X^{n-p} + a_{n-p-1} X^{n-p-1} + \dots + a_0$$
+$$
+R_1 = \Big(a_{n-1} - \frac{a_n}{b_p} b_{p-1}\Big) X^{n-1} + \Big(a_{n-2} - \frac{a_n}{b_p} b_{p-2}\Big) X^{n-2} + \dots + \Big(a_{n-p} - \frac{a_n}{b_p} b_0\Big) X^{n-p} + a_{n-p-1} X^{n-p-1} + \dots + a_0
+$$
 
 et $\deg R_1 < \deg A$. En réitérant le procédé à $R_1$, on trouve $R_2$ tel que $\deg R_2 < \deg R_1 < \deg A$ : au bout d'un nombre fini d'étapes (au plus $n - p + 1$), on obtient $\deg R_k < \deg B$, avec
 
-$$A = B Q_1 + R_1, \quad R_1 = B Q_2 + R_2, \quad \dots, \quad R_{k-1} = B Q_k + R_k$$
+$$
+A = B Q_1 + R_1, \quad R_1 = B Q_2 + R_2, \quad \dots, \quad R_{k-1} = B Q_k + R_k
+$$
 
 d'où $A = B(Q_1 + Q_2 + \dots + Q_k) + R_k$ et $\deg R_k < \deg B$.
 
@@ -486,11 +528,15 @@ Ainsi $I = B&#92;&#44;\mathbb{K}[X]$ : tout idéal de $\mathbb{K}[X]$ est princi
 
 Soit $(P_1, \dots, P_n) \in \mathbb{K}[X]^n$. Alors
 
-$$P_1 \mathbb{K}[X] + P_2 \mathbb{K}[X] + \dots + P_n \mathbb{K}[X]$$
+$$
+P_1 \mathbb{K}[X] + P_2 \mathbb{K}[X] + \dots + P_n \mathbb{K}[X]
+$$
 
 est un idéal de $\mathbb{K}[X]$, comme somme d'idéaux de $\mathbb{K}[X]$ ; comme $\mathbb{K}[X]$ est principal, il existe $D \in \mathbb{K}[X]$ tel que
 
-$$P_1 \mathbb{K}[X] + \dots + P_n \mathbb{K}[X] = D\, \mathbb{K}[X]$$
+$$
+P_1 \mathbb{K}[X] + \dots + P_n \mathbb{K}[X] = D\, \mathbb{K}[X]
+$$
 
 $D$ est un diviseur commun des $P_i$, et c'est un plus grand diviseur. $D$ s'appelle le **PGCD** de $P_1, \dots, P_n$. $D$ est défini à une constante près.
 
@@ -512,7 +558,9 @@ $D&#92;&#44;\mathbb{K}[X] = P_1\mathbb{K}[X] + \dots + P_n\mathbb{K}[X]$, donc $
 
 Si $D'$ est un diviseur commun des $P_i$, alors $P_i = Q_i D'$. Mais $D \in D&#92;&#44;\mathbb{K}[X]$, d'où
 
-$$D = P_1 R_1 + P_2 R_2 + \dots + P_n R_n = D'(Q_1 R_1 + Q_2 R_2 + \dots + Q_n R_n), \qquad R_i \in \mathbb{K}[X]$$
+$$
+D = P_1 R_1 + P_2 R_2 + \dots + P_n R_n = D'(Q_1 R_1 + Q_2 R_2 + \dots + Q_n R_n), \qquad R_i \in \mathbb{K}[X]
+$$
 
 donc $D' \mid D$ : $D$ est bien un plus grand diviseur commun.
 
@@ -534,7 +582,9 @@ Les règles de calcul sont les mêmes que sur $\mathbb{Z}$ :
 
 <span class="bloc-titre">Proposition</span>
 
-$$\forall \alpha \in \mathbb{K}^*,\ \forall \beta \in \mathbb{K}^*, \qquad (A \wedge B) = (B \wedge \alpha A - \beta B)$$
+$$
+\forall \alpha \in \mathbb{K}^*,\ \forall \beta \in \mathbb{K}^*, \qquad (A \wedge B) = (B \wedge \alpha A - \beta B)
+$$
 
 </div>
 
@@ -552,7 +602,9 @@ Posons $D = A \wedge B$ et $D' = B \wedge \alpha A - \beta B$. $D \mid A$ et $D 
 
 Si $A = BQ + R$, avec $(Q, R)$ quotient et reste de la division euclidienne de $A$ par $B$ ($B \neq 0$), alors
 
-$$(A \wedge B) = (B \wedge R)$$
+$$
+(A \wedge B) = (B \wedge R)
+$$
 
 </div>
 
@@ -598,7 +650,9 @@ On dit que $P_1, \dots, P_n$ sont **premiers entre eux** (dans leur ensemble) si
 
 On dit que $P_1, \dots, P_n$ sont **premiers entre eux deux à deux** si
 
-$$\forall (i, j),\ i \neq j \Rightarrow P_i \wedge P_j = 1$$
+$$
+\forall (i, j),\ i \neq j \Rightarrow P_i \wedge P_j = 1
+$$
 
 </div>
 
@@ -616,7 +670,9 @@ $(X^2 - 1,\ X + 1,\ X - 1)$ sont premiers entre eux dans leur ensemble, mais pas
 
 $P_1, P_2, \dots, P_n$ sont premiers entre eux (dans leur ensemble) si et seulement si il existe $(Q_1, \dots, Q_n) \in \mathbb{K}[X]^n$ tel que
 
-$$1 = P_1 Q_1 + P_2 Q_2 + \dots + P_n Q_n$$
+$$
+1 = P_1 Q_1 + P_2 Q_2 + \dots + P_n Q_n
+$$
 
 </div>
 
@@ -666,7 +722,9 @@ La réciproque est vraie : si $P \wedge (P_1 \cdots P_n) = 1$, soit $UP + V(P_1 
 
 Pour tous $n, p \geq 1$ :
 
-$$A \wedge B = 1 \iff A^n \wedge B^p = 1$$
+$$
+A \wedge B = 1 \iff A^n \wedge B^p = 1
+$$
 
 </div>
 
@@ -678,7 +736,9 @@ Si $A \wedge B = 1$, alors $A^n \wedge B = 1$ (proposition 2, avec $B$ et $A, \d
 
 Réciproquement, si $U A^n + V B^p = 1$, comme $n \geq 1$ et $p \geq 1$ :
 
-$$A\,(U A^{n-1}) + (V B^{p-1})\, B = 1$$
+$$
+A\,(U A^{n-1}) + (V B^{p-1})\, B = 1
+$$
 
 </div>
 
@@ -722,7 +782,9 @@ Si $P$ est divisible séparément par $P_1, \dots, P_n$ premiers entre eux deux 
 
 Soit $(P_1, \dots, P_n) \in \mathbb{K}[X]^n$. Alors
 
-$$P_1 \mathbb{K}[X] \cap P_2 \mathbb{K}[X] \cap \dots \cap P_n \mathbb{K}[X]$$
+$$
+P_1 \mathbb{K}[X] \cap P_2 \mathbb{K}[X] \cap \dots \cap P_n \mathbb{K}[X]
+$$
 
 est un idéal de $\mathbb{K}[X]$, comme intersection d'idéaux, donc de la forme $M&#92;&#44;\mathbb{K}[X]$ ($\mathbb{K}[X]$ est principal). $M$ est défini à une constante non nulle près. $M$ est un multiple commun des $P_i$, et c'est un plus petit multiple (pour la relation $\mid$) : on dit que c'est un **PPCM** de $(P_1, \dots, P_n)$. Si $M \neq 0$, il existe un unique PPCM unitaire, et on l'appelle **le PPCM** de $(P_1, \dots, P_n)$.
 
@@ -752,7 +814,9 @@ Les règles de calcul sont les mêmes que sur $\mathbb{Z}$.
 
 Soient $A, B \in \mathbb{K}[X]$ ; posons $D = A \wedge B$, $A = D A'$, $B = D B'$ (avec $A' \wedge B' = 1$). Alors le PPCM de $A$ et $B$ est
 
-$$M = A' B' D \qquad \text{et l'on a} \qquad DM = AB$$
+$$
+M = A' B' D \qquad \text{et l'on a} \qquad DM = AB
+$$
 
 </div>
 
@@ -764,7 +828,9 @@ $D A' B' = A B' = B A'$, donc $D A' B'$ est un multiple commun de $A$ et $B$.
 
 Si $M'$ est un multiple commun de $A$ et $B$ : $A Q_A = M' = B Q_B$, donc $D A' Q_A = D B' Q_B$, d'où $A' Q_A = B' Q_B$. Mais $A' \wedge B' = 1$, donc $A' \mid Q_B$ (théorème de Gauss) : $Q_B = R A'$, d'où
 
-$$M' = B A' R = (D A' B') R$$
+$$
+M' = B A' R = (D A' B') R
+$$
 
 donc $D A' B' \mid M'$ : ainsi $A \vee B = D A' B'$.
 
@@ -854,7 +920,9 @@ $P \mid P_i$ pour un certain $i$, mais $P_i$ est irréductible, donc $P = \alpha
 
 Tout polynôme $P$ de degré $\geq 1$ s'écrit
 
-$$P = \alpha\, P_1^{\alpha_1} P_2^{\alpha_2} \cdots P_n^{\alpha_n}$$
+$$
+P = \alpha\, P_1^{\alpha_1} P_2^{\alpha_2} \cdots P_n^{\alpha_n}
+$$
 
 avec $\alpha \in \mathbb{K}^&#42;$, $\alpha_i \in \mathbb{N}^&#42;$, les $P_i$ irréductibles unitaires de $\mathbb{K}[X]$ deux à deux distincts, et l'écriture est **unique à l'ordre des termes près**.
 
@@ -885,7 +953,9 @@ Tout polynôme $P$ de degré $\geq 1$ admet un diviseur irréductible.
 
 Écrivons $P = \alpha P_1^{\alpha_1} \cdots P_n^{\alpha_n} = \beta Q_1^{\beta_1} \cdots Q_p^{\beta_p}$. Le coefficient dominant de $P$ donne $\alpha = \beta$ (unicité). Posons $\Phi = &#92;&#123;P_i,\ i = 1, \dots, n&#92;&#125;$ et $\Psi = &#92;&#123;Q_j,\ j = 1, \dots, p&#92;&#125;$. Soit $P_i \in \Phi$ : $P_i$ divise le produit des $Q_j^{\beta_j}$, donc (corollaire de la proposition 2) $P_i$ est égal à l'un des $Q_j$ : ainsi $\Phi \subset \Psi$ ; par symétrie, $\Psi \subset \Phi$, donc $\Phi = \Psi$. En posant $p = n$ et en renumérotant les $Q_j$, on peut supposer $Q_i = P_i$ pour $i = 1, \dots, n$, d'où
 
-$$P_1^{\alpha_1} \cdots P_n^{\alpha_n} = P_1^{\beta_1} \cdots P_n^{\beta_n}$$
+$$
+P_1^{\alpha_1} \cdots P_n^{\alpha_n} = P_1^{\beta_1} \cdots P_n^{\beta_n}
+$$
 
 Comme les $P_i$ sont deux à deux distincts, on en déduit $\alpha_i = \beta_i$ pour tout $i$.
 
@@ -906,9 +976,13 @@ $H_n$ : tout polynôme $P$ de degré $\leq n$ admet une décomposition vérifian
 
 <span class="bloc-titre">Exemple</span>
 
-$$X^4 - 1 = (X - 1)(X + 1)(X^2 + 1) \quad \text{dans } \mathbb{R}[X]$$
+$$
+X^4 - 1 = (X - 1)(X + 1)(X^2 + 1) \quad \text{dans } \mathbb{R}[X]
+$$
 
-$$X^4 - 1 = (X - 1)(X + 1)(X - i)(X + i) \quad \text{dans } \mathbb{C}[X]$$
+$$
+X^4 - 1 = (X - 1)(X + 1)(X - i)(X + i) \quad \text{dans } \mathbb{C}[X]
+$$
 
 </div>
 
@@ -977,7 +1051,9 @@ Le reste de la division euclidienne de $P$ par $X - a$ est $\widetilde{P}(a)$.
 $P = (X-a)Q + R$ avec $\deg R < 1$ : $R$ est une constante (éventuellement
 nulle) ; on confond $R$ et $\widetilde{R}$. Alors, pour tout $x$ :
 
-$$\widetilde{P}(x) = (x-a)\,\widetilde{Q}(x) + \widetilde{R}$$
+$$
+\widetilde{P}(x) = (x-a)\,\widetilde{Q}(x) + \widetilde{R}
+$$
 
 En particulier, en $x = a$ :
 $\widetilde{P}(a) = (a-a)&#92;&#44;\widetilde{Q}(a) + \widetilde{R}(a)
@@ -1173,7 +1249,9 @@ racine $z \in \mathbb{C}$, alors $\overline{z}$ est aussi racine.
 $P = \sum&#95;{k=0}^{n} a_k X^k$ et $\widetilde{P}(z) = \sum&#95;{k=0}^{n} a_k z^k = 0$ ;
 en conjuguant et comme $\overline{a_k} = a_k$ (car $P \in \mathbb{R}[X]$) :
 
-$$\sum_{k=0}^{n} a_k \overline{z}^k = 0, \qquad \text{c'est-à-dire } \widetilde{P}(\overline{z}) = 0$$
+$$
+\sum_{k=0}^{n} a_k \overline{z}^k = 0, \qquad \text{c'est-à-dire } \widetilde{P}(\overline{z}) = 0
+$$
 
 </div>
 
@@ -1183,7 +1261,9 @@ $\beta_1, \overline{\beta_1}, \dots, \beta_p, \overline{\beta_p}$ ses racines
 complexes non réelles ($\forall i$, $1 \leq i \leq p$, $\beta_i \neq
 \overline{\beta_i}$). Alors
 
-$$P = a_n (X-\alpha_1)\cdots(X-\alpha_k)(X-\beta_1)(X-\overline{\beta_1})\cdots(X-\beta_p)(X-\overline{\beta_p})$$
+$$
+P = a_n (X-\alpha_1)\cdots(X-\alpha_k)(X-\beta_1)(X-\overline{\beta_1})\cdots(X-\beta_p)(X-\overline{\beta_p})
+$$
 
 $$
 P = a_n (X-\alpha_1)\cdots(X-\alpha_k)\big(X^2 - 2\,\mathrm{Re}(\beta_1)X + |\beta_1|^2\big)\cdots\big(X^2 - 2\,\mathrm{Re}(\beta_p)X + |\beta_p|^2\big)
@@ -1214,7 +1294,9 @@ c'est-à-dire qu'on cherche les racines, puis on regroupe les termes conjugués.
 
 $X^4 + X^2 + 1$ : $j$ et $j^2 = \overline{j}$ sont racines, et
 
-$$X^4 + X^2 + 1 = (X^2 + X + 1)(X^2 - X + 1) = (X^2+1)^2 - X^2$$
+$$
+X^4 + X^2 + 1 = (X^2 + X + 1)(X^2 - X + 1) = (X^2+1)^2 - X^2
+$$
 
 </div>
 
@@ -1242,7 +1324,9 @@ dérivé** le polynôme $P'$ de coefficients $((n+1)a&#95;{n+1})&#95;{n \in \mat
 
 <span class="bloc-titre">Proposition 2</span>
 
-$$(P+Q)' = P' + Q', \qquad (\lambda P)' = \lambda P' \quad (\forall \lambda \in K), \qquad (PQ)' = P'Q + PQ'$$
+$$
+(P+Q)' = P' + Q', \qquad (\lambda P)' = \lambda P' \quad (\forall \lambda \in K), \qquad (PQ)' = P'Q + PQ'
+$$
 
 </div>
 
@@ -1252,13 +1336,19 @@ $$(P+Q)' = P' + Q', \qquad (\lambda P)' = \lambda P' \quad (\forall \lambda \in 
 Si $P$ ou $Q$ est constant, on obtient (2). Sinon, avec
 $P = \sum&#95;{k=0}^{n} a_k X^k$ et $Q = \sum&#95;{i=0}^{p} b_i X^i$ :
 
-$$PQ = \sum_{i=0}^{p+q}\Big(\sum_{j=0}^{i} a_j b_{i-j}\Big)X^i, \qquad
-(PQ)' = \sum_{i=0}^{p+q-1}(i+1)\Big(\sum_{j=0}^{i+1} a_j b_{i+1-j}\Big)X^i$$
+$$
+PQ = \sum_{i=0}^{p+q}\Big(\sum_{j=0}^{i} a_j b_{i-j}\Big)X^i, \qquad
+(PQ)' = \sum_{i=0}^{p+q-1}(i+1)\Big(\sum_{j=0}^{i+1} a_j b_{i+1-j}\Big)X^i
+$$
 
-$$P' = \sum_{i=0}^{p-1}(i+1)a_{i+1}X^i, \qquad Q' = \sum_{i=0}^{q-1}(i+1)b_{i+1}X^i$$
+$$
+P' = \sum_{i=0}^{p-1}(i+1)a_{i+1}X^i, \qquad Q' = \sum_{i=0}^{q-1}(i+1)b_{i+1}X^i
+$$
 
-$$P'Q = \sum_{i=0}^{p+q-1}\Big(\sum_{j=0}^{i}(j+1)a_{j+1}b_{i-j}\Big)X^i, \qquad
-PQ' = \sum_{i=0}^{p+q-1}\Big(\sum_{j=0}^{i} a_j(i-j+1)b_{i-j+1}\Big)X^i$$
+$$
+P'Q = \sum_{i=0}^{p+q-1}\Big(\sum_{j=0}^{i}(j+1)a_{j+1}b_{i-j}\Big)X^i, \qquad
+PQ' = \sum_{i=0}^{p+q-1}\Big(\sum_{j=0}^{i} a_j(i-j+1)b_{i-j+1}\Big)X^i
+$$
 
 En regroupant les deux sommes, on trouve, dans $P'Q + PQ' = (PQ)'$, le
 coefficient de $X^i$ :
@@ -1271,7 +1361,9 @@ $(i+1)\sum&#95;{j=0}^{i+1} a_j b&#95;{i+1-j}$.
 
 <span class="bloc-titre">Corollaire</span>
 
-$$(P^n)' = n\,P'\,P^{n-1}, \qquad n \geq 1 \quad \text{(récurrence)}$$
+$$
+(P^n)' = n\,P'\,P^{n-1}, \qquad n \geq 1 \quad \text{(récurrence)}
+$$
 
 </div>
 
@@ -1283,7 +1375,9 @@ Dans $\mathbb{R}[X]$ (ou $\mathbb{C}[X]$), on a $(\widetilde{P})' = \widetilde{P
 le premier membre désigne la dérivée de la **fonction**, le second le polynôme
 dérivé. En effet, pour $n \geq 1$ :
 
-$$\Big(\sum_{k=0}^{n} a_k x^k\Big)' = \sum_{k=1}^{n} k a_k x^{k-1} = \sum_{k=0}^{n-1} (k+1)a_{k+1}x^k$$
+$$
+\Big(\sum_{k=0}^{n} a_k x^k\Big)' = \sum_{k=1}^{n} k a_k x^{k-1} = \sum_{k=0}^{n-1} (k+1)a_{k+1}x^k
+$$
 
 </div>
 
@@ -1295,7 +1389,9 @@ On définit de même la dérivée $k$-ième de $P$ : pour tout $k \geq 1$,
 $P^{(k)}(X)$ a pour coefficients
 $\big((n+1)(n+2)\cdots(n+k)&#92;&#44;a&#95;{n+k}\big)&#95;{n \in \mathbb{N}}$ :
 
-$$P^{(k)}(X) = \sum_{n=0}^{\infty} (n+k)(n+k-1)\cdots(n+1)\,a_{n+k}\,X^n$$
+$$
+P^{(k)}(X) = \sum_{n=0}^{\infty} (n+k)(n+k-1)\cdots(n+1)\,a_{n+k}\,X^n
+$$
 
 </div>
 
@@ -1306,7 +1402,9 @@ $$P^{(k)}(X) = \sum_{n=0}^{\infty} (n+k)(n+k-1)\cdots(n+1)\,a_{n+k}\,X^n$$
 Soit $P \in K[X]$ avec <span class="trnote" data-type="corrigé" data-page="017recto" data-note="le scan porte « deg P = n ≥ 0 », lu à tort « n ≠ 0 »">$\deg P = n \geq 0$</span>. On suppose que
 $\mathrm{car}&#92;&#44;K = 0$. Alors, pour tout $a \in K$ :
 
-$$P(X) = \widetilde{P}(a) + \widetilde{P'}(a)(X-a) + \dots + \frac{\widetilde{P^{(n)}}(a)}{n!}(X-a)^n$$
+$$
+P(X) = \widetilde{P}(a) + \widetilde{P'}(a)(X-a) + \dots + \frac{\widetilde{P^{(n)}}(a)}{n!}(X-a)^n
+$$
 
 </div>
 
@@ -1315,7 +1413,9 @@ $$P(X) = \widetilde{P}(a) + \widetilde{P'}(a)(X-a) + \dots + \frac{\widetilde{P^
 
 **1er cas : $a = 0$.** $P^{(k)}$ a pour coefficient constant $k!&#92;&#44;a_k$, donc
 
-$$\sum_{k=0}^{n} \frac{P^{(k)}(0)}{k!}X^k = \sum_{k=0}^{n} a_k X^k = P(X)$$
+$$
+\sum_{k=0}^{n} \frac{P^{(k)}(0)}{k!}X^k = \sum_{k=0}^{n} a_k X^k = P(X)
+$$
 
 **2ème cas : $a$ quelconque.** On pose $Q(X) = P(X+a)$. D'après le 1er cas,
 $Q(X) = \sum&#95;{k=0}^{n} \frac{Q^{(k)}(0)}{k!}X^k$.
@@ -1329,8 +1429,10 @@ $[P(X+a)]^{(k)} = P^{(k)}(X+a)$.
   $Q(X) = P(X+a) = \sum&#95;{k=0}^{n} a_k (X+a)^k$. Or
   $[(X+a)^k]' = k(X+a)^{k-1}$ pour $k \geq 1$, d'où
 
-$$Q'(X) = \sum_{k=1}^{n} a_k\,k\,(X+a)^{k-1}
-= \sum_{k=0}^{n-1} a_{k+1}(k+1)(X+a)^k \overset{(*)}{=} P'(X+a)$$
+$$
+Q'(X) = \sum_{k=1}^{n} a_k\,k\,(X+a)^{k-1}
+= \sum_{k=0}^{n-1} a_{k+1}(k+1)(X+a)^k \overset{(*)}{=} P'(X+a)
+$$
 
 - Supposons la propriété démontrée pour un certain $k \geq 1$ :
   $Q_k(X) = [P(X+a)]^{(k)} = P^{(k)}(X+a)$. Alors
@@ -1343,7 +1445,9 @@ $Q^{(k)}(0) = P^{(k)}(a)$. Or
 $P(X+a) = Q(X) = \sum&#95;{k=0}^{n} \frac{P^{(k)}(a)}{k!}X^k$. En posant
 $Y = X+a$ :
 
-$$P(Y) = \sum_{k=0}^{n} \frac{P^{(k)}(a)}{k!}(Y-a)^k$$
+$$
+P(Y) = \sum_{k=0}^{n} \frac{P^{(k)}(a)}{k!}(Y-a)^k
+$$
 
 </div>
 
@@ -1383,7 +1487,9 @@ Dans la suite de ce §5, on suppose que $\mathrm{car}&#92;&#44;K = 0$.
 
 $a$ est racine d'ordre $k \geq 1$ de $P$ si et seulement si
 
-$$\widetilde{P}(a) = \widetilde{P'}(a) = \dots = \widetilde{P^{(k-1)}}(a) = 0 \quad \text{et} \quad \widetilde{P^{(k)}}(a) \neq 0$$
+$$
+\widetilde{P}(a) = \widetilde{P'}(a) = \dots = \widetilde{P^{(k-1)}}(a) = 0 \quad \text{et} \quad \widetilde{P^{(k)}}(a) \neq 0
+$$
 
 </div>
 
@@ -1413,19 +1519,25 @@ $(X-a)^{k+1} \mid P$, ce qui contredirait que $a$ est racine d'ordre $k$.
 
 D'après la formule de Taylor :
 
-$$P(X) = \widetilde{P}(a) + \widetilde{P'}(a)(X-a) + \dots + (X-a)^k\frac{\widetilde{P^{(k)}}(a)}{k!} + \dots + (X-a)^n\frac{\widetilde{P^{(n)}}(a)}{n!} = R(X) + (X-a)^k Q(X)$$
+$$
+P(X) = \widetilde{P}(a) + \widetilde{P'}(a)(X-a) + \dots + (X-a)^k\frac{\widetilde{P^{(k)}}(a)}{k!} + \dots + (X-a)^n\frac{\widetilde{P^{(n)}}(a)}{n!} = R(X) + (X-a)^k Q(X)
+$$
 
 avec
 $R(X) = \widetilde{P}(a) + \dots + (X-a)^{k-1}\dfrac{\widetilde{P^{(k-1)}}(a)}{(k-1)!}$
 ($\deg R \leq k-1$) et
 
-$$Q(X) = \frac{\widetilde{P^{(k)}}(a)}{k!} + (X-a)\frac{\widetilde{P^{(k+1)}}(a)}{(k+1)!} + \dots + (X-a)^{n-k}\frac{\widetilde{P^{(n)}}(a)}{n!}$$
+$$
+Q(X) = \frac{\widetilde{P^{(k)}}(a)}{k!} + (X-a)\frac{\widetilde{P^{(k+1)}}(a)}{(k+1)!} + \dots + (X-a)^{n-k}\frac{\widetilde{P^{(n)}}(a)}{n!}
+$$
 
 Par unicité de $Q$ et $R$ (quotient et reste de la division euclidienne de $P$
 par $(X-a)^k$) : $(X-a)^k \mid P$ si et seulement si $R(X) = 0$, si et
 seulement si $R(X+a) = 0$, si et seulement si
 
-$$\widetilde{P}(a) + X\,\widetilde{P'}(a) + \dots + \frac{X^{k-1}}{(k-1)!}\,\widetilde{P^{(k-1)}}(a) = 0$$
+$$
+\widetilde{P}(a) + X\,\widetilde{P'}(a) + \dots + \frac{X^{k-1}}{(k-1)!}\,\widetilde{P^{(k-1)}}(a) = 0
+$$
 
 c'est-à-dire si et seulement si
 $\widetilde{P}(a) = \widetilde{P'}(a) = \dots = \widetilde{P^{(k-1)}}(a) = 0$.
@@ -1480,10 +1592,14 @@ $(X-a)^{k-1} \mid P \wedge P'$.
 $P' = 3X^2 + p$. La division euclidienne de $P$ par $P'$ donne
 (quotients et restes successifs) :
 
-$$X^3 + pX + q = (3X^2+p)\frac{X}{3} + \frac{2}{3}pX + q$$
+$$
+X^3 + pX + q = (3X^2+p)\frac{X}{3} + \frac{2}{3}pX + q
+$$
 
-$$3X^2 + p = \Big(\frac{2}{3}pX + q\Big)\Big(\frac{9}{2p}X - \frac{27q}{4p^2}\Big) + R, \qquad
-R = \frac{4p^3 + 27q^2}{4p^2}$$
+$$
+3X^2 + p = \Big(\frac{2}{3}pX + q\Big)\Big(\frac{9}{2p}X - \frac{27q}{4p^2}\Big) + R, \qquad
+R = \frac{4p^3 + 27q^2}{4p^2}
+$$
 
 - si $p = 0$ et $q \neq 0$ : $\frac{2}{3}pX + q = q \neq 0$, donc
   $P \wedge P' = 1$ : pas de racine multiple ;
@@ -1503,28 +1619,38 @@ Dans ce §, on considère un polynôme **scindé** $P$ de degré $n \geq 1$
 racines, en comptant celles-ci avec leur ordre de multiplicité). Si $P$ est
 unitaire :
 
-$$P = (X-x_1)(X-x_2)\cdots(X-x_n) = \sum_{k=0}^{n-1} a_k X^k + X^n$$
+$$
+P = (X-x_1)(X-x_2)\cdots(X-x_n) = \sum_{k=0}^{n-1} a_k X^k + X^n
+$$
 
-$$a_0 = (-1)^n x_1 x_2 \cdots x_n, \qquad
+$$
+a_0 = (-1)^n x_1 x_2 \cdots x_n, \qquad
 a_1 = (-1)^{n-1}\!\sum_{i=1}^{n}\!\prod_{j \neq i} x_j
-= (-1)^{n-1}\!\sum x_1 \cdots x_{n-1} \ \text{(notation)}$$
+= (-1)^{n-1}\!\sum x_1 \cdots x_{n-1} \ \text{(notation)}
+$$
 
-$$a_{n-1} = -\sum_{i=1}^{n} x_i, \qquad
-a_{n-2} = \sum_{1 \leq i < j \leq n} x_i x_j = \sum x_1 x_2 \ \ (x_1 \neq x_2, \dots)$$
+$$
+a_{n-1} = -\sum_{i=1}^{n} x_i, \qquad
+a_{n-2} = \sum_{1 \leq i < j \leq n} x_i x_j = \sum x_1 x_2 \ \ (x_1 \neq x_2, \dots)
+$$
 
 <div class="bloc exemple" markdown="1">
 
 <span class="bloc-titre">Exemple</span>
 
-$$(X-a)(X-b)(X-c) = X^3 - (a+b+c)X^2 + (bc+ca+ab)X - abc$$
+$$
+(X-a)(X-b)(X-c) = X^3 - (a+b+c)X^2 + (bc+ca+ab)X - abc
+$$
 
 </div>
 
 Pour calculer $a&#95;{n-k}$ : je choisis $(n-k)$ parenthèses où je prends le terme
 $X$ du produit, et dans les $k$ parenthèses restantes je prends les constantes :
 
-$$a_{n-k} = (-1)^k \sum_{1 \leq i_1 < i_2 < \dots < i_k \leq n} x_{i_1} x_{i_2} \cdots x_{i_k}
-= (-1)^k \sum x_1 x_2 \cdots x_k \ \text{(notation)}$$
+$$
+a_{n-k} = (-1)^k \sum_{1 \leq i_1 < i_2 < \dots < i_k \leq n} x_{i_1} x_{i_2} \cdots x_{i_k}
+= (-1)^k \sum x_1 x_2 \cdots x_k \ \text{(notation)}
+$$
 
 <div class="bloc definition" markdown="1">
 
@@ -1533,7 +1659,9 @@ $$a_{n-k} = (-1)^k \sum_{1 \leq i_1 < i_2 < \dots < i_k \leq n} x_{i_1} x_{i_2} 
 Si $x_1, \dots, x_n$ désignent les $n$ racines d'un polynôme $P$ de degré $n$
 ($n \geq 1$), on appelle **fonctions symétriques des racines** les quantités
 
-$$\sigma_k = \sum x_1 \cdots x_k, \qquad k = 1, \dots, n$$
+$$
+\sigma_k = \sum x_1 \cdots x_k, \qquad k = 1, \dots, n
+$$
 
 </div>
 
@@ -1544,7 +1672,9 @@ $$\sigma_k = \sum x_1 \cdots x_k, \qquad k = 1, \dots, n$$
 Si $P$ est scindé de degré $n$, de racines $x_1, \dots, x_n$, de coefficient
 dominant $a_n$, alors pour $k = 1, \dots, n$ :
 
-$$\sigma_k = (-1)^k \frac{a_{n-k}}{a_n}$$
+$$
+\sigma_k = (-1)^k \frac{a_{n-k}}{a_n}
+$$
 
 </div>
 
@@ -1563,12 +1693,14 @@ $\dots$, $\sigma_n = (-1)^n \dfrac{a_0}{a_n}$.
 **Application.** $x_1, \dots, x_n$ sont les racines de $P$ scindé de degré $n$
 si et seulement si on a :
 
-$$\begin{cases}
+$$
+\begin{cases}
 x_1 + x_2 + \dots + x_n = -\dfrac{a_{n-1}}{a_n} \\[6pt]
 \displaystyle\sum x_i x_j = \dfrac{a_{n-2}}{a_n} \\[6pt]
 \vdots \\[6pt]
 x_1 x_2 \cdots x_n = (-1)^n \dfrac{a_0}{a_n}
-\end{cases}$$
+\end{cases}
+$$
 
 <div class="bloc remarque" markdown="1">
 
@@ -1589,7 +1721,9 @@ $\begin{cases} x_1 + x_2 = -\dfrac{b}{a} \\ x_1 x_2 = \dfrac{c}{a} \end{cases}$
 Soient $A, B$ deux polynômes de $K[X]$ avec $B(0) \neq 0$. Alors, pour tout
 $h \in \mathbb{N}$, il existe un **unique** couple $(Q, R) \in K[X]^2$ tel que
 
-$$A = BQ + X^{h+1}R \quad \text{et} \quad \deg Q \leq h$$
+$$
+A = BQ + X^{h+1}R \quad \text{et} \quad \deg Q \leq h
+$$
 
 </div>
 
@@ -1604,7 +1738,9 @@ croissantes** de $A$ par $B$ à l'ordre $h$.
   $X^3 - 1 = (X+1)Q + X^3 R$ ;
 - division de $X^3 - 1$ par $X^2 + 1$ :
 
-$$X^3 - 1 = (X-1)(X^2+1) + X(X-1)$$
+$$
+X^3 - 1 = (X-1)(X^2+1) + X(X-1)
+$$
 
 </div>
 
@@ -1634,7 +1770,9 @@ divisible par $X^k$ : $P = a_k X^k + \dots + a_n X^n$ avec $a_k \neq 0$, donc
 $P = a_k X^k\big(1 + \frac{a&#95;{k+1}}{a_k}X + \dots + \frac{a_n}{a_k}X^{n-k}\big)$.)
 Si $A = a_h X^h + a&#95;{h+1}X^{h+1}$ et $B = b_0 + b_1 X + \dots$ :
 
-$$A - B\,\frac{a_h}{b_0}X^h = \Big(a_{h+1} - \frac{b_1 a_h}{b_0}\Big)X^{h+1} + \dots$$
+$$
+A - B\,\frac{a_h}{b_0}X^h = \Big(a_{h+1} - \frac{b_1 a_h}{b_0}\Big)X^{h+1} + \dots
+$$
 
 est de valuation $\geq h+1$, et
 $A = B\big(Q' + \frac{a_h}{b_0}X^h\big) + R'X^{h+1}$, ce qui est la forme
@@ -1648,14 +1786,18 @@ $\mathrm{val}(R_2) \geq \mathrm{val}(A)+2$ ; etc. jusqu'à
 $R_k = BQ&#95;{k+1} + R&#95;{k+1}$ avec $\mathrm{val}(R&#95;{k+1}) \geq h+1$ :
 $R&#95;{k+1}$ est le premier reste dont la valuation dépasse $h+1$. Alors
 
-$$A = B(Q_1 + Q_2 + \dots + Q_{k+1}) + R_{k+1}$$
+$$
+A = B(Q_1 + Q_2 + \dots + Q_{k+1}) + R_{k+1}
+$$
 
 avec $\deg(Q_1 + \dots + Q&#95;{k+1}) \leq \max_i \deg Q_i \leq h$ (car
 $\mathrm{val}(R_i) \leq h$ en posant $R_0 = A$, et $\deg Q_i =
 \mathrm{val}(R&#95;{i-1})$). On pose $Q = Q_1 + \dots + Q&#95;{k+1}$ ; comme
 $X^{h+1} \mid R&#95;{k+1}$, on écrit $R&#95;{k+1} = X^{h+1}R$ :
 
-$$A = BQ + X^{h+1}R \quad \text{avec} \quad \deg Q \leq h$$
+$$
+A = BQ + X^{h+1}R \quad \text{avec} \quad \deg Q \leq h
+$$
 
 </div>
 
@@ -1667,7 +1809,9 @@ Avec $B = 1 - \dfrac{X^2}{2!} + \dfrac{X^4}{4!} - \dfrac{X^6}{6!}$ (« $\cos x$ 
 et $A = X - \dfrac{X^3}{3!} + \dfrac{X^5}{5!} - \dfrac{X^7}{7!}$ (« $\sin x$ »),
 la division suivant les puissances croissantes à l'ordre 7 donne le quotient
 
-$$Q = X + \frac{1}{3}X^3 + \frac{2}{15}X^5 + \frac{17}{315}X^7$$
+$$
+Q = X + \frac{1}{3}X^3 + \frac{2}{15}X^5 + \frac{17}{315}X^7
+$$
 
 (c'est-à-dire le développement de $\tan x$).
 
@@ -1703,13 +1847,15 @@ $P-Q$ admet $n$ racines et $P \in K[X]$ avec $K$ corps : alors $P = Q$.
 $\forall i$, $P(a_i) = b_i \iff \forall i$,
 $\sum&#95;{k=0}^{n-1} \lambda_k a_i^k = b_i$, soit le système
 
-$$\begin{pmatrix}
+$$
+\begin{pmatrix}
 1 & a_1 & \cdots & a_1^{n-1} \\
 \vdots & \vdots & & \vdots \\
 1 & a_n & \cdots & a_n^{n-1}
 \end{pmatrix}
 \begin{pmatrix} \lambda_0 \\ \vdots \\ \lambda_{n-1} \end{pmatrix}
-= \begin{pmatrix} b_1 \\ \vdots \\ b_n \end{pmatrix}$$
+= \begin{pmatrix} b_1 \\ \vdots \\ b_n \end{pmatrix}
+$$
 
 On reconnaît $\det V \neq 0$ (matrice de **Vandermonde**) : c'est un système
 de Cramer, donc $\exists!&#92;&#44;P$ tel que $\forall i$, $P(a_i) = b_i$.
@@ -1728,11 +1874,15 @@ $\forall j$, $L_i(a_j) = \delta&#95;{ij}$ ; pour $i$ fixé,
 $\lambda = \prod&#95;{j \neq i} \frac{X-a_j}{a_i-a_j}$ et $L_i(a_i) = 1$. Donc,
 pour tout $i \in &#92;&#123;1, \dots, n&#92;&#125;$ :
 
-$$L_i(X) = \prod_{j \neq i} \frac{X-a_j}{a_i-a_j}$$
+$$
+L_i(X) = \prod_{j \neq i} \frac{X-a_j}{a_i-a_j}
+$$
 
 et
 
-$$P = \sum_{i=1}^{n} P(a_i)\, L_i$$
+$$
+P = \sum_{i=1}^{n} P(a_i)\, L_i
+$$
 
 *2ème version.* Pour tout $i \in &#92;&#123;1, \dots, n&#92;&#125;$, soit
 $\varphi_i : K&#95;{n-1}[X] \to K$, $P \mapsto \varphi_i(P) = P(a_i)$ ;
@@ -1790,7 +1940,7 @@ retrouve $P = \sum P(a_i) L_i$.
 </li>
 <li>Soit $P = X^4 + 4X^3 + aX^2 + bX + 2$. Trouver $a$ et $b$ pour que $P$ admette $-1$ comme racine double, puis décomposer $P$ en facteurs irréductibles sur $\mathbb{R}[X]$ et $\mathbb{C}[X]$.</li>
 <li>Quelle est l'ordre de multiplicité de $a$, racine de $Q$, avec :
-$$Q = P - P(a) - \frac{1}{6}(X-a)\Big(P''(a) + P'(a) + 4P'\Big(\frac{X+a}{2}\Big)\Big), \qquad P \in \mathbb{C}[X]$$
+$Q = P - P(a) - \frac{1}{6}(X-a)\Big(P''(a) + P'(a) + 4P'\Big(\frac{X+a}{2}\Big)\Big), \qquad P \in \mathbb{C}[X]$
 </li>
 <li>Résoudre l'équation $2x^4 - 6x^3 + 9x^2 - 6x + 2 = 0$ (on posera $u = x + \dfrac{1}{x}$).</li>
 <li>Soit $a, b, c$ les racines dans $\mathbb{C}$ de $x^3 + 2x^2 - 3x + 1 = 0$. Calculer $S = \dfrac{ab}{c} + \dfrac{bc}{a} + \dfrac{ac}{b}$.</li>
@@ -1808,9 +1958,7 @@ $$Q = P - P(a) - \frac{1}{6}(X-a)\Big(P''(a) + P'(a) + 4P'\Big(\frac{X+a}{2}\Big
 <li>Soit $a, b, c$ les racines dans $\mathbb{C}$ de $x^3 - 5x^2 + 4x - 1 = 0$. Calculer $S = a^2b^2 + b^2c^2 + c^2a^2$.</li>
 <li>Résoudre $x^4 + 12x - 5 = 0$ sachant que la somme de deux des racines est $2$.</li>
 <li>Soit $z$ une racine complexe de $P = \sum&#95;{k=0}^{n} a_k X^k$ ; montrer que
-$$
-|z| \leq \max\!\left(1,\ \sum_{k=0}^{n-1} \frac{a_k}{a_n}\right)
-$$
+$&#124;z&#124; \leq \max&#92;&#33;\left(1,\ \sum&#95;{k=0}^{n-1} \frac{a_k}{a_n}\right)$
 </li>
 <li>Soit $f(x) = \arctan(x)$.
 <ol>
@@ -1837,14 +1985,18 @@ $$
 - Pour les cas d'une égalité de polynômes : identifier un à un les **coefficients** ;
 - les sommes doubles se réécrivent :
 
-$$\sum_{0 \leq i,\, j \leq n} \iff \sum_{0 \leq j \leq i \leq n} \iff \sum_{0 \leq i \leq j \leq n} \iff \sum_{\substack{0 \leq i \leq n \\ i \leq j \leq n}} \iff \sum_{j=0}^{n} \sum_{i=j}^{n}$$
+$$
+\sum_{0 \leq i,\, j \leq n} \iff \sum_{0 \leq j \leq i \leq n} \iff \sum_{0 \leq i \leq j \leq n} \iff \sum_{\substack{0 \leq i \leq n \\ i \leq j \leq n}} \iff \sum_{j=0}^{n} \sum_{i=j}^{n}
+$$
 
-- $$\sum_{i=0}^{n} i = \sum_{i=0}^{n} (n-i)$$
-- $$\sum_{k=1}^{n} k\,k! = (n+1)! - 1$$
-- $$\sum_{0 \leq i,\, j \leq n} i\,j = \left(\sum_{i=0}^{n} i\right)\!\left(\sum_{j=0}^{n} j\right)$$
-- $$X^a - 1 \wedge X^b - 1 = X^{a \wedge b} - 1$$
+- $\sum&#95;{i=0}^{n} i = \sum&#95;{i=0}^{n} (n-i)$
+- $\sum&#95;{k=1}^{n} k&#92;&#44;k! = (n+1)! - 1$
+- $\sum&#95;{0 \leq i,&#92;&#44; j \leq n} i&#92;&#44;j = \left(\sum&#95;{i=0}^{n} i\right)&#92;&#33;\left(\sum&#95;{j=0}^{n} j\right)$
+- $X^a - 1 \wedge X^b - 1 = X^{a \wedge b} - 1$
 - si $A = QB + R$ et $P = Q'B + R'$ sont deux divisions euclidiennes par le même polynôme $B$, alors $A + P = B&#92;&#44;(Q + Q') + (R + R')$, avec
-$$\deg(R + R') \leq \max(\deg R,\ \deg R') \leq \deg B$$
+$$
+\deg(R + R') \leq \max(\deg R,\ \deg R') \leq \deg B
+$$
 - si $P \mid P'$, alors $P = \lambda (X-a)^n$, avec $\lambda \in \mathbb{K}^&#42;$.
 
 </div>
@@ -1858,7 +2010,7 @@ $$\deg(R + R') \leq \max(\deg R,\ \deg R') \leq \deg B$$
 <ol class="enonces">
 <li>Reste de la division euclidienne de $(X-2)^{2n} + (X-1)^n + 1$ par $(X-1)^2(X-2)$.</li>
 <li>Trouver tous les polynômes $P$ tels que
-$$\begin{cases} (X-1)^2 \mid P + 1 \\ (X+1)^2 \mid P - 1 \\ P \text{ de degré } 7 \end{cases}$$
+$\begin{cases} (X-1)^2 \mid P + 1 \\ (X+1)^2 \mid P - 1 \\ P \text{ de degré } 7 \end{cases}$
 </li>
 <li>Montrer qu'il existe un unique polynôme $P_n \in \mathbb{R}[X]$ tel que $P_n(\cos x) = \cos(nx)$.</li>
 </ol>

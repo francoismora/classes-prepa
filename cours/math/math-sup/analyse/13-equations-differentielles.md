@@ -19,7 +19,7 @@ pages: 16
 
 On considère des fonctions à valeurs réelles ou complexes :
 
-$f : \mathbb{R} \to \mathbb{K}$, $\mathbb{K} = \mathbb{R}$ ou $\mathbb{C}$ ; $f = f_1 + if_2$, $f' = f'_1 + if'_2$ ; $\alpha \in \mathbb{C}$ s'écrit $\alpha = a + ib$.
+$f : \mathbb{R} \to \mathbb{K}$, $\mathbb{K} = \mathbb{R}$ ou $\mathbb{C}$ ; $f = f_1 + if_2$, $f' = f'&#95;1 + if'&#95;2$ ; $\alpha \in \mathbb{C}$ s'écrit $\alpha = a + ib$.
 
 $f, g : I \to \mathbb{K}$ : $(x,y) \mapsto f(x)\cdot g(y)$, <span class="trnote" data-type="inferé" data-page="001">$\arg(x+iy)$</span>.
 
@@ -79,7 +79,7 @@ $\mathcal{Y}&#95;E$ est soit vide, soit un sev de $\mathcal{C}^1(I,\mathbb{K})$ 
 
 Soit $y_0 \in \mathcal{Y}&#95;E$.
 
-$y \in \mathcal{Y}&#95;E \Leftrightarrow a(x)y' + b(x)y = c(x) = a(x)y'_0 + b(x)y_0$
+$y \in \mathcal{Y}&#95;E \Leftrightarrow a(x)y' + b(x)y = c(x) = a(x)y'&#95;0 + b(x)y_0$
 
 $\Leftrightarrow y - y_0 \in \mathcal{Y}&#95;H$
 
@@ -398,11 +398,11 @@ Il existe une sol particulière de $E$ de la forme $e^{mx}Q(x)$ avec $Q$ de degr
 
 <span class="bloc-titre">Démonstration</span>
 
-Écrivons $P = \sum_{k=0}^{n} a_k x^k$, $Q = \sum_{k=0}^{n} b_k x^k$
+Écrivons $P = \sum&#95;{k=0}^{n} a_k x^k$, $Q = \sum&#95;{k=0}^{n} b_k x^k$
 
-$Q' = \sum b_k k x^{k-1} = \sum_{k=0}^{n-1}(k+1)b&#95;{k+1}x^k$
+$Q' = \sum b_k k x^{k-1} = \sum&#95;{k=0}^{n-1}(k+1)b&#95;{k+1}x^k$
 
-$Q'' = \sum b_k k(k-1)x^{k-2} = \sum_{k=0}^{n-2}(k+2)(k+1)b&#95;{k+2}x^k$
+$Q'' = \sum b_k k(k-1)x^{k-2} = \sum&#95;{k=0}^{n-2}(k+2)(k+1)b&#95;{k+2}x^k$
 
 $e^{mx}Q(x) \in \mathcal{Y}&#95;E \Leftrightarrow y = e^{mx}Q$, $a(e^{mx}Q)'' + b(e^{mx}Q)' + c e^{mx}Q = \varphi$
 
@@ -475,7 +475,7 @@ n = p+1\\
 \end{cases}
 $$
 
-<span class="trnote" data-type="corrigé" data-page="006" data-note="dernière ligne du système corrigée d'après le scan p.6 : λ(n+1)b_{n+1} = a_{n-1}">dernière ligne du système : $\lambda(n+1)b&#95;{n+1} = a_{n-1}$</span>
+<span class="trnote" data-type="corrigé" data-page="006" data-note="dernière ligne du système corrigée d'après le scan p.6 : λ(n+1)b_{n+1} = a_{n-1}">dernière ligne du système : $\lambda(n+1)b&#95;{n+1} = a&#95;{n-1}$</span>
 
 Système triangulaire avec des $\lambda$ sur la diagonale. Il existe une unique sol $(b_0,\ldots,b_p)$. On trouve une sol de $(E)$ de la forme $e^{mx}Q(x)$ avec $Q$ de degré $\deg P + 1$.
 
@@ -566,7 +566,7 @@ on la cherche sous la forme $y = \lambda x e^{ix}$
 
 $\lambda \cdot 2i = 1 \Rightarrow \lambda = -\frac{i}{2}$
 
-une sol part de $(E_2)$ est $y_{p_2} = -\frac{i}{2}x e^{ix}$ ; une sol part de $(E)$ est $y_p + y_{p_2}$
+une sol part de $(E_2)$ est $y&#95;{p_2} = -\frac{i}{2}x e^{ix}$ ; une sol part de $(E)$ est $y_p + y&#95;{p_2}$
 
 les sol de $(E)$ sont de la forme <span class="trnote" data-type="corrigé" data-page="007" data-note="scan p.7 : coefficient x/4 sin x (et non x/2)">$y = \lambda\cos x + \mu\sin x - \frac{x^2}{4}\cos x + \frac{x}{4}\sin x - \frac{1}{2}\sin x$</span>
 
@@ -693,46 +693,20 @@ d) $(x-1)y' + y = \ln x$
 <li>Résoudre les équations différentielles suivantes :
 a) $y'' - 3y' + 2y = 3\cos x + x\sin x$
 b)
-$$
-\begin{cases}
-y'' + 4y' + 5y = e^{-2x}\sin(\omega x)\\
-y(0) = 0\\
-y'(0) = 0
-\end{cases}
-$$
+$\begin{cases} y'' + 4y' + 5y = e^{-2x}\sin(\omega x)\\ y(0) = 0\\ y'(0) = 0 \end{cases}$
 c) $y'' + y' - 2y = e^{-2x} + x$
 </li>
 <li>Résoudre les deux problèmes de Cauchy suivants :
 a)
-$$
-\begin{cases}
-y' = xy^2\\
-y(0) = 1
-\end{cases}
-$$
+$\begin{cases} y' = xy^2\\ y(0) = 1 \end{cases}$
 b)
-$$
-\begin{cases}
-y' = y^{2/3}\\
-y(1) = 1
-\end{cases}
-$$
+$\begin{cases} y' = y^{2/3}\\ y(1) = 1 \end{cases}$
 </li>
 <li>Résoudre les deux systèmes différentiels suivants :
 a)
-$$
-\begin{cases}
-x' = x + y + \sin t\\
-y' = -x + 3y
-\end{cases}
-$$
+$\begin{cases} x' = x + y + \sin t\\ y' = -x + 3y \end{cases}$
 b)
-$$
-\begin{cases}
-x' = 2x + y + e^{-t}\sin t\\
-y' = -x + 2y
-\end{cases}
-$$
+$\begin{cases} x' = 2x + y + e^{-t}\sin t\\ y' = -x + 2y \end{cases}$
 </li>
 <li>Résoudre $y''' - y'' + y' - y = 0$.</li>
 <li>On considère l'équation différentielle suivante : $(E)$ : <span class="trnote" data-type="corrigé" data-page="009" data-note="scan p.9 : dernier terme 2xy″ (double prime)">$x^2y - y' + 2xy'' = 0$</span>
@@ -746,12 +720,7 @@ b) $y'^2 + y^2 = 1$
 c) $y' = \frac{1+y^2}{1+x^2}$
 </li>
 <li>Résoudre l'équation :
-$$
-\begin{cases}
-2y + y'(y-3x) = 0 & (E)\\
-y(1) = 2
-\end{cases}
-$$
+$\begin{cases} 2y + y'(y-3x) = 0 & (E)\\ y(1) = 2 \end{cases}$
 (On trouvera les courbes intégrales de $(E)$ sous forme paramétrée.) Comment les différentes courbes intégrales de $(E)$ se déduisent-elles les unes des autres ?
 </li>
 <li>Quelle forme doit-on donner à un miroir pour que les rayons issus d'un point O soient réfléchis horizontalement ? (On pourra utiliser les coordonnées polaires)</li>

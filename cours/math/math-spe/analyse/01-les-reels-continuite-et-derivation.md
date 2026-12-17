@@ -1997,13 +1997,7 @@ $$
 <li>Existe-t-il une bijection continue de $[0,1[$ sur $\mathbb{R}$ ?</li>
 <li>Montrer qu'il existe une fonction continue, strictement décroissante, surjective, $g : \mathbb{R} \to \mathbb{R}$ telle que $\forall x,\ g(g(x)) = 2x + 2$. Existe-t-il une telle fonction $g$ telle que $g(g(x)) = x + 1$ ?</li>
 <li>$(u,v,w) \in \mathbb{R}^3$, $uvw \neq 0$ ;
-$$
-A = -\frac{2}{3}\begin{pmatrix}
--\frac{1}{2} & \frac{v}{u} & \frac{w}{u}\\
-\frac{u}{v} & -\frac{1}{2} & \frac{w}{v}\\
-\frac{u}{w} & \frac{v}{w} & -\frac{1}{2}
-\end{pmatrix}
-$$
+$A = -\frac{2}{3}\begin{pmatrix} -\frac{1}{2} & \frac{v}{u} & \frac{w}{u}\\ \frac{u}{v} & -\frac{1}{2} & \frac{w}{v}\\ \frac{u}{w} & \frac{v}{w} & -\frac{1}{2} \end{pmatrix}$
 Interprétation géométrique.</li>
 <li>(oral X) (*) : $A$ anneau unitaire ; $x$ et $y$ de $A$ tels que $(1 - xy)$ inversible ; mq. $(1 - yx)$ est inversible.</li>
 </ol>

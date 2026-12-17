@@ -94,7 +94,9 @@ si $&#124;x-x_0&#124; < \frac{\varepsilon x_0^2}{2}$ alors $\left&#124;\frac{1}{
 
 et $x > \frac{x_0}{2}$
 
-$$\alpha = \min\left(\frac{\varepsilon x_0^2}{2}, \frac{x_0}{2}\right)$$
+$$
+\alpha = \min\left(\frac{\varepsilon x_0^2}{2}, \frac{x_0}{2}\right)
+$$
 
 </div>
 
@@ -153,7 +155,9 @@ $f$ est continue en $x_0$ ssi elle est continue à droite et à gauche.
 
 Soit $f : A \subset \mathbb{R} \to \mathbb{R}$ et $x_0 \in \overline{A}$ avec $f$ non définie en $x_0$. Si $\lim&#95;{x \to x_0, x \in A} f(x)$ existe (vaut $\ell$), alors
 
-$$\tilde{f} : \begin{cases} \tilde{f}(x) = f(x) & \text{si } x \ne x_0 \\ \tilde{f}(x_0) = \ell & \text{si } x = x_0 \end{cases}$$
+$$
+\tilde{f} : \begin{cases} \tilde{f}(x) = f(x) & \text{si } x \ne x_0 \\ \tilde{f}(x_0) = \ell & \text{si } x = x_0 \end{cases}
+$$
 
 $\tilde{f}$ est continue en $x_0$.
 
@@ -271,9 +275,13 @@ $&#124;x-x_0&#124; < \alpha \Rightarrow f(x) \in ]y_0-\varepsilon, y_0+\varepsil
 
 <span class="bloc-titre">Démonstration (suite)</span>
 
-$$\forall x \in ]x_0-\alpha, x_0+\alpha[\quad x \in f^{-1}(\mathcal{O}')$$
+$$
+\forall x \in ]x_0-\alpha, x_0+\alpha[\quad x \in f^{-1}(\mathcal{O}')
+$$
 
-$$\exists \alpha > 0\ ]x_0-\alpha, x_0+\alpha[ \subset \Theta$$
+$$
+\exists \alpha > 0\ ]x_0-\alpha, x_0+\alpha[ \subset \Theta
+$$
 
 $\Theta$ est un voisinage de $x_0$ quelconque, donc de tout point de <span class="trnote" data-type="inferé" data-page="005">$\Theta$</span> ; $\Theta$ est ouvert.
 
@@ -466,7 +474,9 @@ $\exists z \in ]x,y[$ tel que $f(z) = z'$, donc $z' \in f(I)$.
 
 $f$ continue $I \to \mathbb{R}$ bornée, $m = \inf_I f$ et $M = \sup_I f$ existent :
 
-$$]m,M[ \subset f(I) \subset [m,M]$$
+$$
+]m,M[ \subset f(I) \subset [m,M]
+$$
 
 </div>
 

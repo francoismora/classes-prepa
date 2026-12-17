@@ -941,9 +941,13 @@ $E$ eev de dim finie $n$, $q \in \mathcal{Q}(E)$, $r = rg(q)$ : alors il existe 
 <div class="bloc remarque" markdown="1">
 <span class="bloc-titre">Rappel</span>
 
-$$\Pi = \begin{pmatrix} I_r & 0 \\ 0 & 0 \end{pmatrix}$$
+$$
+\Pi = \begin{pmatrix} I_r & 0 \\ 0 & 0 \end{pmatrix}
+$$
 
-$$x = \sum_{i=1}^{n} \xi_i e_i \quad ; \quad q(x) = \sum \xi_i^2$$
+$$
+x = \sum_{i=1}^{n} \xi_i e_i \quad ; \quad q(x) = \sum \xi_i^2
+$$
 
 </div>
 
@@ -951,9 +955,13 @@ $$x = \sum_{i=1}^{n} \xi_i e_i \quad ; \quad q(x) = \sum \xi_i^2$$
 <span class="bloc-titre">Démonstration</span>
 
 D'après le thm de 1ʳᵉ base $\perp$, il existe une base $\perp$ $(e_1,\dots,e_n)$ (pour $q$). La matrice de $q$ dans $(e_1,\dots,e_n)$ est
-$$\begin{pmatrix} a_1 & & 0 \\ & \ddots & \\ 0 & & a_n \end{pmatrix}$$
+$$
+\begin{pmatrix} a_1 & & 0 \\ & \ddots & \\ 0 & & a_n \end{pmatrix}
+$$
 de rang $r$ = nbr de coeff non nuls de la diagonale, après une permutation près. On a
-$$\begin{pmatrix} a_1 & & 0 \\ & \ddots & \\ 0 & & a_r \end{pmatrix}$$
+$$
+\begin{pmatrix} a_1 & & 0 \\ & \ddots & \\ 0 & & a_r \end{pmatrix}
+$$
 matrice de $q$.
 
 <span class="trnote" data-type="illisible" data-page="006recto" data-note="passage griffonné sur le scan (changement de variables ξ/β) — transcrit tel quel">$\forall x \in E$ : $q(x) = \sum \alpha_i \xi_i^2$ ; $x = \sum \xi_i e_i$ ; $q(x) = \sum (\beta_i\xi_i)^2$
@@ -964,10 +972,14 @@ $\forall i \in [&#92;&#33;1,r&#92;&#33;]$ : $x_i = \beta_i\xi_i$
 
 $\forall i \in [&#92;&#33;r+1,n&#92;&#33;]$ : $x_i = \xi_i$
 
-$$\begin{pmatrix} \xi_1 \\ \vdots \\ \xi_n \end{pmatrix} = \begin{pmatrix} \beta_1 & & 0 \\ & \ddots & \\ 0 & & \beta_n \end{pmatrix}\begin{pmatrix} \xi_1' \\ \vdots \\ \xi_n' \end{pmatrix}$$
+$$
+\begin{pmatrix} \xi_1 \\ \vdots \\ \xi_n \end{pmatrix} = \begin{pmatrix} \beta_1 & & 0 \\ & \ddots & \\ 0 & & \beta_n \end{pmatrix}\begin{pmatrix} \xi_1' \\ \vdots \\ \xi_n' \end{pmatrix}
+$$
 
 Soit $(\xi_i') = \begin{pmatrix} \xi_1' \\ \vdots \\ \xi_n' \end{pmatrix}$ avec
-$$\xi_i' = \begin{cases} \xi_i, & i \in [\!r+1,n\!] \\ \beta_i^{-1}\xi_i, & i \in [\!1,r\!] \end{cases}$$
+$$
+\xi_i' = \begin{cases} \xi_i, & i \in [\!r+1,n\!] \\ \beta_i^{-1}\xi_i, & i \in [\!1,r\!] \end{cases}
+$$
 
 Alors $(e_i)$ base $\perp$ et $\forall x = \sum x_i e_i$, $q(x) = \sum x_i^2$.</span>
 
@@ -1003,9 +1015,13 @@ De plus cet entier $p$ ne dépend que de $q$ et non de la base.
 <span class="bloc-titre">Remarque</span>
 
 la matrice de $q$ dans $(e_i)$ est
-$$\begin{pmatrix} I_p & & 0 \\ & -I_{r-p} & \\ 0 & & 0 \end{pmatrix}$$
+$$
+\begin{pmatrix} I_p & & 0 \\ & -I_{r-p} & \\ 0 & & 0 \end{pmatrix}
+$$
 si $x = \sum x_i e_i$ alors
-$$q(x) = \sum_{i=1}^{p} x_i^2 - \sum_{i=p+1}^{r} x_i^2$$
+$$
+q(x) = \sum_{i=1}^{p} x_i^2 - \sum_{i=p+1}^{r} x_i^2
+$$
 
 </div>
 
@@ -1015,7 +1031,9 @@ $$q(x) = \sum_{i=1}^{p} x_i^2 - \sum_{i=p+1}^{r} x_i^2$$
 Sylvester
 
 (1) Il existe $(e_i)$ base $\perp$ telle que la matrice de $q$ dans cette base soit
-$$\begin{pmatrix} a_1 & & 0 \\ & \ddots & \\ 0 & & a_r \end{pmatrix}$$
+$$
+\begin{pmatrix} a_1 & & 0 \\ & \ddots & \\ 0 & & a_r \end{pmatrix}
+$$
 $\forall i \in [&#92;&#33;1,r&#92;&#33;]$, $\alpha_i \neq 0$.
 
 Soit $p$ l'entier de $[&#92;&#33;0,r&#92;&#33;]$ tel que, à une permutation près,
@@ -1088,7 +1106,9 @@ $H = \mathrm{Vect}(e_1,\dots,e&#95;\alpha)$, $H' = \mathrm{Vect}(e&#95;{\alpha+1
 $E = H \oplus H' \oplus G$ ;
 $(e_1,\dots,e&#95;\alpha,\dots,e_n)$ base $\perp$ pour $q&#95;{&#124;G}$, d'où $(e_1,\dots,e_n)$ base de $E$.
 
-$$\mathrm{Mat}(q) = \begin{pmatrix} I_\alpha & & & 0 \\ & -I_\beta & & \\ & & \ddots & \\ 0 & & & 0 \end{pmatrix}$$
+$$
+\mathrm{Mat}(q) = \begin{pmatrix} I_\alpha & & & 0 \\ & -I_\beta & & \\ & & \ddots & \\ 0 & & & 0 \end{pmatrix}
+$$
 
 $\alpha + \beta \le r$ ; si $\alpha + \beta < r$, $\exists j$ : $\alpha_j \neq 0$
 - si $\alpha_j > 0$ : $H_1 = \mathrm{Vect}(e_1,\dots,e&#95;\alpha, e_j)$, $q&#95;{&#124;H_1}$ déf pos → absurde
@@ -1096,7 +1116,9 @@ $\alpha + \beta \le r$ ; si $\alpha + \beta < r$, $\exists j$ : $\alpha_j \neq 0
 
 Donc $\alpha + \beta = r$ car $\alpha + \beta \le r$ ; $\beta = r - \alpha$ ; $(\alpha; r-\alpha)$ ; donc $\alpha = p$ → OK.
 
-$$q(x) = \sum_{i=1}^{\alpha} x_i^2 - \sum_{i=\alpha+1}^{r} x_i^2$$
+$$
+q(x) = \sum_{i=1}^{\alpha} x_i^2 - \sum_{i=\alpha+1}^{r} x_i^2
+$$
 
 </div>
 
@@ -1133,10 +1155,14 @@ CS évident.
 </div>
 
 Interprétation matricielle : « $q_1 \sim q_2$ » en dim finie ; $A_1 = \mathrm{Mat}(q_1, \mathcal{B})$, $A_2 = \mathrm{Mat}(q_2, \mathcal{B})$ ;
-$$X = \begin{pmatrix} x_1 \\ \vdots \\ x_n \end{pmatrix} \quad ; \quad \varphi(x) \Leftrightarrow MX$$
+$$
+X = \begin{pmatrix} x_1 \\ \vdots \\ x_n \end{pmatrix} \quad ; \quad \varphi(x) \Leftrightarrow MX
+$$
 
 
-$$\varphi(x) = \sum x_i \varphi(e_i) \quad ; \quad q_1\circ\varphi(x) = q_1\Big(\sum x_i \varphi(e_i)\Big) \quad ; \quad {}^t(MX)A_1(MX) = {}^tX{}^tMA_1MX = {}^tXA_2X$$
+$$
+\varphi(x) = \sum x_i \varphi(e_i) \quad ; \quad q_1\circ\varphi(x) = q_1\Big(\sum x_i \varphi(e_i)\Big) \quad ; \quad {}^t(MX)A_1(MX) = {}^tX{}^tMA_1MX = {}^tXA_2X
+$$
 
 Donc ${}^tMA_1M = A_2$.
 
@@ -1196,7 +1222,9 @@ $E$ eev dim finie, $q \in \mathcal{Q}(E)$, $F, G$ sev, $E = F \oplus G$, $q&#95;
 
 $\alpha = \dim F$ ; $n-\alpha = \dim G$
 $x = \sum x_i e_i$ ;
-$$q(x) = \sum_{i=1}^{\alpha} x_i^2 - \sum_{i=\alpha+1}^{n} x_i^2$$
+$$
+q(x) = \sum_{i=1}^{\alpha} x_i^2 - \sum_{i=\alpha+1}^{n} x_i^2
+$$
 
 </div>
 
@@ -1207,7 +1235,9 @@ $$q(x) = \sum_{i=1}^{\alpha} x_i^2 - \sum_{i=\alpha+1}^{n} x_i^2$$
 <span class="bloc-titre">Définition</span>
 
 $E$ eev, $q \in \mathcal{Q}(E)$ :
-$$O(q) = \{ \varphi \in GL(E) \mid q\circ\varphi = q \}$$
+$$
+O(q) = \{ \varphi \in GL(E) \mid q\circ\varphi = q \}
+$$
 
 </div>
 
@@ -1320,14 +1350,18 @@ Sur les matrices orthogonales à coef dans $\mathbb{R}$ :
 ## IX. Décomposition d'une forme quadratique en une somme de carrés
 
 $q \in \mathcal{Q}(\mathbb{K}^n)$ : on appelle **réduction en carrés** toute décomposition du type
-$$q(x) = \sum \lambda_i u_i(x)^2$$
+$$
+q(x) = \sum \lambda_i u_i(x)^2
+$$
 où $\lambda_i \in \mathbb{K}^{&#42;}$ et les $u_i$ sont des formes linéaires sur $\mathbb{K}^n$ linéairement indépendantes.
 
 La donnée de la réduction en carrés d'une $q$ revient à se donner une base orthogonale pour $q$.
 
 
 Soit $(e_i^{&#42;})$ base $\perp$ pour $q$ : la matrice de $q$ dans $(e_i)$ est
-$$\begin{pmatrix} \lambda_1 & & 0 \\ & \ddots & \\ 0 & & \lambda_r \end{pmatrix} \quad \forall i,\ \lambda_i \neq 0$$
+$$
+\begin{pmatrix} \lambda_1 & & 0 \\ & \ddots & \\ 0 & & \lambda_r \end{pmatrix} \quad \forall i,\ \lambda_i \neq 0
+$$
 Alors $q(x) = q\big(\sum x_i e_i^{&#42;}\big) = \sum \lambda_i x_i^2$.
 
 On a introduit $(e_1^{&#42;},\dots,e_n^{&#42;})$ base duale de $(e_i)$ ; alors $\forall i$, $e_i^{&#42;}(x) = x_i$.
@@ -1342,7 +1376,9 @@ Donc $q\big(\sum x_i e_i\big) = \sum \lambda_i x_i^2$ et $A = \begin{pmatrix} \l
 
 ### Méthode de Gauss pour une réduction effective
 
-$$q(x_1,\dots,x_n) = \sum_{i,j\le n} a_{ij}x_ix_j = \sum_{i\le n} a_{ii}x_i^2 + 2\sum_{i<j\le n} a_{ij}x_ix_j$$
+$$
+q(x_1,\dots,x_n) = \sum_{i,j\le n} a_{ij}x_ix_j = \sum_{i\le n} a_{ii}x_i^2 + 2\sum_{i<j\le n} a_{ij}x_ix_j
+$$
 
 $q \neq 0$ ; par récurrence sur $n$ :
 si $n = 1$ : $q(x) = a&#95;{11}x^2$, i.e. $q = a&#95;{11}u_1^2$ avec $u_1 = \mathrm{Id}$.
@@ -1354,13 +1390,21 @@ H(n) : si $q$ (forme quadratique) non nulle sur $\mathbb{K}^n$, $r = rg(q)$, alo
 
 (1) 1er cas : $\exists i$, $a&#95;{ii} \neq 0$ ; à une renumérotation près, on suppose $a&#95;{11} \neq 0$.
 
-$$q(x) = a_{11}x_1^2 + \Big(2\sum_{j=2}^{n} a_{1j}x_j\Big)x_1 + \sum_{2\le i,j\le n} a_{ij}x_ix_j + 2\sum_{2\le i<j\le n} a_{ij}x_ix_j$$
-$$= a_{11}x_1^2 + S(x_2,\dots,x_n)x_1 + T(x_2,\dots,x_n)$$
-$$= a_{11}\Big(x_1 + \frac{S}{a_{11}}\Big)^2 - \frac{S^2}{a_{11}} + T$$
+$$
+q(x) = a_{11}x_1^2 + \Big(2\sum_{j=2}^{n} a_{1j}x_j\Big)x_1 + \sum_{2\le i,j\le n} a_{ij}x_ix_j + 2\sum_{2\le i<j\le n} a_{ij}x_ix_j
+$$
+$$
+= a_{11}x_1^2 + S(x_2,\dots,x_n)x_1 + T(x_2,\dots,x_n)
+$$
+$$
+= a_{11}\Big(x_1 + \frac{S}{a_{11}}\Big)^2 - \frac{S^2}{a_{11}} + T
+$$
 avec $\tilde f = T - \frac{S^2}{a&#95;{11}}$ forme quadratique sur $\mathbb{K}^{n-1}$.
 
 Par H(n−1) : $\tilde f = \sum&#95;{i=2}^{n} \lambda_i \hat u_i(x_2,\dots,x_n)^2$, d'où
-$$q(x) = a_{11}\Big(x_1 + \frac{S}{a_{11}}\Big)^2 + \sum_{i=2}^{n} \lambda_i \hat u_i^2(x_2,\dots,x_n)$$
+$$
+q(x) = a_{11}\Big(x_1 + \frac{S}{a_{11}}\Big)^2 + \sum_{i=2}^{n} \lambda_i \hat u_i^2(x_2,\dots,x_n)
+$$
 
 Soit $\tilde q_1 : x \mapsto x_1 + \frac{S}{a&#95;{11}}(x_2,\dots,x_n)$ (forme linéaire), et $\tilde q_i$ ($i \geq 2$) les $\hat u_i$ prolongées à $\mathbb{K}^n$ ;
 alors $q(x) = \sum&#95;{i=1}^{n} \lambda_i \tilde q_i^2(x)$.
@@ -1369,7 +1413,9 @@ On pose $u_i = \tilde q_i \circ p_i$ où $p_i$ est la projection sur $\mathrm{Ve
 alors $q = \sum&#95;{i=1}^{n} \lambda_i u_i^2$.
 
 Montrons que $(u_1,\dots,u_n)$ est libre dans $(\mathbb{K}^n)^{&#42;}$ : $(e_i^{&#42;})$ base canonique de $(\mathbb{K}^n)^{&#42;}$ ; la matrice du système de vecteurs $(u_1,\dots,u_n)$ sur $(e_1^{&#42;},\dots,e_n^{&#42;})$ est
-$$A' = \begin{pmatrix} 1 & 0 \\ X & A \end{pmatrix}$$
+$$
+A' = \begin{pmatrix} 1 & 0 \\ X & A \end{pmatrix}
+$$
 où $A$ est la matrice du système $(\hat u_1,\dots,\hat u_n)$ sur $(e_1^{&#42;},\dots,e_n^{&#42;})$.
 
 On a $rg(A') = rg(A) + 1$ ; $(u_1,\dots,u_n)$ libre ; les $\lambda_i \neq 0$ ; $q = \sum \lambda_i u_i^2$ ; $rg(q) = r$.
@@ -1377,28 +1423,42 @@ On a $rg(A') = rg(A) + 1$ ; $(u_1,\dots,u_n)$ libre ; les $\lambda_i \neq 0$ ; $
 (2) 2e cas : $\forall i$, $a&#95;{ii} = 0$ ; $\exists (i,j)$, $i \neq j$, $a&#95;{ij} \neq 0$.
 
 Sans restreindre la généralité, $a&#95;{12} \neq 0$.
-$$q(x) = 2\sum_{i<j\le n} a_{ij}x_ix_j$$
-$$= 2\Big[\Big(\sum_{j=2}^{n} a_{1j}x_j\Big)x_1 + \Big(\sum_{j=3}^{n} a_{2j}x_j\Big)x_2 + \sum_{3\le i<j\le n} a_{ij}x_ix_j\Big]$$
-$$= 2a_{12}x_1x_2 + 2\Big[\Big(\sum_{j=3}^{n} a_{1j}x_j\Big)x_1 + \Big(\sum_{j=3}^{n} a_{2j}x_j\Big)x_2 + \cdots\Big]$$
+$$
+q(x) = 2\sum_{i<j\le n} a_{ij}x_ix_j
+$$
+$$
+= 2\Big[\Big(\sum_{j=2}^{n} a_{1j}x_j\Big)x_1 + \Big(\sum_{j=3}^{n} a_{2j}x_j\Big)x_2 + \sum_{3\le i<j\le n} a_{ij}x_ix_j\Big]
+$$
+$$
+= 2a_{12}x_1x_2 + 2\Big[\Big(\sum_{j=3}^{n} a_{1j}x_j\Big)x_1 + \Big(\sum_{j=3}^{n} a_{2j}x_j\Big)x_2 + \cdots\Big]
+$$
 
 </div>
 
 
-$$q(x) = \alpha x_1x_2 + S(x_2,\dots,x_n)x_1 + T(x_2,\dots,x_n)x_2 + \varphi(x_2,\dots,x_n)$$
+$$
+q(x) = \alpha x_1x_2 + S(x_2,\dots,x_n)x_1 + T(x_2,\dots,x_n)x_2 + \varphi(x_2,\dots,x_n)
+$$
 où $S, T$ sont des formes linéaires sur $(x_2,\dots,x_n)$ et $\varphi$ une forme quadratique sur $(x_2,\dots,x_n)$ :
-$$q(x) = \alpha\Big(x_1 + \frac{T}{\alpha}\Big)\Big(x_2 + \frac{S}{\alpha}\Big) + \Big(\varphi - \frac{ST}{\alpha}\Big)$$
+$$
+q(x) = \alpha\Big(x_1 + \frac{T}{\alpha}\Big)\Big(x_2 + \frac{S}{\alpha}\Big) + \Big(\varphi - \frac{ST}{\alpha}\Big)
+$$
 
 Et
-$$\Big(x_1 + \frac{T}{\alpha}\Big)\Big(x_2 + \frac{S}{\alpha}\Big) = \frac14\Big[\Big(x_1+x_2+\frac{T+S}{\alpha}\Big)^2 - \Big(x_1-x_2+\frac{T-S}{\alpha}\Big)^2\Big]$$
+$$
+\Big(x_1 + \frac{T}{\alpha}\Big)\Big(x_2 + \frac{S}{\alpha}\Big) = \frac14\Big[\Big(x_1+x_2+\frac{T+S}{\alpha}\Big)^2 - \Big(x_1-x_2+\frac{T-S}{\alpha}\Big)^2\Big]
+$$
 
 Par H(n−1) : $\varphi - \frac{ST}{\alpha} = \sum&#95;{i\ge3} \tilde\lambda_i \tilde u_i(x_2,\dots,x_n)^2$, avec $u_1 = x_1+x_2+\frac{T+S}{\alpha}$ et $u_2 = x_1-x_2+\frac{T-S}{\alpha}$
 où les $\lambda_i \neq 0$ ; $(u_i)$ libre.
 Soit $p_i$ la projection sur $\mathrm{Vect}(e_3,\dots,e_n)$ parallèlement à $\mathrm{Vect}(e_1,e_2)$ ; $u_i = \tilde q_i \circ p_i$ ; $\lambda_1 = \frac{\alpha}{4}$, $\lambda_2 = -\frac{\alpha}{4}$ ;
-$$q(x) = \sum_{i=1}^{n} \lambda_i u_i^2$$
+$$
+q(x) = \sum_{i=1}^{n} \lambda_i u_i^2
+$$
 
 $(e_i)$ base canonique de $\mathbb{K}^n$ ; $(e_i^{&#42;})$ base duale.
 Matrice du système $(u_1,\dots,u_n)$ sur $(e_1^{&#42;},\dots,e_n^{&#42;})$ :
-<span class="trnote" data-type="corrigé" data-page="009verso" data-note="ligne (1, −1, 0) : cohérent avec u_2 = x_1 − x_2 + (T−S)/α défini plus haut">$$A' = \begin{pmatrix} 1 & 1 & 0 \\ 1 & -1 & 0 \\ X & & A \end{pmatrix}$$</span>
+<span class="trnote" data-type="corrigé" data-page="009verso" data-note="ligne (1, −1, 0) : cohérent avec u_2 = x_1 − x_2 + (T−S)/α défini plus haut">$A' = \begin{pmatrix} 1 & 1 & 0 \\ 1 & -1 & 0 \\ X & & A \end{pmatrix}$</span>
 $A = \mathrm{Mat}(\tilde u_2,\dots,\tilde u_n)$ sur $(e_3^{&#42;},\dots,e_n^{&#42;})$ ;
 $rg(A') = rg(A) + 2$
 <span class="trnote" data-type="illisible" data-page="009verso">(les nbr des λᵢ ≠ 0 donc le rang …)</span>

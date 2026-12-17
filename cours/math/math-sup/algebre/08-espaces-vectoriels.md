@@ -64,16 +64,20 @@ Soit $E$ un ensemble. On dit que $(E, +, \times, \cdot)$ est une **$\mathbb{K}$-
   = (\lambda a_n)&#95;{n \in \mathbb{N}} + (\mu a_n)&#95;{n \in \mathbb{N}} = \lambda \cdot P + \mu \cdot P$.
   De même, pour le produit, avec $d_n = \sum&#95;{i=0}^{n} a_i&#92;&#44; b&#95;{n-i}$ :
 
-$$\lambda \cdot (PQ) = \Big( \sum_{i=0}^{n} (\lambda a_i)\, b_{n-i} \Big)_{n \in \mathbb{N}}
-= (\lambda P)\, Q = \Big( \sum_{i=0}^{n} a_i\, (\lambda b_{n-i}) \Big)_{n \in \mathbb{N}}$$
+$$
+\lambda \cdot (PQ) = \Big( \sum_{i=0}^{n} (\lambda a_i)\, b_{n-i} \Big)_{n \in \mathbb{N}}
+= (\lambda P)\, Q = \Big( \sum_{i=0}^{n} a_i\, (\lambda b_{n-i}) \Big)_{n \in \mathbb{N}}
+$$
 
   $\mathbb{K}[X]$ reste une $\mathbb{K}$-algèbre.
 
 **Premier exemple générique.** Si $E_1, \dots, E_n$ sont des $\mathbb{K}$-espaces
 vectoriels, alors $E_1 \times E_2 \times \dots \times E_n$ est un e.v. pour les lois :
 
-$$(x_1, \dots, x_n), (y_1, \dots, y_n) \longmapsto (x_1 + y_1, \dots, x_n + y_n), \qquad
-\lambda \cdot (x_1, \dots, x_n) = (\lambda x_1, \dots, \lambda x_n)$$
+$$
+(x_1, \dots, x_n), (y_1, \dots, y_n) \longmapsto (x_1 + y_1, \dots, x_n + y_n), \qquad
+\lambda \cdot (x_1, \dots, x_n) = (\lambda x_1, \dots, \lambda x_n)
+$$
 
 $(E, +)$ est un groupe ; $\cdot$ est une loi de composition externe de
 $\mathbb{K} \times E \to E$ (où $E = E_1 \times \dots \times E_n$) car les $E_i$ sont
@@ -88,8 +92,10 @@ $\mathbb{R}^2$, $\mathbb{C}^n$ sont des $\mathbb{R}$-e.v.
 $\mathbb{K}$-corps : alors $F^E$ peut être muni d'une structure de $\mathbb{K}$-e.v. sur
 $F^E$. On définit, pour $f, g : E \to F$ :
 
-$$f + g : E \to F, \quad x \mapsto f(x) + g(x), \qquad
-\lambda f : E \to F, \quad x \mapsto \lambda f(x)$$
+$$
+f + g : E \to F, \quad x \mapsto f(x) + g(x), \qquad
+\lambda f : E \to F, \quad x \mapsto \lambda f(x)
+$$
 
 **Application.** $\mathbb{R}^{\mathbb{N}}$ et $\mathbb{C}^{\mathbb{N}}$ sont des
 $\mathbb{R}$-e.v. ; $\mathbb{C}^{\mathbb{N}}$ est un $\mathbb{C}$-e.v.
@@ -139,7 +145,9 @@ donc $-(\lambda x) = (-\lambda) \cdot x$.
 Soit $(x_i)&#95;{i \in I}$ une famille de vecteurs de $E$, $I$ quelconque. On appelle
 **combinaison linéaire** des $x_i$ une somme finie
 
-$$\sum_{i \in I} \lambda_i\, x_i$$
+$$
+\sum_{i \in I} \lambda_i\, x_i
+$$
 
 avec $(\lambda_i)&#95;{i \in I}$ **famille presque nulle** de scalaires,
 c'est-à-dire $(\lambda_i)&#95;{i \in I} \in \mathbb{K}^{(I)}$.
@@ -175,7 +183,9 @@ $J = &#92;&#123;i \mid D_i \neq 0&#92;&#125;$ est vide ou fini et $J \subset I&#
 ainsi $\sum&#95;{i \in I} (\lambda_i + \mu_i) x_i$ est une C.L. des $x_i$. De plus
 $(\lambda_i + \mu_i) \cdot x_i = \lambda_i x_i + \mu_i x_i$ et, comme la somme est finie :
 
-$$\sum_{i \in I} (\lambda_i + \mu_i) x_i = \sum_{i \in I} \lambda_i x_i + \sum_{i \in I} \mu_i x_i$$
+$$
+\sum_{i \in I} (\lambda_i + \mu_i) x_i = \sum_{i \in I} \lambda_i x_i + \sum_{i \in I} \mu_i x_i
+$$
 
 </div>
 
@@ -186,7 +196,9 @@ $$\sum_{i \in I} (\lambda_i + \mu_i) x_i = \sum_{i \in I} \lambda_i x_i + \sum_{
 - Dans $\mathbb{R}^2$, avec $u = (1, 1)$ et $v = (1, -1)$ : tout vecteur du plan
   est C.L. de $u$ et $v$, car
 
-$$\binom{x}{y} = \frac{x+y}{2} \binom{1}{1} + \frac{x-y}{2} \binom{1}{-1}$$
+$$
+\binom{x}{y} = \frac{x+y}{2} \binom{1}{1} + \frac{x-y}{2} \binom{1}{-1}
+$$
 
 <div class="bloc definition" markdown="1">
 
@@ -294,8 +306,10 @@ Soit $F = F_1 + F_2 + \dots + F_n$. Si $x \in F$, $x = x_1 + x_2 + \dots + x_n$ 
 $x_i \in F_i$ ; si $y \in F$, $y = y_1 + \dots + y_n$ avec $y_i \in F_i$. Pour
 $\lambda \in \mathbb{K}$ :
 
-$$\lambda x + y = (\lambda x_1 + y_1) + \dots + (\lambda x_n + y_n)
-= \lambda (x_1 + \dots + x_n) + y_1 + \dots + y_n$$
+$$
+\lambda x + y = (\lambda x_1 + y_1) + \dots + (\lambda x_n + y_n)
+= \lambda (x_1 + \dots + x_n) + y_1 + \dots + y_n
+$$
 
 donc $\lambda x + y \in F$. De plus $0_E = 0 + \dots + 0 \in F$.
 
@@ -327,7 +341,9 @@ $x = x_1 + \dots + x_n$ avec $x_i \in F_i$ est **unique**.
 
 <span class="bloc-titre">Exemple</span>
 
-$$\mathbb{C} = \mathbb{R} \oplus i\mathbb{R}$$
+$$
+\mathbb{C} = \mathbb{R} \oplus i\mathbb{R}
+$$
 
 </div>
 
@@ -382,7 +398,9 @@ $I = &#92;&#123;f : \mathbb{R} \to \mathbb{R} \mid f \text{ impaire}&#92;&#125;$
 $P = &#92;&#123;f : \mathbb{R} \to \mathbb{R} \mid f \text{ paire}&#92;&#125;$ sont deux s.e.v. de
 $\mathbb{R}^{\mathbb{R}}$ et $I \cap P = &#92;&#123;0&#92;&#125;$ (la fonction nulle) : on a
 
-$$I \oplus P = \mathbb{R}^{\mathbb{R}}$$
+$$
+I \oplus P = \mathbb{R}^{\mathbb{R}}
+$$
 
 </div>
 
@@ -397,12 +415,16 @@ $\mathbb{R}^{\mathbb{R}}$ s'écrit $f = f_i + f_p$ avec $f_i$ impaire et $f_p$ p
 $f(x) = f_i(x) + f_p(x)$ et $f(-x) = f_i(-x) + f_p(-x) = -f_i(x) + f_p(x)$ ;
 d'où, cas par cas :
 
-$$f_i(x) = \frac{f(x) - f(-x)}{2} \quad (\text{impaire}), \qquad
-f_p(x) = \frac{f(x) + f(-x)}{2} \quad (\text{paire})$$
+$$
+f_i(x) = \frac{f(x) - f(-x)}{2} \quad (\text{impaire}), \qquad
+f_p(x) = \frac{f(x) + f(-x)}{2} \quad (\text{paire})
+$$
 
 **Synthèse.** Soit $f \in \mathbb{R}^{\mathbb{R}}$ ; on peut écrire
 
-$$f(x) = \underbrace{\frac{f(x) - f(-x)}{2}}_{f_i(x)} + \underbrace{\frac{f(x) + f(-x)}{2}}_{f_p(x)}$$
+$$
+f(x) = \underbrace{\frac{f(x) - f(-x)}{2}}_{f_i(x)} + \underbrace{\frac{f(x) + f(-x)}{2}}_{f_p(x)}
+$$
 
 $f_i$ est impaire, $f_p$ est paire, donc $\mathbb{R}^{\mathbb{R}} = I + P$.
 De plus $f$ s'écrit, et ceci de manière unique, comme somme d'une fonction paire
@@ -414,7 +436,9 @@ et d'une fonction impaire.
 
 <span class="bloc-titre">Exemple</span>
 
-$$e^x = \operatorname{ch} x + \operatorname{sh} x$$
+$$
+e^x = \operatorname{ch} x + \operatorname{sh} x
+$$
 
 ($\operatorname{ch}$ paire, $\operatorname{sh}$ impaire).
 
@@ -445,7 +469,9 @@ $E = E_1 \oplus E_2 = E_1 \oplus E_3 = E_2 \oplus E_3$.
 
 $E_1, \dots, E_n$ sont en somme directe si et seulement si
 
-$$E_k \cap (E_{k+1} + \dots + E_n) = \{0\} \qquad \text{pour } 1 \leq k \leq n-1$$
+$$
+E_k \cap (E_{k+1} + \dots + E_n) = \{0\} \qquad \text{pour } 1 \leq k \leq n-1
+$$
 
 (en particulier $E&#95;{n-1} \cap E_n = &#92;&#123;0&#92;&#125;$).
 
@@ -520,7 +546,9 @@ $F$ contient $A$ (pour $x \in A$, $x = 1 \cdot x$) ; $F$ est un s.e.v. de $E$ : 
 $x \in F$, $x = \sum&#95;{i \in I} \lambda_i x_i$ avec $x_i \in A$ ; soit $y \in F$,
 $y = \sum&#95;{i \in I} \mu_i x_i$ ; pour tout $\lambda \in \mathbb{K}$ :
 
-$$\lambda x + y = \sum_{i \in I} (\lambda \lambda_i + \mu_i) x_i \in F$$
+$$
+\lambda x + y = \sum_{i \in I} (\lambda \lambda_i + \mu_i) x_i \in F
+$$
 
 $F$ est le plus petit s.e.v. contenant $A$, car si $A \subset H$ avec $H$ s.e.v.,
 $H$ contient toutes les C.L. de vecteurs de $A$ par stabilité de $+$ et $\cdot$.
@@ -759,7 +787,9 @@ Il existe $(\lambda_i)&#95;{i \in I} \in \mathbb{K}^{(I)}$ non nulle telle que
 $\sum&#95;{i \in I} \lambda_i x_i = 0$. Il existe $i_0 \in I$ avec $\lambda&#95;{i_0} \neq 0$ ;
 alors $\lambda&#95;{i_0}$ est inversible ($\mathbb{K}$ est un corps) et
 
-$$x_{i_0} = -\sum_{\substack{i \in I \\ i \neq i_0}} \left( \lambda_i \lambda_{i_0}^{-1} \right) x_i$$
+$$
+x_{i_0} = -\sum_{\substack{i \in I \\ i \neq i_0}} \left( \lambda_i \lambda_{i_0}^{-1} \right) x_i
+$$
 
 : $x&#95;{i_0}$ est C.L. des autres vecteurs.
 
@@ -799,7 +829,9 @@ $\sum&#95;{i \in I} \lambda_i x_i = 0$ et, comme $\mathcal{F}$ est libre,
 $\forall i \in I$, $\lambda_i = 0$ : impossible, car sinon $\lambda$ et les
 $\lambda_i$ seraient tous nuls. Donc $\lambda \neq 0$ et
 
-$$x = -\sum_{i \in I} \left( \lambda^{-1} \lambda_i \right) x_i \in \mathrm{Vect}(\mathcal{F})$$
+$$
+x = -\sum_{i \in I} \left( \lambda^{-1} \lambda_i \right) x_i \in \mathrm{Vect}(\mathcal{F})
+$$
 
 </div>
 
@@ -833,7 +865,9 @@ $x_1 = (\lambda_1 \lambda_2^{-1}) x_2$ : $(x_1, x_2)$ est liée.
 Supposons $H_n$ ($n \geq 1$). Soient $x_1, \dots, x&#95;{n+2}$ $n+2$ vecteurs C.L. de
 $y_1, \dots, y&#95;{n+1}$ :
 
-$$x_i = \lambda_{i,1} y_1 + \lambda_{i,2} y_2 + \dots + \lambda_{i,n+1} y_{n+1}, \quad 1 \leq i \leq n+2$$
+$$
+x_i = \lambda_{i,1} y_1 + \lambda_{i,2} y_2 + \dots + \lambda_{i,n+1} y_{n+1}, \quad 1 \leq i \leq n+2
+$$
 
 **1er cas** : $\forall 1 \leq i \leq n+2$, $\lambda&#95;{i, n+1} = 0$. Alors
 $x_1, \dots, x&#95;{n+1}$ sont C.L. de $y_1, \dots, y_n$ ; d'après $H_n$,
@@ -843,13 +877,17 @@ $(x_1, \dots, x&#95;{n+1})$ est liée, et $(x_1, \dots, x&#95;{n+1}, x&#95;{n+2}
 **2ème cas** : les $\lambda&#95;{i, n+1}$ sont non tous nuls ; quitte à renuméroter les
 lignes, on suppose $\lambda&#95;{n+2, n+1} \neq 0$. Posons
 
-$$z_i = x_i - \frac{\lambda_{i, n+1}}{\lambda_{n+2, n+1}}\, x_{n+2}, \qquad i = 1, \dots, n+1$$
+$$
+z_i = x_i - \frac{\lambda_{i, n+1}}{\lambda_{n+2, n+1}}\, x_{n+2}, \qquad i = 1, \dots, n+1
+$$
 
 Alors $z_i$ est C.L. de $y_1, \dots, y_n$ (le coefficient de $y&#95;{n+1}$ est nul), donc,
 d'après $H_n$, $z_1, \dots, z&#95;{n+1}$ sont liés : il existe $\mu_1, \dots, \mu&#95;{n+1}$
 non tous nuls tels que $\sum&#95;{i=1}^{n+1} \mu_i z_i = 0$. D'où
 
-$$\sum_{i=1}^{n+1} \mu_i x_i - \left( \sum_{i=1}^{n+1} \mu_i \frac{\lambda_{i, n+1}}{\lambda_{n+2, n+1}} \right) x_{n+2} = 0_E$$
+$$
+\sum_{i=1}^{n+1} \mu_i x_i - \left( \sum_{i=1}^{n+1} \mu_i \frac{\lambda_{i, n+1}}{\lambda_{n+2, n+1}} \right) x_{n+2} = 0_E
+$$
 
 Les $\mu_i$ étant non tous nuls, on obtient $0$ comme C.L. à coefficients non tous
 nuls de $x_1, \dots, x&#95;{n+2}$ : donc $(x_1, \dots, x&#95;{n+2})$ est liée.
@@ -873,8 +911,10 @@ $(n+2)$ polynômes de degré $\leq n$ sont liés, car C.L. de $1, X, \dots, X^n$
 On dit que $\mathcal{F}$ est **génératrice** si $\mathcal{F}$ engendre l'espace tout
 entier. Cela signifie :
 
-$$\forall x \in E,\ \exists (\lambda_i)_{i \in I} \in \mathbb{K}^{(I)} \mid
-x = \sum_{i \in I} \lambda_i x_i \qquad \text{pour } \mathcal{F} = (x_i)_{i \in I}$$
+$$
+\forall x \in E,\ \exists (\lambda_i)_{i \in I} \in \mathbb{K}^{(I)} \mid
+x = \sum_{i \in I} \lambda_i x_i \qquad \text{pour } \mathcal{F} = (x_i)_{i \in I}
+$$
 
 On a existence mais pas forcément unicité.
 
@@ -925,7 +965,9 @@ On dit qu'une famille $\mathcal{F}$ est une **base** de $E$ si c'est une famille
 Si $\mathcal{F} = (x_i)&#95;{i \in I}$ est une base de $E$, tout $x$ de $E$ s'écrit
 (existence et) manière **unique**
 
-$$x = \sum_{i \in I} \lambda_i x_i, \qquad (\lambda_i)_{i \in I} \in \mathbb{K}^{(I)}$$
+$$
+x = \sum_{i \in I} \lambda_i x_i, \qquad (\lambda_i)_{i \in I} \in \mathbb{K}^{(I)}
+$$
 
 Les $\lambda_i$ étant uniques, on les appelle **coordonnées** de $x$ suivant la
 base $\mathcal{F}$ ; $\lambda_i$ s'appelle la $i$-ème composante, ou composante
@@ -1035,8 +1077,10 @@ libre, c'est donc une base.
 
 Soit $E$ et $F$ deux $\mathbb{K}$-e.v., $u : E \to F$. $u$ est **linéaire** si
 
-$$\forall \lambda \in \mathbb{K},\ \forall x, y \in E,\quad
-\begin{cases} u(\lambda x) = \lambda u(x) \\ u(x + y) = u(x) + u(y) \end{cases}$$
+$$
+\forall \lambda \in \mathbb{K},\ \forall x, y \in E,\quad
+\begin{cases} u(\lambda x) = \lambda u(x) \\ u(x + y) = u(x) + u(y) \end{cases}
+$$
 
 </div>
 
@@ -1072,7 +1116,9 @@ $$\forall \lambda \in \mathbb{K},\ \forall x, y \in E,\quad
 Si $u$ est linéaire de $E$ vers $F$ et si $x$ est C.L. des $x_i$ :
 $x = \sum&#95;{i \in I} \lambda_i x_i$, alors
 
-$$u(x) = \sum_{i \in I} \lambda_i\, u(x_i)$$
+$$
+u(x) = \sum_{i \in I} \lambda_i\, u(x_i)
+$$
 
 </div>
 
@@ -1110,8 +1156,10 @@ alors $v \circ u \in \mathcal{L}&#95;{\mathbb{K}}(E, G)$.
 
 Pour $x, y \in E$ et $\lambda \in \mathbb{K}$ :
 
-$$(v \circ u)(\lambda x + y) = v\big( \lambda u(x) + u(y) \big)
-= \lambda\, (v \circ u)(x) + (v \circ u)(y)$$
+$$
+(v \circ u)(\lambda x + y) = v\big( \lambda u(x) + u(y) \big)
+= \lambda\, (v \circ u)(x) + (v \circ u)(y)
+$$
 
 car $v$ est linéaire.
 
@@ -1123,12 +1171,16 @@ car $v$ est linéaire.
 
 Si $u \in \mathcal{L}&#95;{\mathbb{K}}(E, F)$ et $v, w \in \mathcal{L}&#95;{\mathbb{K}}(F, G)$ :
 
-$$(v + w) \circ u = v \circ u + w \circ u$$
+$$
+(v + w) \circ u = v \circ u + w \circ u
+$$
 
 Si de plus $u_1 \in \mathcal{L}&#95;{\mathbb{K}}(E, F)$ :
 $v \circ (u + u_1) = v \circ u + v \circ u_1$ ; et pour tout $\lambda \in \mathbb{K}$ :
 
-$$\lambda (v \circ u) = (\lambda v) \circ u = v \circ (\lambda u)$$
+$$
+\lambda (v \circ u) = (\lambda v) \circ u = v \circ (\lambda u)
+$$
 
 </div>
 
@@ -1179,7 +1231,9 @@ est un s.e.v. de $F$.
 Soit $x' \in u(H)$ et $y' \in u(H)$, $\lambda \in \mathbb{K}$ :
 $x' = u(x)$ avec $x \in H$ ; $y' = u(y)$ avec $y \in H$. Alors
 
-$$\lambda x' + y' = \lambda u(x) + u(y) = u(\lambda x + y)$$
+$$
+\lambda x' + y' = \lambda u(x) + u(y) = u(\lambda x + y)
+$$
 
 car $u$ est linéaire, et <span class="trnote" data-type="corrigé" data-page="014recto" data-note="« λx+y ∈ H » sur le scan (c'est u(λx+y) qui appartient à u(H))">$\lambda x + y \in H$</span> car $H$ est un s.e.v.
 
@@ -1241,7 +1295,9 @@ $F$, donc $\mathrm{Vect}(u(\mathcal{F})) \subset u(V)$.
 Soit $y \in u(V)$ : $y = u(x)$ avec $x \in V$ ; or $V = \mathrm{Vect}(\mathcal{F})$,
 donc $x = \sum&#95;{i \in I} \lambda_i x_i$ avec $\mathcal{F} = (x_i)&#95;{i \in I}$. Alors
 
-$$y = u(x) = \sum_{i \in I} \lambda_i\, u(x_i) \in \mathrm{Vect}\big( u(\mathcal{F}) \big)$$
+$$
+y = u(x) = \sum_{i \in I} \lambda_i\, u(x_i) \in \mathrm{Vect}\big( u(\mathcal{F}) \big)
+$$
 
 donc $u(V) \subset \mathrm{Vect}(u(\mathcal{F}))$. Finalement
 $u(V) = \mathrm{Vect}(u(\mathcal{F}))$.
@@ -1339,7 +1395,9 @@ Si $u$ est linéaire, $u$ est parfaitement connue par la donnée des $(u(e_i))&#
 
 Si $(e_i)&#95;{i \in I}$ est une famille de vecteurs de $E$, montrons qu'il existe une application linéaire telle que $u(e_i) = f_i$ pour tout $i$. Posons, pour $x = \sum&#95;{i \in I} \lambda_i x_i$ : $u(x) = \sum&#95;{i \in I} \lambda_i f_i$. Alors $u$ est une application $E \to F$, et elle est bien linéaire : pour $x = \sum \lambda_i x_i$, $y = \sum \mu_i x_i$,
 
-$$u(\lambda x + y) = u\Big(\sum_{i \in I} (\lambda \lambda_i + \mu_i) x_i\Big) = \sum_{i \in I} (\lambda \lambda_i + \mu_i) f_i = \lambda \sum_{i \in I} \lambda_i f_i + \sum_{i \in I} \mu_i f_i = \lambda u(x) + u(y)$$
+$$
+u(\lambda x + y) = u\Big(\sum_{i \in I} (\lambda \lambda_i + \mu_i) x_i\Big) = \sum_{i \in I} (\lambda \lambda_i + \mu_i) f_i = \lambda \sum_{i \in I} \lambda_i f_i + \sum_{i \in I} \mu_i f_i = \lambda u(x) + u(y)
+$$
 
 Il existe une unique application linéaire telle que $\forall i \in I,\ u(e_i) = f_i$.
 
@@ -1361,7 +1419,9 @@ On dit que $\lambda \in \mathbb{K}$ est **valeur propre** d'une application lin�
 
 Si $\lambda$ est une valeur propre de $u$, on appelle **sous-espace propre** associé à $\lambda$ le sous-espace vectoriel
 
-$$E_\lambda = \{x \in E \mid u(x) = \lambda x\} = \operatorname{Ker}(u - \lambda \operatorname{Id})$$
+$$
+E_\lambda = \{x \in E \mid u(x) = \lambda x\} = \operatorname{Ker}(u - \lambda \operatorname{Id})
+$$
 
 </div>
 
@@ -1514,7 +1574,9 @@ $\mathcal{F} = (x_1, \dots, x_p)$ ; $\mathcal{F}$ libre donc $p \leq n$. Si $p =
 
 Dans $\mathbb{R}^4$, $\mathcal{B}$ base canonique. $\mathcal{F} = \big((1,0,1,0), (1,1,1,0)\big)$ est libre. $e_4 = (0,0,0,1) \notin \operatorname{Vect} \mathcal{F}$, donc $(\mathcal{F}, e_4)$ est libre.
 
-$$\operatorname{Vect} \mathcal{F} = \{(a+b, b, a+b, 0) \mid a, b \in \mathbb{R}\} = \{(c, b, c, 0) \mid b, c \in \mathbb{R}\}$$
+$$
+\operatorname{Vect} \mathcal{F} = \{(a+b, b, a+b, 0) \mid a, b \in \mathbb{R}\} = \{(c, b, c, 0) \mid b, c \in \mathbb{R}\}
+$$
 
 $V = \operatorname{Vect}(\mathcal{F}, e_4) = &#92;&#123;(c, b, c, d) \mid b, c, d \in \mathbb{R}&#92;&#125;$ ; $e_3 \notin V$ ; $(\mathcal{F}, e_3, e_4)$ est une base de $\mathbb{R}^4$.
 
@@ -1574,7 +1636,9 @@ Soit $\mathcal{B}$ une base de $F$, $F = \operatorname{Vect}(\mathcal{B})$ ; $\m
 
 Si $E$ est de dimension finie et $F, G$ deux sous-espaces vectoriels de $E$ :
 
-$$\dim(F + G) = \dim F + \dim G - \dim(F \cap G)$$
+$$
+\dim(F + G) = \dim F + \dim G - \dim(F \cap G)
+$$
 
 </div>
 
@@ -1588,7 +1652,9 @@ $\Sigma$ est génératrice de $F + G$ : si $x \in F + G$, $x$ s'écrit $x_F + x_
 
 $\Sigma$ est libre : si $\sum&#95;{i=1}^{n} \lambda_i e_i + \sum&#95;{i=n+1}^{p} \lambda_i f_i + \sum&#95;{i=n+1}^{q} \mu_i g_i = 0$, posons $x = -\sum&#95;{i=1}^{n} \lambda_i e_i - \sum&#95;{i=n+1}^{p} \lambda_i f_i \in F$ ; on a aussi $x = \sum&#95;{i=n+1}^{q} \mu_i g_i \in G$, donc $x \in F \cap G$, donc $x = \sum&#95;{i=1}^{n} \nu_i e_i = \sum&#95;{i=n+1}^{q} \mu_i g_i$ ; la famille $(e_1, \dots, e_n, g&#95;{n+1}, \dots, g_q)$ est libre (sous-famille d'une base de $G$), donc $\nu_i = 0$ et $\mu_i = 0$ pour $i > n$, d'où $x = 0$. Alors $\sum&#95;{i=1}^{n} \lambda_i e_i + \sum&#95;{i=n+1}^{p} \lambda_i f_i = 0$, et $(e_1, \dots, e_n, f&#95;{n+1}, \dots, f_p)$ est une base de $F$, donc libre, donc $\forall i \leq n,\ \lambda_i = 0$. Ainsi $\Sigma$ est libre, c'est une base de $F + G$, et
 
-$$\dim(F + G) = p + q - n = \dim F + \dim G - \dim(F \cap G)$$
+$$
+\dim(F + G) = p + q - n = \dim F + \dim G - \dim(F \cap G)
+$$
 
 </div>
 
@@ -1596,7 +1662,9 @@ $$\dim(F + G) = p + q - n = \dim F + \dim G - \dim(F \cap G)$$
 
 <span class="bloc-titre">Propriété</span>
 
-$$\dim(F \oplus G) = \dim F + \dim G$$
+$$
+\dim(F \oplus G) = \dim F + \dim G
+$$
 
 </div>
 
@@ -1630,7 +1698,9 @@ $F + G = E$ : $\dim(F + G) = \dim F + \dim G = p + (n - p) = n = \dim E$, donc $
 
 Si $\mathcal{F}$ est une famille de vecteurs d'un espace vectoriel $E$ et si $\operatorname{Vect} \mathcal{F}$ est de dimension finie, on appelle **rang** de $\mathcal{F}$ la dimension de $\operatorname{Vect}(\mathcal{F})$ :
 
-$$\operatorname{rg}(\mathcal{F}) = \dim\big(\operatorname{Vect}(\mathcal{F})\big)$$
+$$
+\operatorname{rg}(\mathcal{F}) = \dim\big(\operatorname{Vect}(\mathcal{F})\big)
+$$
 
 </div>
 
@@ -1755,7 +1825,9 @@ Si $\dim E = n$, on connaît l'existence d'un tel supplémentaire. Soit $\varphi
 
 Si $\dim E = n$, alors
 
-$$n = \dim \operatorname{Ker} u + \operatorname{rg} u$$
+$$
+n = \dim \operatorname{Ker} u + \operatorname{rg} u
+$$
 
 </div>
 
@@ -1775,7 +1847,9 @@ En dimension finie, on connaît l'existence d'un supplémentaire fini de $\opera
 
 Soient $a \in \mathbb{C}$, $b \in \mathbb{C}^&#42;$. Posons
 
-$$E = \{(u_n)_n \in \mathbb{C}^{\mathbb{N}} \mid u_{n+2} = a u_{n+1} + b u_n,\ n \geq 0\}$$
+$$
+E = \{(u_n)_n \in \mathbb{C}^{\mathbb{N}} \mid u_{n+2} = a u_{n+1} + b u_n,\ n \geq 0\}
+$$
 
 - $E$ est un sous-espace vectoriel de $\mathbb{C}^{\mathbb{N}}$ : $(0) \in E$ ; si $(u_n), (v_n) \in E$ et $\lambda \in \mathbb{C}$, alors $(u&#95;{n+2} + \lambda v&#95;{n+2}) = a(u&#95;{n+1} + \lambda v&#95;{n+1}) + b(u_n + \lambda v_n)$.
 - Soit $\varphi : E \to \mathbb{C}^2$, $(u_n)&#95;n \mapsto (u_0, u_1)$.
@@ -1788,11 +1862,15 @@ Cherchons une base de $E$. On cherche des solutions géométriques de $E$ : $(x^
 - **1er cas** $\Delta \neq 0$ : (1) admet 2 solutions distinctes $x_1 \neq x_2$. Posons $(u_n) = (x_1^n)&#95;n$, $(v_n) = (x_2^n)&#95;n$. Si $\forall n,\ \lambda_1 x_1^n = \lambda_2 x_2^n$ : pour $n = 0$, $\lambda_1 = \lambda_2$ ; pour $n = 1$, $\lambda_1 x_1 = \lambda_2 x_2$, incompatible car $x_1 \neq x_2$. Donc $((u_n), (v_n))$ est libre, c'est une base ($\dim E = 2$). Pour tout $(u_n) \in E$, $u_n = \lambda_1 x_1^n + \lambda_2 x_2^n$ ; on détermine $\lambda_1, \lambda_2$ par 2 conditions (en $n = 0$ et $n = 1$).
 - **2ème cas** $\Delta = 0$ : $x_1$ racine double. $(x_1^n)&#95;n \in E$ et $(n x_1^n)&#95;n \in E$ : en effet, avec $x_1 = \frac{a}{2}$,
 
-$$(n+2) x_1^{n+2} = (n+2)(a x_1^{n+1} + b x_1^n) = a(n+1) x_1^{n+1} + \big(a x_1 + b(n+2)\big) x_1^n = a(n+1) x_1^{n+1} + nb\, x_1^n$$
+$$
+(n+2) x_1^{n+2} = (n+2)(a x_1^{n+1} + b x_1^n) = a(n+1) x_1^{n+1} + \big(a x_1 + b(n+2)\big) x_1^n = a(n+1) x_1^{n+1} + nb\, x_1^n
+$$
 
 $(x_1^n)$ et $(n x_1^n)$ sont non proportionnelles, donc forment une base, et
 
-$$E = \big\{\big(\lambda x_1^n + \mu n x_1^n\big)_n \mid \lambda, \mu \in \mathbb{C}\big\}$$
+$$
+E = \big\{\big(\lambda x_1^n + \mu n x_1^n\big)_n \mid \lambda, \mu \in \mathbb{C}\big\}
+$$
 
 Soit maintenant $a, b \in \mathbb{R}$, $b \neq 0$. $F = &#92;&#123;(u_n)&#95;n \in \mathbb{R}^{\mathbb{N}} \mid u&#95;{n+2} = a u&#95;{n+1} + b u_n&#92;&#125;$ est un sous-espace vectoriel de $\mathbb{R}^{\mathbb{N}}$ (vu comme $\mathbb{R}$-espace vectoriel) de dimension $2$. $x^2 = ax + b$.
 
@@ -1800,7 +1878,9 @@ Soit maintenant $a, b \in \mathbb{R}$, $b \neq 0$. $F = &#92;&#123;(u_n)&#95;n \
 - si $\Delta = 0$ : $x_1$ racine double, $F = &#92;&#123;((\lambda + n\mu) x_1^n)&#95;n \mid \lambda, \mu \in \mathbb{R}&#92;&#125;$ ;
 - si $\Delta < 0$ : $x_1, \overline{x_1} \in \mathbb{C} \setminus \mathbb{R}$ racines de (1). $E = &#92;&#123;(u_n)&#95;n \in \mathbb{C}^{\mathbb{N}} \mid u&#95;{n+2} = a u&#95;{n+1} + b u_n&#92;&#125; = &#92;&#123;(\lambda x_1^n + \mu \overline{x_1}^n)&#95;n \mid \lambda, \mu \in \mathbb{C}&#92;&#125;$. Posons $u_n = \dfrac{x_1^n + \overline{x_1}^n}{2}$ et $v_n = \dfrac{x_1^n - \overline{x_1}^n}{2i}$ : $x_1^n = u_n + i v_n$, $\overline{x_1}^n = u_n - i v_n$. Tout élément de $E$ est combinaison linéaire de $(x_1^n)&#95;n$ et $(\overline{x_1}^n)&#95;n$, donc de $(u_n)$ et $(v_n)$ : $E \subset \operatorname{Vect}((u_n), (v_n))$ et réciproquement $\operatorname{Vect}((u_n), (v_n)) \subset \operatorname{Vect}((x_1^n), (\overline{x_1}^n)) = E$. $((u_n), (v_n))$ est une base. $u_n = \mathrm{Re}(x_1^n)$ et $v_n = \mathrm{Im}(x_1^n)$ ; $(u_n)$ et $(v_n)$ sont des suites réelles. $\lambda (u_n)&#95;n + \mu (v_n)&#95;n \in \mathbb{R}^{\mathbb{N}} \iff \forall n,\ \overline{\lambda} u_n + \overline{\mu} v_n = \lambda u_n + \mu v_n \iff \overline{\lambda} = \lambda$ et $\overline{\mu} = \mu$ car $((u_n), (v_n))$ est libre. Donc
 
-$$F = \{\lambda (u_n)_n + \mu (v_n)_n \mid \lambda, \mu \in \mathbb{R}\}$$
+$$
+F = \{\lambda (u_n)_n + \mu (v_n)_n \mid \lambda, \mu \in \mathbb{R}\}
+$$
 
 </div>
 
@@ -1834,7 +1914,9 @@ Si $u \in \mathcal{L}(E, F)$ est bijective, alors $u^{-1} \in \mathcal{L}(F, E)$
 
 On pose $v = u^{-1}$. Alors
 
-$$v(x + \lambda y) = v\big(u(v(x)) + \lambda u(y)\big) = v\big(u(v(x) + \lambda v(y))\big) = (v \circ u)(v(x) + \lambda v(y)) = v(x) + \lambda v(y)$$
+$$
+v(x + \lambda y) = v\big(u(v(x)) + \lambda u(y)\big) = v\big(u(v(x) + \lambda v(y))\big) = (v \circ u)(v(x) + \lambda v(y)) = v(x) + \lambda v(y)
+$$
 
 car $u$ est linéaire. Donc $v$ est linéaire.
 
@@ -1976,7 +2058,9 @@ Si $s \in \mathcal{L}(E)$, $s$ est une symétrie si et seulement si $s^2 = \oper
 
 Si $x \in \operatorname{Ker}(s - \operatorname{Id}) \cap \operatorname{Ker}(s + \operatorname{Id})$, alors $s(x) = x = -x$, donc $2x = 0_E$ et $x = 0_E$ (car $\mathbb{K}$ est de caractéristique $\neq 2$) : la somme est directe. $\operatorname{Ker}(s - \operatorname{Id}) \oplus \operatorname{Ker}(s + \operatorname{Id}) = E$ : pour $x \in E$,
 
-$$x = \frac{s(x) + x}{2} + \frac{x - s(x)}{2} = x_1 + x_2$$
+$$
+x = \frac{s(x) + x}{2} + \frac{x - s(x)}{2} = x_1 + x_2
+$$
 
 avec $s(x_1) = \frac{1}{2}(s^2(x) + s(x)) = x_1$, donc $x_1 \in \operatorname{Ker}(s - \operatorname{Id})$, et $s(x_2) = \frac{1}{2}(s(x) - s^2(x)) = -x_2$, donc $x_2 \in \operatorname{Ker}(s + \operatorname{Id})$.
 
@@ -2036,7 +2120,9 @@ On note $E^&#42; = \mathcal{L}&#95;{\mathbb{K}}(E, \mathbb{K})$ et on l'appelle 
 
 $u^&#42; : \mathbb{R}^3 \to \mathbb{R}$, $(x, y, z) \mapsto 2x + y + z$ est une forme linéaire, et
 
-$$\operatorname{Ker} u^* = \{(x, y, z) \mid 2x + y + z = 0\}$$
+$$
+\operatorname{Ker} u^* = \{(x, y, z) \mid 2x + y + z = 0\}
+$$
 
 est un hyperplan vectoriel de base $\big((1, 0, -2), (0, 1, -1)\big)$.
 
@@ -2058,7 +2144,9 @@ $\Rightarrow$ Si $H = \operatorname{Ker} u^&#42;$ avec $u^&#42; \neq 0$ : $\dim 
 
 $\Leftarrow$ Soit $H$ un hyperplan : soit $\mathcal{B} = (e_1, \dots, e&#95;{n-1})$ une base de $H$ ($\dim H = n - 1$). Complétons $\mathcal{B}$ en une base de $E$ : $(e_1, \dots, e_n)$. Définissons $u^&#42;$ par $u^&#42;(e_i) = 0$ pour $i = 1, \dots, n-1$ et $u^&#42;(e_n) = 1$. J'ai déterminé l'image d'une base, donc une forme linéaire $u^&#42;$. Alors
 
-$$\operatorname{Ker} u^* = \Big\{x = \sum_{i=1}^{n} \lambda_i e_i \mid u^*(x) = 0\Big\} = \Big\{\sum_{i=1}^{n-1} \lambda_i e_i \mid \lambda_n = 0\Big\} = \operatorname{Vect}(e_1, \dots, e_{n-1}) = H$$
+$$
+\operatorname{Ker} u^* = \Big\{x = \sum_{i=1}^{n} \lambda_i e_i \mid u^*(x) = 0\Big\} = \Big\{\sum_{i=1}^{n-1} \lambda_i e_i \mid \lambda_n = 0\Big\} = \operatorname{Vect}(e_1, \dots, e_{n-1}) = H
+$$
 
 et $u^&#42;(e_n) = 1$, donc $u^&#42; \neq 0$.
 
@@ -2098,7 +2186,9 @@ On appelle **équation d'un hyperplan** une équation du type $u^&#42;(x) = 0$ a
 
 Soit $A$ une partie de $E$. $A$ est un **sous-espace affine** de $E$ si
 
-$$\forall (x_i)_{i \in I} \in A^I,\ \forall (\lambda_i)_{i \in I} \in \mathbb{K}^I,\quad \sum_{i \in I} \lambda_i = 1 \ \Rightarrow\ \sum_{i \in I} \lambda_i x_i \in A$$
+$$
+\forall (x_i)_{i \in I} \in A^I,\ \forall (\lambda_i)_{i \in I} \in \mathbb{K}^I,\quad \sum_{i \in I} \lambda_i = 1 \ \Rightarrow\ \sum_{i \in I} \lambda_i x_i \in A
+$$
 
 (autrement dit, $A$ est stable par barycentre).
 
@@ -2111,7 +2201,9 @@ $$\forall (x_i)_{i \in I} \in A^I,\ \forall (\lambda_i)_{i \in I} \in \mathbb{K}
 - $\varnothing$ est un sous-espace affine ;
 - si $H$ est un sous-espace vectoriel et $x_0 \in E$, alors $x_0 + H$ est un sous-espace affine : si $\lambda + \mu = 1$,
 
-$$\lambda(x_0 + k x_1) + \mu(x_0 + k' x_1) = (\lambda + \mu) x_0 + (\lambda k + \mu k') x_1 = x_0 + k'' x_1 \in A$$
+$$
+\lambda(x_0 + k x_1) + \mu(x_0 + k' x_1) = (\lambda + \mu) x_0 + (\lambda k + \mu k') x_1 = x_0 + k'' x_1 \in A
+$$
 
 - $A = &#92;&#123;(u_n)&#95;n \in \mathbb{R}^{\mathbb{N}} \mid u&#95;{n+1} = 2u_n + a&#92;&#125;$, $a \in \mathbb{R}$.
 
@@ -2165,7 +2257,9 @@ Soit $V$ un sous-espace vectoriel de $E$ et $x_0 \in E$ : il existe un unique so
 
 Si $A$ existe, d'après ce qui précède $V = &#92;&#123;x - x_0 \mid x \in A&#92;&#125;$, donc $A = &#92;&#123;x_0 + y \mid y \in V&#92;&#125;$ : unicité. Réciproquement, posons $A = x_0 + V$. $x_0 \in A$ (car $0 \in V$). Soit $(x_i)&#95;{i \in I}$ une famille de vecteurs de $A$ et $(\lambda_i)&#95;{i \in I}$ une famille de scalaires telle que $\sum \lambda_i = 1$. $x_i \in A$, donc $x_i = x_0 + y_i$ avec $y_i \in V$. Alors
 
-$$\sum_{i \in I} \lambda_i x_i = x_0 + \sum_{i \in I} \lambda_i y_i \in A$$
+$$
+\sum_{i \in I} \lambda_i x_i = x_0 + \sum_{i \in I} \lambda_i y_i \in A
+$$
 
 car $\sum \lambda_i y_i \in V$ ($V$ est un sous-espace vectoriel). Donc $A$ est un sous-espace affine non vide, de sous-espace directeur $&#92;&#123;x - x_0 \mid x \in A&#92;&#125; = V$.
 
@@ -2195,7 +2289,9 @@ Soit $(x_i)&#95;{i \in I} \in (A_1 \cap A_2)^I$ et $(\lambda_i)&#95;{i \in I} \i
 
 Supposons $A_1 \cap A_2 \neq \varnothing$ ; soient $V_1$, $V_2$ les espaces directeurs de $A_1$, $A_2$. Soit $x_0 \in A_1 \cap A_2$ : $A_1 = x_0 + V_1$, $A_2 = x_0 + V_2$. Soit $V$ l'espace directeur de $A_1 \cap A_2$ :
 
-$$V = \{x - x_0 \mid x \in A_1 \cap A_2\} = \{x - x_0 \mid (x - x_0) \in V_1 \text{ et } (x - x_0) \in V_2\} = V_1 \cap V_2$$
+$$
+V = \{x - x_0 \mid x \in A_1 \cap A_2\} = \{x - x_0 \mid (x - x_0) \in V_1 \text{ et } (x - x_0) \in V_2\} = V_1 \cap V_2
+$$
 
 </div>
 
@@ -2251,7 +2347,9 @@ L'équation d'un hyperplan affine est $u^&#42;(x) = a$ avec $a \in \mathbb{K}$, 
 
 **Lemme.** Si $u^&#42;$ est une forme linéaire et $a \in \mathbb{K}$, soit $A = &#92;&#123;x \in E \mid u^&#42;(x) = a&#92;&#125;$. Si $u^&#42; = 0$ : si $a = 0$, $A = E$ ; si $a \neq 0$, $A = \varnothing$. Si $u^&#42; \neq 0$ : d'abord $A \neq \varnothing$ car $\operatorname{rg} u^&#42; = 1$, $\operatorname{Im} u^&#42; = \mathbb{K}$, donc $\exists b \in E$ tel que $u^&#42;(b) = a$ ; alors
 
-$$A = \{x \in E \mid u^*(x) = u^*(b)\} = \{x \in E \mid x - b \in \operatorname{Ker} u^*\} = b + \operatorname{Ker} u^*$$
+$$
+A = \{x \in E \mid u^*(x) = u^*(b)\} = \{x \in E \mid x - b \in \operatorname{Ker} u^*\} = b + \operatorname{Ker} u^*
+$$
 
 sea affine de direction $\operatorname{Ker} u^&#42;$. Si $\dim E = n$ et $u^&#42; \neq 0$ : $A = &#92;&#123;x \in E \mid u^&#42;(x) = a&#92;&#125;$ est un sous-espace affine de direction l'hyperplan vectoriel $\operatorname{Ker} u^&#42;$, d'équation $u^&#42;(x) = 0$. Donc $A$ est un hyperplan affine.
 
@@ -2277,7 +2375,9 @@ Soit $u \in \mathcal{L}(E, F)$, $y \in F$, $A_y = &#92;&#123;x \in E \mid u(x) =
 
 $A = &#92;&#123;(u_n)&#95;n \in \mathbb{C}^{\mathbb{N}} \mid u&#95;{n+2} = a u&#95;{n+1} + b u_n + c&#92;&#125;$. Soient $u^0, u^1, \dots, u^k \in A$ et $\lambda_0, \dots, \lambda_k \in \mathbb{K}$ tels que $\sum&#95;{i=0}^{k} \lambda_i = 1$. Alors
 
-$$\Big(\sum_{i=0}^{k} \lambda_i u^i\Big)_{n+2} = \sum_{i=0}^{k} \lambda_i u^i_{n+2} = \sum_{i=0}^{k} \lambda_i \big(a u^i_{n+1} + b u^i_n + c\big) = a\Big(\sum_{i=0}^{k} \lambda_i u^i\Big)_{n+1} + b\Big(\sum_{i=0}^{k} \lambda_i u^i\Big)_n + c$$
+$$
+\Big(\sum_{i=0}^{k} \lambda_i u^i\Big)_{n+2} = \sum_{i=0}^{k} \lambda_i u^i_{n+2} = \sum_{i=0}^{k} \lambda_i \big(a u^i_{n+1} + b u^i_n + c\big) = a\Big(\sum_{i=0}^{k} \lambda_i u^i\Big)_{n+1} + b\Big(\sum_{i=0}^{k} \lambda_i u^i\Big)_n + c
+$$
 
 donc $\big(\sum&#95;{i=0}^{k} \lambda_i u^i\big) \in A$ : $A$ est un sous-espace affine.
 
@@ -2335,7 +2435,7 @@ Tout plan qui contient $D$ a une équation de la forme $\alpha(x + y + z) + \bet
 
 <ol class="enonces">
 <li>Soit $E = \mathbb{R}&#95;+^&#42; \times \mathbb{R}$ muni des lois $+$ et $\cdot$ définies ci-dessous. Montrer que $(E, +, \cdot)$ est un $\mathbb{R}$-espace vectoriel.
-$$(a, b) + (c, d) = (ac, b + d) \qquad \lambda(a, b) = (a^\lambda, \lambda b)$$</li>
+$(a, b) + (c, d) = (ac, b + d) \qquad \lambda(a, b) = (a^\lambda, \lambda b)$</li>
 <li>Dans $\mathbb{R}^3$ muni des lois usuelles, les ensembles suivants sont-ils des sous-espaces vectoriels ?
 $A = &#92;&#123;x + 2y + 3z \mid (x, y, z) \in \mathbb{R}^3&#92;&#125;$, $B = &#92;&#123;(x, y, z) \mid x^2 + y^2 + z^2 = 1&#92;&#125;$, $C = &#92;&#123;(x, y, z) \mid x \geq 0&#92;&#125;$.</li>
 <li>Soit $E = \mathbb{R}^n$ muni des lois usuelles. Les ensembles suivants sont-ils des sous-espaces vectoriels ?
@@ -2344,7 +2444,7 @@ $A = &#92;&#123;(x_1, \dots, x_n) \mid x_1 = x_n = 0&#92;&#125;$, $B = &#92;&#12
 $A = &#92;&#123;\text{trinômes du second degré}&#92;&#125;$, $B = &#92;&#123;f \mid f(1) = 2f(0)&#92;&#125;$, $C = &#92;&#123;f \mid f(1) - f(0) = 1&#92;&#125;$, $D = &#92;&#123;f \mid \forall x \in \mathbb{R},\ f(1 - x) = f(x)&#92;&#125;$, $E = &#92;&#123;f \mid f \text{ bornée sur } \mathbb{R}&#92;&#125;$, $F = &#92;&#123;f \mid f \text{ est } \mathcal{C}^\infty \text{ sur } \mathbb{R}&#92;&#125;$, $G = &#92;&#123;f \mid f \text{ tend vers } 0 \text{ en } +\infty&#92;&#125;$, $H = &#92;&#123;f \mid f \text{ continue par morceaux sur } \mathbb{R}&#92;&#125;$.</li>
 <li>Soit $A$, $B$, $C$ trois sous-espaces d'un $\mathbb{K}$-espace vectoriel $E$ tels que $A \cap B = A \cap C$, $A + B = A + C$ et $B \subset C$. Montrer que $B = C$.</li>
 <li>Soit $A$, $B$, $C$ trois sous-espaces d'un $\mathbb{K}$-espace vectoriel $E$. Montrer l'équivalence :
-$$\{A \cap B = \{0\},\ (A + B) \cap C = \{0\}\} \iff \{A \cap C = \{0\},\ (A + C) \cap B = \{0\}\}$$</li>
+$&#92;&#123;A \cap B = &#92;&#123;0&#92;&#125;,\ (A + B) \cap C = &#92;&#123;0&#92;&#125;&#92;&#125; \iff &#92;&#123;A \cap C = &#92;&#123;0&#92;&#125;,\ (A + C) \cap B = &#92;&#123;0&#92;&#125;&#92;&#125;$</li>
 <li>Montrer que dans $\mathbb{R}^3$, $\operatorname{Vect}\big((1, 2, 3), (2, -1, 1)\big) = \operatorname{Vect}\big((1, 0, 1), (0, 1, 1)\big)$.</li>
 <li>Soit $E$ un $\mathbb{K}$-ev, $A$ et $B$ deux parties non vides de $E$. Comparer :
 $\operatorname{Vect}(A \cap B)$ et $\operatorname{Vect}(A) \cap \operatorname{Vect}(B)$ ;
@@ -2391,14 +2491,14 @@ $a = (1, 1, 1, 1)$, $b = (0, 1, 2, -1)$, $c = (1, 0, 1, -2)$, $d = (2, 1, 0, -1)
 <ol>
 <li>Montrer que $p + q$ est un projecteur si et seulement si $p \circ q = q \circ p = 0$ ;</li>
 <li>On suppose que $p + q$ est un projecteur. Montrer que :
-$$\operatorname{Im}(p + q) = \operatorname{Im}(p) \oplus \operatorname{Im}(q) \qquad \operatorname{Ker}(p + q) = \operatorname{Ker}(p) \cap \operatorname{Ker}(q)$$</li>
+$\operatorname{Im}(p + q) = \operatorname{Im}(p) \oplus \operatorname{Im}(q) \qquad \operatorname{Ker}(p + q) = \operatorname{Ker}(p) \cap \operatorname{Ker}(q)$</li>
 </ol>
 </li>
 <li value="23">Soit $p$ et $q$ deux projecteurs d'un $\mathbb{R}$-ev $E$ tels que $p \circ q = q \circ p$.
 <ol>
 <li>Montrer que $p \circ q$ est un projecteur.</li>
 <li>Montrer que :
-$$\operatorname{Im}(p \circ q) = \operatorname{Im}(p) \cap \operatorname{Im}(q) \qquad \operatorname{Ker}(p \circ q) = \operatorname{Ker}(p) + \operatorname{Ker}(q)$$</li>
+$\operatorname{Im}(p \circ q) = \operatorname{Im}(p) \cap \operatorname{Im}(q) \qquad \operatorname{Ker}(p \circ q) = \operatorname{Ker}(p) + \operatorname{Ker}(q)$</li>
 </ol>
 </li>
 <li value="24">Soit $E$ l'ensemble des fonctions $\mathcal{C}^\infty$ et $2\pi$-périodiques sur $\mathbb{R}$. Montrer que $E$ est un $\mathbb{R}$-espace vectoriel et que $T : f \mapsto f'$ est un endomorphisme de $E$. Montrer que $\operatorname{Ker} T$ et $\operatorname{Im} T$ sont supplémentaires.</li>
@@ -2420,7 +2520,7 @@ $$\operatorname{Im}(p \circ q) = \operatorname{Im}(p) \cap \operatorname{Im}(q) 
 </ol>
 </li>
 <li>Soit $u \in \mathcal{L}(\mathbb{R}^3)$ définie par
-$$u(e_1) = \frac{2}{3}(e_1 + e_2 - e_3) \qquad u(e_2) = \frac{1}{3}(-e_1 - e_2 + e_3) \qquad u(e_3) = 2e_3$$
+$u(e_1) = \frac{2}{3}(e_1 + e_2 - e_3) \qquad u(e_2) = \frac{1}{3}(-e_1 - e_2 + e_3) \qquad u(e_3) = 2e_3$
 Déterminer les valeurs propres de $u$ et les sous-espaces propres associés.</li>
 <li>Montrer que $&#124;\operatorname{rg} f - \operatorname{rg} g&#124; \leq \operatorname{rg}(f \circ g) \leq \operatorname{rg}(f) + \operatorname{rg}(g)$. En déduire $\operatorname{rg} f + \operatorname{rg} g \leq n$ si $f \circ g = 0$, et $\operatorname{rg} f + \operatorname{rg} g \geq n$ si $f \circ g$ est inversible.</li>
 <li>Soit $f \in \mathcal{L}(E)$. On suppose que $(\forall x \in E,\ \exists q \in \mathbb{N} \mid f^q(x) = 0)$. Montrer qu'il existe $p \in \mathbb{N}$ tel que $f^p = 0$.</li>

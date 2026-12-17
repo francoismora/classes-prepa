@@ -371,7 +371,7 @@ ex : $\int_0^{+\infty} \frac{dt}{t^\alpha}$ diverge car $\int_0^1 \frac{dt}{t^\a
 
 Plus généralement, on étudie chaque « pb » séparément :
 
-- type $\int_{-\infty}^{+\infty} f$ : on dit que $\int_{-\infty}^{+\infty} f$ converge si $\int_{-\infty}^{c} f(t)dt$ converge et $\int_c^{+\infty} f(t)dt$ converge ;
+- type $\int&#95;{-\infty}^{+\infty} f$ : on dit que $\int&#95;{-\infty}^{+\infty} f$ converge si $\int&#95;{-\infty}^{c} f(t)dt$ converge et $\int_c^{+\infty} f(t)dt$ converge ;
 - type $\int_a^{+\infty}$ avec $f$ non bornée sur $]a,+\infty[$ ;
 - type $\int_a^b$ avec $f$ <span class="trnote" data-type="inferé" data-page="006">non bornée</span> au voisinage de $a$ et de $b$.
 
@@ -380,7 +380,7 @@ Plus généralement, on étudie chaque « pb » séparément :
 <div class="bloc exemple" markdown="1">
 <span class="bloc-titre">Exemple</span>
 
-ex : $\int_{-1}^{1} \frac{x^4}{(x^2+1)\sqrt{1-x^2}}dx$ ; en $1$ : $f(x) \sim \frac{1}{2\sqrt{2}\sqrt{1-x}}$ et $\int_0^1 \frac{dx}{\sqrt{1-x}}$ converge ; en $-1$ : idem ($f$ paire).
+ex : $\int&#95;{-1}^{1} \frac{x^4}{(x^2+1)\sqrt{1-x^2}}dx$ ; en $1$ : $f(x) \sim \frac{1}{2\sqrt{2}\sqrt{1-x}}$ et $\int_0^1 \frac{dx}{\sqrt{1-x}}$ converge ; en $-1$ : idem ($f$ paire).
 
 </div>
 
@@ -438,7 +438,7 @@ $$
 
 Soit $f$ continue sur $]a,b[$ (éventuellement $a = -\infty$, $b = +\infty$).
 Soit $\varphi$ C¹, difféomorphe de $]\alpha,\beta[$ sur $]a,b[$ ($\alpha, \beta$ peuvent aussi prendre les valeurs $-\infty, +\infty$), telle que $\lim&#95;{t\to\alpha} \varphi(t) = a$ et $\lim&#95;{t\to\beta} \varphi(t) = b$.
-Alors $\int_\alpha^\beta (f\circ\varphi)\varphi'(t)dt$ et $\int_a^b f(x)dx$ sont de même nature, et en cas de convergence il y a égalité des 2 intégrales.
+Alors $\int&#95;\alpha^\beta (f\circ\varphi)\varphi'(t)dt$ et $\int_a^b f(x)dx$ sont de même nature, et en cas de convergence il y a égalité des 2 intégrales.
 
 </div>
 
@@ -492,7 +492,7 @@ b) Quelle est la nature de $\int_0^{+\infty} \frac{x\sin x}{(1+x^2)^2}dx$ ?</li>
 b) En déduire la nature de la série de terme général $\frac{1}{n\ln n}$.
 c) Comment peut-on généraliser ?</li>
 <li>On veut calculer $\int_0^{+\infty} \frac{\sin x}{x}dx$.
-a) On pose $I_n = \int_0^{\pi/2} \cotan x \sin(2nx)dx$. Calculer $I_{n+1}$ en fonction de $I_n$ et en déduire $I_n$.
+a) On pose $I_n = \int_0^{\pi/2} \cotan x \sin(2nx)dx$. Calculer $I&#95;{n+1}$ en fonction de $I_n$ et en déduire $I_n$.
 b) $J_n = \int_0^{\pi/2} \frac{\sin(2nx)}{x}dx$. Montrer que $J_n$ est convergente.
 c) Montrer que l'application $f(x) = \cotan x - \frac{1}{x}$ est de classe C¹ sur $[0,\pi/2]$.
 d) En déduire que $I_n - J_n$ converge vers 0.

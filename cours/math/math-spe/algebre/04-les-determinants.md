@@ -766,13 +766,7 @@ $$
 ## Exercices
 
 <ol class="enonces">
-<li> <span class="trnote" data-type="inferé" data-page="11">Calculer le déterminant</span> $$
-\begin{vmatrix}
-2 & -1 & 0 \\
--1 & 2 & -1 \\
-0 & -1 & 2
-\end{vmatrix}
-$$ </li>
+<li> <span class="trnote" data-type="inferé" data-page="11">Calculer le déterminant</span> $\begin{vmatrix} 2 & -1 & 0 \\ -1 & 2 & -1 \\ 0 & -1 & 2 \end{vmatrix}$ </li>
 <li> Soient $A, B \in \mathcal{M}&#95;n(\mathbb{Z})$ telles que $\det A \wedge \det B = 1$. Montrer qu'il existe $U, V \in \mathcal{M}&#95;n(\mathbb{Z})$ telles que $AU + BV = I_n$. </li>
 <li> Soit $f : \mathbb{N} \to \mathbb{N}$ telle que :
 1) $\forall n \in \mathbb{N},\ f(f(n)) = n$ ;

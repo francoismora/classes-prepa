@@ -21,7 +21,9 @@ $\mathbb{C}$.
 
 Sur $\mathbb{K}[X] \times \mathbb{K}[X]^&#42;$, on définit la relation $\mathcal{R}$ :
 
-$$(P, Q)\ \mathcal{R}\ (P', Q') \iff P Q' = P' Q$$
+$$
+(P, Q)\ \mathcal{R}\ (P', Q') \iff P Q' = P' Q
+$$
 
 <div class="bloc propriete" markdown="1">
 
@@ -36,9 +38,11 @@ $\overline{(P,Q)}$) la classe de $(P, Q)$.
 
 <span class="bloc-titre">Lois sur $\mathbb{K}(X)$</span>
 
-$$\frac{P}{Q} + \frac{S}{T} = \frac{PT + QS}{QT}, \qquad
+$$
+\frac{P}{Q} + \frac{S}{T} = \frac{PT + QS}{QT}, \qquad
 \frac{P}{Q} \times \frac{S}{T} = \frac{PS}{QT}, \qquad
-\lambda \cdot \frac{P}{Q} = \frac{\lambda P}{Q}$$
+\lambda \cdot \frac{P}{Q} = \frac{\lambda P}{Q}
+$$
 
 </div>
 
@@ -50,7 +54,9 @@ Il faut vérifier que ces lois ne dépendent pas des représentants choisis. Si
 $(P, Q) \mathcal{R} (P', Q')$ et $(S, T) \mathcal{R} (S', T')$, c'est-à-dire
 $PQ' = P'Q$ et $ST' = S'T$, alors
 
-$$(PT + QS)\, Q'T' = P T Q' T' + Q S Q' T' = P' Q T T' + S' T' Q Q' = (P'T' + Q'S')\, QT$$
+$$
+(PT + QS)\, Q'T' = P T Q' T' + Q S Q' T' = P' Q T T' + S' T' Q Q' = (P'T' + Q'S')\, QT
+$$
 
 et de même $(PS)(QT)' $... c'est-à-dire $(PS)(Q'T') = (P'Q')(ST')$... donc
 $\dfrac{PT+QS}{QT} \mathcal{R} \dfrac{P'T'+Q'S'}{Q'T'}$, et l'addition est bien
@@ -131,8 +137,10 @@ représentant** choisi (noter $\deg$ le degré usuel, avec $\deg 0 = -\infty$).
 
 <span class="bloc-titre">Proposition</span>
 
-$$\deg\left(\frac{A}{B} + \frac{C}{D}\right) \leq \max\left(\deg \frac{A}{B},\ \deg \frac{C}{D}\right), \qquad
-\deg\left(\frac{A}{B} \times \frac{C}{D}\right) = \deg \frac{A}{B} + \deg \frac{C}{D}$$
+$$
+\deg\left(\frac{A}{B} + \frac{C}{D}\right) \leq \max\left(\deg \frac{A}{B},\ \deg \frac{C}{D}\right), \qquad
+\deg\left(\frac{A}{B} \times \frac{C}{D}\right) = \deg \frac{A}{B} + \deg \frac{C}{D}
+$$
 
 avec égalité dans la première inégalité si $\deg \dfrac{A}{B} \neq \deg \dfrac{C}{D}$.
 
@@ -163,8 +171,10 @@ $F$. On dit que $z \in \mathbb{K}$ est :
 Soit $F \in \mathbb{K}(X)$ ayant des pôles, et $\dfrac{A}{B}$ sa représentation
 irréductible. L'application
 
-$$\varphi : \mathbb{K} \setminus \{\text{pôles de } F\} \to \mathbb{K}, \qquad
-x \mapsto \frac{A(x)}{B(x)}$$
+$$
+\varphi : \mathbb{K} \setminus \{\text{pôles de } F\} \to \mathbb{K}, \qquad
+x \mapsto \frac{A(x)}{B(x)}
+$$
 
 est la **fonction rationnelle** associée à $F$.
 
@@ -226,8 +236,10 @@ $F - E = \dfrac{R}{B}$ et $\deg(F - E) = \deg R - \deg B < 0$.
 
 <span class="bloc-titre">Exemples</span>
 
-$$\frac{X^3 + X^2 - X + 1}{X^2 + 1} = X + 1 + \frac{-2X}{X^2+1}, \qquad
-\frac{X^2}{(X+1)^2} = 0 + \frac{X^2}{(X+1)^2} \ \ (\deg F < 0 \Rightarrow E = 0)$$
+$$
+\frac{X^3 + X^2 - X + 1}{X^2 + 1} = X + 1 + \frac{-2X}{X^2+1}, \qquad
+\frac{X^2}{(X+1)^2} = 0 + \frac{X^2}{(X+1)^2} \ \ (\deg F < 0 \Rightarrow E = 0)
+$$
 
 </div>
 
@@ -240,8 +252,10 @@ $$\frac{X^3 + X^2 - X + 1}{X^2 + 1} = X + 1 + \frac{-2X}{X^2+1}, \qquad
 Soient $A, B_1, B_2 \in \mathbb{K}[X]$ avec $\deg A < \deg B_1 B_2$ et
 $B_1 \wedge B_2 = 1$. Alors $\dfrac{A}{B_1 B_2}$ s'écrit de manière **unique**
 
-$$\frac{A}{B_1 B_2} = \frac{A_1}{B_1} + \frac{A_2}{B_2}, \qquad
-\deg A_1 < \deg B_1,\ \deg A_2 < \deg B_2$$
+$$
+\frac{A}{B_1 B_2} = \frac{A_1}{B_1} + \frac{A_2}{B_2}, \qquad
+\deg A_1 < \deg B_1,\ \deg A_2 < \deg B_2
+$$
 
 </div>
 
@@ -269,7 +283,9 @@ Soient $A, B_1, \dots, B_n \in \mathbb{K}[X]$ avec $B_i \neq 0$,
 $\deg A < \deg(B_1 \cdots B_n)$ et les $B_i$ **premiers entre eux deux à deux**.
 Alors $\dfrac{A}{B_1 \cdots B_n}$ s'écrit de manière **unique**
 
-$$\frac{A}{B_1 \cdots B_n} = \sum_{i=1}^{n} \frac{A_i}{B_i}, \qquad \deg A_i < \deg B_i$$
+$$
+\frac{A}{B_1 \cdots B_n} = \sum_{i=1}^{n} \frac{A_i}{B_i}, \qquad \deg A_i < \deg B_i
+$$
 
 </div>
 
@@ -289,7 +305,9 @@ $B_2 \cdots B_n$ (qui sont premiers entre eux).
 Soit $A \in \mathbb{K}[X]$ et $P \in \mathbb{K}[X]$, $P \neq 0$, avec
 $\deg A < \deg P^n$. Alors $\dfrac{A}{P^n}$ s'écrit de manière **unique**
 
-$$\frac{A}{P^n} = \sum_{j=1}^{n} \frac{A_j}{P^j}, \qquad \deg A_j < \deg P$$
+$$
+\frac{A}{P^n} = \sum_{j=1}^{n} \frac{A_j}{P^j}, \qquad \deg A_j < \deg P
+$$
 
 **Pratiquement** : divisions euclidiennes successives
 $A = A_n + P Q_n$, $Q_n = A&#95;{n-1} + P Q&#95;{n-1}$, \dots, $Q_1 = A_1 + P Q_0$
@@ -308,7 +326,9 @@ $B = P_1^{\alpha_1} P_2^{\alpha_2} \cdots P_n^{\alpha_n}$ la décomposition de
 $B$ en facteurs irréductibles unitaires deux à deux distincts ($\alpha_i \geq 1$).
 Alors $F$ s'écrit de manière **unique**
 
-$$F = E + \sum_{i=1}^{n} \sum_{j=1}^{\alpha_i} \frac{A_{ij}}{P_i^{\,j}}$$
+$$
+F = E + \sum_{i=1}^{n} \sum_{j=1}^{\alpha_i} \frac{A_{ij}}{P_i^{\,j}}
+$$
 
 avec $E \in \mathbb{K}[X]$ (partie entière de $F$) et
 $\deg A&#95;{ij} < \deg P_i$ pour tout $i, j$.
@@ -344,11 +364,15 @@ $\sum_j \dfrac{A&#95;{ij}}{P_i^j}$. L'unicité découle de celle des lemmes.
 Dans $\mathbb{C}[X]$, tout polynôme unitaire se factorise en facteurs de degré
 1 : si $F = \dfrac{A}{B}$ avec $B$ unitaire,
 
-$$B = (X - a_1)^{\alpha_1} \cdots (X - a_n)^{\alpha_n}$$
+$$
+B = (X - a_1)^{\alpha_1} \cdots (X - a_n)^{\alpha_n}
+$$
 
 les $a_i$ étant les pôles de $F$. La décomposition de $F$ est alors du type
 
-$$F = E + \sum_{i=1}^{n} \sum_{j=1}^{\alpha_i} \frac{B_{ij}}{(X - a_i)^j}$$
+$$
+F = E + \sum_{i=1}^{n} \sum_{j=1}^{\alpha_i} \frac{B_{ij}}{(X - a_i)^j}
+$$
 
 <div class="bloc definition" markdown="1">
 
@@ -356,7 +380,9 @@ $$F = E + \sum_{i=1}^{n} \sum_{j=1}^{\alpha_i} \frac{B_{ij}}{(X - a_i)^j}$$
 
 On appelle **partie polaire** de $F$ relative au pôle $a_i$ la quantité
 
-$$\sum_{j=1}^{\alpha_i} \frac{B_{ij}}{(X - a_i)^j}$$
+$$
+\sum_{j=1}^{\alpha_i} \frac{B_{ij}}{(X - a_i)^j}
+$$
 
 </div>
 
@@ -365,7 +391,9 @@ $$\sum_{j=1}^{\alpha_i} \frac{B_{ij}}{(X - a_i)^j}$$
 **a) Pôle simple.** Soit $F = \dfrac{A}{B}$ avec $B = (X-a)&#92;&#44; C$ et $C(a) \neq 0$.
 Alors la partie polaire relative à $a$ est $\dfrac{\alpha}{X - a}$ avec
 
-$$\alpha = \frac{A(a)}{C(a)} = \frac{A(a)}{B'(a)}$$
+$$
+\alpha = \frac{A(a)}{C(a)} = \frac{A(a)}{B'(a)}
+$$
 
 (par unicité de la décomposition : $A - \alpha C$ s'annule en $a$... et
 $B'(a) = C(a)$).
@@ -374,8 +402,10 @@ $B'(a) = C(a)$).
 
 <span class="bloc-titre">Exemple</span>
 
-$$\frac{X^3}{(X-1)(X-2)(X+1)}
-= 1 - \frac{1/2}{X-1} + \frac{8/3}{X-2} - \frac{1/6}{X+1}$$
+$$
+\frac{X^3}{(X-1)(X-2)(X+1)}
+= 1 - \frac{1/2}{X-1} + \frac{8/3}{X-2} - \frac{1/6}{X+1}
+$$
 
 </div>
 
@@ -384,11 +414,15 @@ $C(a) \neq 0$. On pose $y = X - a$ et on effectue la **division suivant les
 puissances croissantes à l'ordre $p-1$**
 <span class="trnote" data-type="corrigé" data-page="008" data-note="Scan 008 : A(Y+a) = Q(Y+a)·C(Y+a) + y^p R (le facteur C(Y+a) manquait dans la formule transcrite) et F(X) = Q(X−a)/(X−a)^p + R(X−a)/C(X) (et non R(X)/C(X)).">de $A(Y + a)$ par $C(Y + a)$</span> :
 
-$$A(Y+a) = Q(Y+a)\\,C(Y+a) + y^p R, \qquad \deg Q \leq p-1$$
+$$
+A(Y+a) = Q(Y+a)\\,C(Y+a) + y^p R, \qquad \deg Q \leq p-1
+$$
 
 Alors
 
-$$F = \frac{Q(X-a)}{(X-a)^p} + \frac{R(X-a)}{C(X)}$$
+$$
+F = \frac{Q(X-a)}{(X-a)^p} + \frac{R(X-a)}{C(X)}
+$$
 
 et la **partie polaire relative à $a$** est
 $\dfrac{Q(X-a)}{(X-a)^p} = \displaystyle\sum&#95;{j=0}^{p-1} \frac{q_j}{(X-a)^{p-j}}$.
@@ -399,9 +433,11 @@ $\dfrac{Q(X-a)}{(X-a)^p} = \displaystyle\sum&#95;{j=0}^{p-1} \frac{q_j}{(X-a)^{p
 
 Avec <span class="trnote" data-type="corrigé" data-page="008" data-note="Exemple des scans 008-009 : F = X³/((X−1)³(X²+1)) (et non (X+1)) ; division suivant les puissances croissantes de (Y+1)³ par 1+(Y+1)² = Y²+2Y+2, quotient Q = 1/2 + Y + Y²/4, d'où partie polaire 1/(2(X−1)³) + 1/(X−1)² + 1/(4(X−1)) ; pôles simples ±i, avec α = i³/((i−1)³·2i) et β = ᾱ (scan 009).">$F = \dfrac{X^3}{(X-1)^3 (X^2+1)}$</span> et $y = X-1$ :
 
-$$\frac{X^3}{(X-1)^3(X^2+1)}
+$$
+\frac{X^3}{(X-1)^3(X^2+1)}
 = \frac{1/2}{(X-1)^3} + \frac{1}{(X-1)^2} + \frac{1/4}{X-1} + \frac{\alpha}{X-i} + \frac{\beta}{X+i},
-\qquad \alpha = \frac{i^3}{(i-1)^3\\,2i},\ \beta = \bar\alpha$$
+\qquad \alpha = \frac{i^3}{(i-1)^3\\,2i},\ \beta = \bar\alpha
+$$
 
 </div>
 
@@ -410,13 +446,17 @@ $$\frac{X^3}{(X-1)^3(X^2+1)}
 Dans $\mathbb{R}[X]$, les facteurs irréductibles unitaires sont les
 $(X - a)$ et les $X^2 + pX + q$ avec $p^2 - 4q < 0$. Si
 
-$$B = (X-a_1)^{\alpha_1} \cdots (X-a_n)^{\alpha_n}
-\cdot (X^2+p_1X+q_1)^{\beta_1} \cdots (X^2+p_mX+q_m)^{\beta_m}$$
+$$
+B = (X-a_1)^{\alpha_1} \cdots (X-a_n)^{\alpha_n}
+\cdot (X^2+p_1X+q_1)^{\beta_1} \cdots (X^2+p_mX+q_m)^{\beta_m}
+$$
 
 alors la décomposition de $F = \dfrac{A}{B}$ dans $\mathbb{R}(X)$ est du type
 
-$$F = E + \sum_{i=1}^{n}\sum_{j=1}^{\alpha_i} \frac{Y_{ij}}{(X-a_i)^j}
-+ \sum_{k=1}^{m}\sum_{j=1}^{\beta_k} \frac{L_{kj} X + M_{kj}}{(X^2+p_k X+q_k)^j}$$
+$$
+F = E + \sum_{i=1}^{n}\sum_{j=1}^{\alpha_i} \frac{Y_{ij}}{(X-a_i)^j}
++ \sum_{k=1}^{m}\sum_{j=1}^{\beta_k} \frac{L_{kj} X + M_{kj}}{(X^2+p_k X+q_k)^j}
+$$
 
 ### 1) Pôles réels (simples ou multiples)
 
@@ -438,16 +478,20 @@ conjugués $\alpha$ et $\bar\alpha$ sont conjuguées.
 
 <span class="bloc-titre">Exemple — $\dfrac{1}{X^4+1}$</span>
 
-$$X^4 + 1 = (X^2+1)^2 - 2X^2 = (X^2 + \sqrt{2}\,X + 1)(X^2 - \sqrt{2}\,X + 1)$$
+$$
+X^4 + 1 = (X^2+1)^2 - 2X^2 = (X^2 + \sqrt{2}\,X + 1)(X^2 - \sqrt{2}\,X + 1)
+$$
 
 En écrivant $F(X) = \dfrac{aX+b}{X^2+\sqrt2 X+1} + \dfrac{cX+d}{X^2-\sqrt2 X+1}$
 et en utilisant $F(X) = F(-X)$ (par unicité de la décomposition, $a = -c$ et
 $b = d$), puis en évaluant en une racine $\alpha$ de $X^2 + \sqrt2 X + 1$
 (avec $\alpha + \bar\alpha = -\sqrt2$ et $\alpha\bar\alpha = 1$) :
 
-$$\frac{1}{X^4+1}
+$$
+\frac{1}{X^4+1}
 = \frac{\dfrac{X}{2\sqrt2} + \dfrac{1}{2}}{X^2+\sqrt2\,X+1}
-+ \frac{-\dfrac{X}{2\sqrt2} + \dfrac{1}{2}}{X^2-\sqrt2\,X+1}$$
++ \frac{-\dfrac{X}{2\sqrt2} + \dfrac{1}{2}}{X^2-\sqrt2\,X+1}
+$$
 
 </div>
 
@@ -455,7 +499,9 @@ $$\frac{1}{X^4+1}
 $\alpha \in \mathbb{C} \setminus \mathbb{R}$ une racine de $P$. Si
 $F = \dfrac{A}{P&#92;&#44; C}$ avec $C(\alpha) \neq 0$, on écrit
 
-$$\frac{A}{P C} = \frac{aX + b}{P} + \frac{D}{C}$$
+$$
+\frac{A}{P C} = \frac{aX + b}{P} + \frac{D}{C}
+$$
 
 En évaluant en $\alpha$ : $\dfrac{A(\alpha)}{C(\alpha)} = a\alpha + b$,
 écriture **unique** avec $a, b \in \mathbb{R}$ puisque $\alpha \notin \mathbb{R}$.
@@ -465,7 +511,9 @@ $\alpha\bar\alpha = q$.
 **Cas d'un facteur $(X^2+pX+q)^n$, $n \geq 2$.** Si
 $F = \dfrac{A}{(X^2+pX+q)^n&#92;&#44; C}$ avec $C \wedge P = 1$, alors
 
-$$F = \frac{a_1 X + b_1}{X^2+pX+q} + \dots + \frac{a_n X + b_n}{(X^2+pX+q)^n} + \frac{D}{C}$$
+$$
+F = \frac{a_1 X + b_1}{X^2+pX+q} + \dots + \frac{a_n X + b_n}{(X^2+pX+q)^n} + \frac{D}{C}
+$$
 
 et le coefficient $(a_n, b_n)$ (celui affecté à $P^n$) s'obtient en évaluant en
 $\alpha$ : $\dfrac{A(\alpha)}{C(\alpha)} = a_n \alpha + b_n$ — on procède comme
@@ -487,7 +535,9 @@ On cherche $a, b, c$ tels que
 $F = X+1 + \dfrac{a}{X-2} + \dfrac{bX+c}{X^2+X+2}$. En évaluant en $0$ et en
 utilisant les pôles, on trouve $a = 2$, $b = -1$, $c = 0$ :
 
-$$\frac{X^4}{(X-2)(X^2+X+2)} = X + 1 + \frac{2}{X-2} - \frac{X}{X^2+X+2}$$
+$$
+\frac{X^4}{(X-2)(X^2+X+2)} = X + 1 + \frac{2}{X-2} - \frac{X}{X^2+X+2}
+$$
 
 </div>
 

@@ -21,7 +21,9 @@ pages: 30
 
 Une partie $A \subset \mathbb{R}$ est ouverte, ou c'est un ouvert, ssi
 
-$$\forall x \in A, \exists \varepsilon > 0, \quad ]x-\varepsilon, x+\varepsilon[ \subset A$$
+$$
+\forall x \in A, \exists \varepsilon > 0, \quad ]x-\varepsilon, x+\varepsilon[ \subset A
+$$
 
 </div>
 
@@ -150,11 +152,15 @@ Toute intersection quelconque de fermés est fermée ; une réunion finie de fer
 
 Soit $(F_i)&#95;{i \in I}$ une famille de fermés.
 
-$${}^c\left(\bigcap_{i \in I} F_i\right) = \bigcup_{i \in I} {}^c F_i$$
+$$
+{}^c\left(\bigcap_{i \in I} F_i\right) = \bigcup_{i \in I} {}^c F_i
+$$
 
 réunion d'ouverts $\Rightarrow$ ouvert.
 
-$${}^c\left(\bigcup_{i \in I} F_i\right) = \bigcap_{i \in I} {}^c F_i$$
+$$
+{}^c\left(\bigcup_{i \in I} F_i\right) = \bigcap_{i \in I} {}^c F_i
+$$
 
 intersection finie d'ouverts $\Rightarrow$ ouvert.
 
@@ -168,7 +174,9 @@ intersection finie d'ouverts $\Rightarrow$ ouvert.
 
 Soit $a \in \mathbb{R}$. Une partie $V$ de $\mathbb{R}$ est un voisinage de $a$ ssi il existe $\mathcal{O}$ ouvert de $\mathbb{R}$ tel que
 
-$$a \in \mathcal{O} \subset V$$
+$$
+a \in \mathcal{O} \subset V
+$$
 
 On note $\mathcal{V}(a)$ l'ensemble des voisinages de $a$.
 
@@ -178,7 +186,9 @@ On note $\mathcal{V}(a)$ l'ensemble des voisinages de $a$.
 
 <span class="bloc-titre">Propriété 1</span>
 
-$$V \in \mathcal{V}(a) \Leftrightarrow \exists \varepsilon > 0, \quad ]a-\varepsilon, a+\varepsilon[ \subset V$$
+$$
+V \in \mathcal{V}(a) \Leftrightarrow \exists \varepsilon > 0, \quad ]a-\varepsilon, a+\varepsilon[ \subset V
+$$
 
 </div>
 
@@ -232,7 +242,9 @@ D'où $\forall x \in A$, $\exists \varepsilon > 0$, $]x-\varepsilon, x+\varepsil
 
 On dit que $a$ est intérieur à une partie $A$ ssi $A \in \mathcal{V}(a)$, c'est-à-dire
 
-$$\exists \varepsilon > 0, \quad ]a-\varepsilon, a+\varepsilon[ \subset A$$
+$$
+\exists \varepsilon > 0, \quad ]a-\varepsilon, a+\varepsilon[ \subset A
+$$
 
 </div>
 
@@ -363,7 +375,9 @@ Si $A$ ouvert, $A \in \mathcal{U}$, donc $A \subset \overset{\circ}{A} \subset A
 
 On dit que $a$ est adhérent à $A$ ssi tout voisinage de $a$ rencontre $A$, cad
 
-$$\forall \varepsilon > 0, \quad ]a-\varepsilon, a+\varepsilon[ \cap A \neq \emptyset$$
+$$
+\forall \varepsilon > 0, \quad ]a-\varepsilon, a+\varepsilon[ \cap A \neq \emptyset
+$$
 
 </div>
 
@@ -533,7 +547,9 @@ Exercice important n° 17 <span class="trnote" data-type="inferé" data-page="00
 
 <span class="bloc-titre">Définition</span>
 
-$$x_n \to l \text{ si } \forall V \in \mathcal{V}(l), \exists N \in \mathbb{N}, \forall n \geq N, \quad x_n \in V$$
+$$
+x_n \to l \text{ si } \forall V \in \mathcal{V}(l), \exists N \in \mathbb{N}, \forall n \geq N, \quad x_n \in V
+$$
 
 </div>
 

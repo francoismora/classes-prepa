@@ -159,7 +159,7 @@ $$
 
 <span class="bloc-titre">Polynôme en sin et cos</span>
 
-$R = \sum a_{ij}\sin^i x\cos^j x$ ; étude de $\int R(\sin x,\cos x)&#92;&#44;dx$ :
+$R = \sum a&#95;{ij}\sin^i x\cos^j x$ ; étude de $\int R(\sin x,\cos x)&#92;&#44;dx$ :
 
 - si $p$ et $q$ pairs → linéarisation
 - étude de $\int \sin^p x\cos^q x&#92;&#44;dx$
@@ -543,7 +543,7 @@ On cherche une primitive de $e^{\alpha x}P$ sous la forme $e^{\alpha x}Q$ avec $
 
 D'où $Q$ tel que $(e^{\alpha x}Q(x))'=e^{\alpha x}P(x)$, càd $e^{\alpha x}(\alpha Q(x)+Q'(x))=e^{\alpha x}P(x)$,
 
-càd $P=\sum_{k=0}^n a_kX^k$, $Q=\sum_{k=0}^n b_kX^k$, $Q'=\sum_{k=0}^{n-1}kb_kX^{k-1}=\sum_{k=0}^n(k+1)b_{k+1}X^k$ :
+càd $P=\sum&#95;{k=0}^n a_kX^k$, $Q=\sum&#95;{k=0}^n b_kX^k$, $Q'=\sum&#95;{k=0}^{n-1}kb_kX^{k-1}=\sum&#95;{k=0}^n(k+1)b&#95;{k+1}X^k$ :
 
 $$
 \alpha Q+Q'=P \iff \sum_{k=0}^n(\alpha b_k+(k+1)b_{k+1})X^k+\alpha b_n=\sum_{k=0}^n a_kX^k
@@ -623,14 +623,14 @@ $$
 
 <li>Calculer $I=\int_0^{\pi/2}\frac{\cos x}{\sqrt{1+\sin x\cos x}}&#92;&#44;dx$ et $J=\int_0^{\pi/2}\frac{\sin x}{\sqrt{1+\sin x\cos x}}&#92;&#44;dx$</li>
 
-<li>Soit $I_{p,q}(x)=\int_0^x t^p(1-t)^q&#92;&#44;dt$ pour $0<x<1$ et $p>1$.
+<li>Soit $I&#95;{p,q}(x)=\int_0^x t^p(1-t)^q&#92;&#44;dt$ pour $0<x<1$ et $p>1$.
 <ol type="a">
-<li>Déterminer $a$, $b$, $c$ pour que : $\forall x\in]0,1[$, $aI_{p,q}(x)+bI_{p-1,q-1}(x)=x^p(1-x)^q(cx-q)$</li>
+<li>Déterminer $a$, $b$, $c$ pour que : $\forall x\in]0,1[$, $aI&#95;{p,q}(x)+bI&#95;{p-1,q-1}(x)=x^p(1-x)^q(cx-q)$</li>
 <li>En déduire : $\int_0^x \sqrt[3]{\frac{t^5}{(1-t)^{11}}}&#92;&#44;dt$</li>
 </ol>
 </li>
 
-<li>Soit $P$ le polynôme de $\mathbb{C}[X]$ : $P(z)=\sum_{k=0}^n a_kz^k$, $M(r)=\sup_{\theta\in[0,2\pi]}&#124;P(re^{i\theta})&#124;$
+<li>Soit $P$ le polynôme de $\mathbb{C}[X]$ : $P(z)=\sum&#95;{k=0}^n a_kz^k$, $M(r)=\sup&#95;{\theta\in[0,2\pi]}&#124;P(re^{i\theta})&#124;$
 <ol type="a">
 <li>Justifier l'existence de $M(r)$.</li>
 <li>Calculer $I_k=\frac{1}{2\pi}\int_0^{2\pi}P(re^{i\theta})r^{-k}e^{-ik\theta}&#92;&#44;d\theta$ pour $0\le k\le n$</li>
@@ -665,7 +665,7 @@ $$
 <span class="bloc-titre">Intégrable au sens de Riemann</span>
 
 - si $f$ bornée sur $[a,b]$
-- $I=\lim_{\sigma\in\Sigma_{[a,b]}}\sigma(\sigma)=\lim_{\sigma\in\Sigma_{[a,b]}}S(\sigma)$
+- $I=\lim&#95;{\sigma\in\Sigma&#95;{[a,b]}}\sigma(\sigma)=\lim&#95;{\sigma\in\Sigma&#95;{[a,b]}}S(\sigma)$
 
 </div>
 
@@ -675,7 +675,7 @@ $$
 
 Déjà si $f$ est intégrable sur $[a,b]$ et $f$ bornée sur $[c,d]$ alors $f$ est intégrable.
 
-- si $f$ est intégrable sur $[x_i,x_{i+1}]$ alors $f$ est intégrable sur leur réunion : $[x_0,x_n]$
+- si $f$ est intégrable sur $[x_i,x&#95;{i+1}]$ alors $f$ est intégrable sur leur réunion : $[x_0,x_n]$
 - les fonctions en escalier sont intégrables sur $[a,b]$
 - les fonctions continues sont intégrables sur $[a,b]$
 - les fonctions continues par morceaux sont intégrables sur $[a,b]$

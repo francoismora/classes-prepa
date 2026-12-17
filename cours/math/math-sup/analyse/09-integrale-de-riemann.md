@@ -24,7 +24,9 @@ et $f$ une fonction **bornée** définie sur $[a, b]$.
 Une **subdivision** $\sigma$ du segment $[a, b]$ est une suite finie
 croissante
 
-$$\sigma = (x_0, x_1, \dots, x_n), \qquad a = x_0 < x_1 < \dots < x_n = b$$
+$$
+\sigma = (x_0, x_1, \dots, x_n), \qquad a = x_0 < x_1 < \dots < x_n = b
+$$
 
 Les $x_i$ sont les **points** de la subdivision, les segments
 $[x&#95;{i-1}, x_i]$ (pour $1 \leq i \leq n$) ses **intervalles**.
@@ -53,13 +55,17 @@ subdivision de $[a, b]$, plus fine que $\sigma$ et que $\sigma'$.
 Soit $f$ bornée sur $[a, b]$ et $\sigma = (x_0, \dots, x_n)$ une subdivision de
 $[a, b]$. Pour $1 \leq i \leq n$, on pose
 
-$$m_i = \inf_{x \in [x_{i-1}, x_i]} f(x), \qquad M_i = \sup_{x \in [x_{i-1}, x_i]} f(x)$$
+$$
+m_i = \inf_{x \in [x_{i-1}, x_i]} f(x), \qquad M_i = \sup_{x \in [x_{i-1}, x_i]} f(x)
+$$
 
 (extrémums atteints ou non, $f$ étant bornée ces bornes sont finies). Les
 **sommes de Darboux** inférieure et supérieure de $f$ associées à $\sigma$ sont
 
-$$s(\sigma, f) = \sum_{i=1}^{n} (x_i - x_{i-1})\, m_i, \qquad
-S(\sigma, f) = \sum_{i=1}^{n} (x_i - x_{i-1})\, M_i$$
+$$
+s(\sigma, f) = \sum_{i=1}^{n} (x_i - x_{i-1})\, m_i, \qquad
+S(\sigma, f) = \sum_{i=1}^{n} (x_i - x_{i-1})\, M_i
+$$
 
 </div>
 
@@ -70,7 +76,9 @@ S(\sigma, f) = \sum_{i=1}^{n} (x_i - x_{i-1})\, M_i$$
 - Pour toute subdivision $\sigma$ : $s(\sigma, f) \leq S(\sigma, f)$ ;
 - si $\sigma'$ est plus fine que $\sigma$ :
 
-$$s(\sigma, f) \leq s(\sigma', f) \leq S(\sigma', f) \leq S(\sigma, f)$$
+$$
+s(\sigma, f) \leq s(\sigma', f) \leq S(\sigma', f) \leq S(\sigma, f)
+$$
 
 </div>
 
@@ -92,12 +100,16 @@ $s(\sigma, f) \leq s(\sigma', f)$ et $S(\sigma', f) \leq S(\sigma, f)$.
 
 La fonction $f$, bornée sur $[a, b]$, est dite **intégrable sur $[a, b]$** si
 
-$$\sup_{\sigma} s(\sigma, f) = \inf_{\sigma} S(\sigma, f)$$
+$$
+\sup_{\sigma} s(\sigma, f) = \inf_{\sigma} S(\sigma, f)
+$$
 
 la borne supérieure et la borne inférieure étant prises sur toutes les
 subdivisions $\sigma$ de $[a, b]$. Cette valeur commune est notée
 
-$$I = \int_a^b f(x)\, \mathrm{d}x = \int_a^b f$$
+$$
+I = \int_a^b f(x)\, \mathrm{d}x = \int_a^b f
+$$
 
 </div>
 
@@ -122,8 +134,10 @@ $$I = \int_a^b f(x)\, \mathrm{d}x = \int_a^b f$$
 
 $f$ est intégrable sur $[a, b]$ si et seulement si
 
-$$\forall \varepsilon > 0,\ \exists \sigma \text{ subdivision de } [a,b],\quad
-S(\sigma, f) - s(\sigma, f) \leq \varepsilon$$
+$$
+\forall \varepsilon > 0,\ \exists \sigma \text{ subdivision de } [a,b],\quad
+S(\sigma, f) - s(\sigma, f) \leq \varepsilon
+$$
 
 </div>
 
@@ -139,7 +153,9 @@ il existe $\sigma_1$ avec $s(\sigma_1, f) > I - \dfrac{\varepsilon}{2}$ et
 $\sigma_2$ avec $S(\sigma_2, f) < I + \dfrac{\varepsilon}{2}$. Pour
 $\sigma = \sigma_1 \cup \sigma_2$ (plus fine que $\sigma_1$ et $\sigma_2$) :
 
-$$S(\sigma, f) - s(\sigma, f) \leq S(\sigma_2, f) - s(\sigma_1, f) < \varepsilon$$
+$$
+S(\sigma, f) - s(\sigma, f) \leq S(\sigma_2, f) - s(\sigma_1, f) < \varepsilon
+$$
 
 **Réciproque.** Supposons la condition vraie. Alors
 $I'' - I' \leq S(\sigma, f) - s(\sigma, f) \leq \varepsilon$ pour une certaine
@@ -156,12 +172,16 @@ L'ensemble $\mathcal{I}&#95;{[a,b]}$ des fonctions intégrables sur $[a, b]$ est
 sous-espace vectoriel de l'espace des fonctions bornées sur $[a, b]$, et
 l'application
 
-$$f \longmapsto \int_a^b f$$
+$$
+f \longmapsto \int_a^b f
+$$
 
 est une **forme linéaire** : si $f, g \in \mathcal{I}&#95;{[a,b]}$ et
 $\lambda \in \mathbb{R}$, alors $f + \lambda g \in \mathcal{I}&#95;{[a,b]}$ et
 
-$$\int_a^b (f + \lambda g) = \int_a^b f + \lambda \int_a^b g$$
+$$
+\int_a^b (f + \lambda g) = \int_a^b f + \lambda \int_a^b g
+$$
 
 </div>
 
@@ -173,7 +193,9 @@ Quels que soient les réels $a, b, c$, si $f$ est intégrable sur deux des trois
 intervalles $[a, b]$, $[b, c]$, $[a, c]$ (le plus grand des trois), alors $f$
 est intégrable sur le troisième et
 
-$$\int_a^c f = \int_a^b f + \int_b^c f$$
+$$
+\int_a^c f = \int_a^b f + \int_b^c f
+$$
 
 </div>
 
@@ -188,7 +210,9 @@ $f$ est constante égale à $\lambda_i$ sur chaque intervalle ouvert
 $&#92;&#44;]x&#95;{i-1}, x_i[$ d'une subdivision $\sigma = (x_0, \dots, x_n)$ de $[a, b]$,
 alors
 
-$$\int_a^b f = \sum_{i=1}^{n} \lambda_i\, (x_i - x_{i-1})$$
+$$
+\int_a^b f = \sum_{i=1}^{n} \lambda_i\, (x_i - x_{i-1})
+$$
 
 </div>
 
@@ -221,13 +245,17 @@ Toute fonction **continue** sur $[a, b]$ est intégrable.
 
 $f$ continue sur le segment $[a, b]$ y est **uniformément continue** :
 
-$$\forall \varepsilon > 0,\ \exists \alpha > 0,\ \forall x, y \in [a, b],\quad
-|x - y| < \alpha \Rightarrow |f(x) - f(y)| \leq \dfrac{\varepsilon}{b-a}$$
+$$
+\forall \varepsilon > 0,\ \exists \alpha > 0,\ \forall x, y \in [a, b],\quad
+|x - y| < \alpha \Rightarrow |f(x) - f(y)| \leq \dfrac{\varepsilon}{b-a}
+$$
 Prenons une subdivision $\sigma$ dont tous les intervalles sont de longueur
 $< \alpha$ : alors $M_i - m_i \leq \dfrac{\varepsilon}{b-a}$ pour tout $i$, donc
 
-$$S(\sigma, f) - s(\sigma, f) = \sum_{i=1}^n (x_i - x_{i-1})(M_i - m_i)
-\leq \frac{\varepsilon}{b-a} \sum_{i=1}^n (x_i - x_{i-1}) = \varepsilon$$
+$$
+S(\sigma, f) - s(\sigma, f) = \sum_{i=1}^n (x_i - x_{i-1})(M_i - m_i)
+\leq \frac{\varepsilon}{b-a} \sum_{i=1}^n (x_i - x_{i-1}) = \varepsilon
+$$
 
 et la caractérisation du <span class="trnote" data-type="corrigé" data-page="008" data-note="cohérence interne : dans ce chapitre le théorème de caractérisation (ε) est au §III « Propriétés fondamentales », pas au §II">théorème du III</span> s'applique.
 
@@ -299,7 +327,9 @@ Raisonnons par l'absurde : s'il existe $c \in [a, b]$ avec $f(c) > 0$, la
 continuité de $f$ en $c$ donne un segment $[\alpha, \beta] \subset [a, b]$
 voisin de $c$ sur lequel $f \geq \dfrac{f(c)}{2}$. Par positivité et Chasles :
 
-$$\int_a^b f \geq \int_\alpha^\beta f \geq (\beta - \alpha)\frac{f(c)}{2} > 0$$
+$$
+\int_a^b f \geq \int_\alpha^\beta f \geq (\beta - \alpha)\frac{f(c)}{2} > 0
+$$
 
 contradiction.
 
@@ -312,7 +342,9 @@ contradiction.
 Si $f$ et $g$ sont continues sur $[a, b]$ et si $g$ est de signe constant, il
 existe $c \in [a, b]$ tel que
 
-$$\int_a^b f(x)\, g(x)\, \mathrm{d}x = f(c) \int_a^b g(x)\, \mathrm{d}x$$
+$$
+\int_a^b f(x)\, g(x)\, \mathrm{d}x = f(c) \int_a^b g(x)\, \mathrm{d}x
+$$
 
 </div>
 
@@ -324,7 +356,9 @@ Posons $m = \min&#95;{[a,b]} f$ et $M = \max&#95;{[a,b]} f$ (atteints car $f$ co
 le segment $[a, b]$). Si $g \geq 0$ : $m&#92;&#44; g \leq f g \leq M&#92;&#44; g$, donc par
 positivité
 
-$$m \int_a^b g \leq \int_a^b f g \leq M \int_a^b g$$
+$$
+m \int_a^b g \leq \int_a^b f g \leq M \int_a^b g
+$$
 
 Si $\int_a^b g = 0$, l'encadrement donne $\int_a^b fg = 0$ et tout $c$ convient.
 Sinon, $\dfrac{\int_a^b fg}{\int_a^b g} \in [m, M]$ et le théorème des valeurs
@@ -339,7 +373,9 @@ $f(c) = \dfrac{\int_a^b fg}{\int_a^b g}$. Le cas $g \leq 0$ est analogue.
 
 Si $f$ est continue sur $[a, b]$, il existe $c \in [a, b]$ tel que
 
-$$\int_a^b f(x)\, \mathrm{d}x = f(c)\, (b - a)$$
+$$
+\int_a^b f(x)\, \mathrm{d}x = f(c)\, (b - a)
+$$
 
 (appliquer le théorème de la moyenne avec $g = 1$).
 
@@ -355,11 +391,15 @@ Une **subdivision pointée** de $[a, b]$ est un couple $(\sigma, \lambda)$ où
 $\sigma = (x_0, \dots, x_n)$ est une subdivision de $[a, b]$ et
 $\lambda = (\lambda_1, \dots, \lambda_n)$ avec
 
-$$\lambda_i \in [x_{i-1}, x_i] \quad \text{pour tout } i$$
+$$
+\lambda_i \in [x_{i-1}, x_i] \quad \text{pour tout } i
+$$
 
 La **somme de Riemann** de $f$ associée à $(\sigma, \lambda)$ est
 
-$$S(\sigma, \lambda, f) = \sum_{i=1}^{n} (x_i - x_{i-1})\, f(\lambda_i)$$
+$$
+S(\sigma, \lambda, f) = \sum_{i=1}^{n} (x_i - x_{i-1})\, f(\lambda_i)
+$$
 
 </div>
 
@@ -372,8 +412,10 @@ $\sigma_n = (x_0, \dots, x_n)$ avec $x_i = a + i&#92;&#44;\dfrac{b-a}{n}$. Pour 
 de points de taguage $\lambda_i^{(n)} \in [x&#95;{i-1}, x_i]$, la somme de Riemann
 vaut
 
-$$S_n = S(\sigma_n, \lambda^{(n)}, f)
-= \frac{b-a}{n} \sum_{i=1}^{n} f\big(\lambda_i^{(n)}\big)$$
+$$
+S_n = S(\sigma_n, \lambda^{(n)}, f)
+= \frac{b-a}{n} \sum_{i=1}^{n} f\big(\lambda_i^{(n)}\big)
+$$
 
 </div>
 
@@ -384,8 +426,10 @@ $$S_n = S(\sigma_n, \lambda^{(n)}, f)
 Si $f$ est **continue** sur $[a, b]$, alors, pour tout choix de points de
 taguage $\lambda_i^{(n)} \in [x&#95;{i-1}, x_i]$,
 
-$$S_n = \frac{b-a}{n} \sum_{i=1}^{n} f\big(\lambda_i^{(n)}\big)
-\xrightarrow[n \to +\infty]{} \int_a^b f$$
+$$
+S_n = \frac{b-a}{n} \sum_{i=1}^{n} f\big(\lambda_i^{(n)}\big)
+\xrightarrow[n \to +\infty]{} \int_a^b f
+$$
 
 </div>
 
@@ -399,7 +443,9 @@ distance $\leq \dfrac{b-a}{n} \leq \dfrac{b-a}{N}$, donc
 $&#124;f(x) - f(y)&#124; \leq \dfrac{\varepsilon}{b-a}$. Alors $M_i^{(n)} - m_i^{(n)}
 \leq \dfrac{\varepsilon}{b-a}$ et
 
-$$S(\sigma_n, f) - s(\sigma_n, f) \leq \varepsilon$$
+$$
+S(\sigma_n, f) - s(\sigma_n, f) \leq \varepsilon
+$$
 
 Or $s(\sigma_n, f) \leq S_n \leq S(\sigma_n, f)$ (car
 $m_i^{(n)} \leq f(\lambda_i^{(n)}) \leq M_i^{(n)}$), et
@@ -414,13 +460,17 @@ d'encadrement conclut que $S_n \to I$.
 
 - points de taguage à droite ($\lambda_i^{(n)} = x_i$) :
 
-$$\frac{1}{n} \sum_{i=1}^{n} f\!\left(a + i\,\frac{b-a}{n}\right)
-\xrightarrow[n\to+\infty]{} \frac{1}{b-a} \int_a^b f$$
+$$
+\frac{1}{n} \sum_{i=1}^{n} f\!\left(a + i\,\frac{b-a}{n}\right)
+\xrightarrow[n\to+\infty]{} \frac{1}{b-a} \int_a^b f
+$$
 
 - points de taguage à gauche ($\lambda_i^{(n)} = x&#95;{i-1}$) :
 
-$$\frac{1}{n} \sum_{i=0}^{n-1} f\!\left(a + i\,\frac{b-a}{n}\right)
-\xrightarrow[n\to+\infty]{} \frac{1}{b-a} \int_a^b f$$
+$$
+\frac{1}{n} \sum_{i=0}^{n-1} f\!\left(a + i\,\frac{b-a}{n}\right)
+\xrightarrow[n\to+\infty]{} \frac{1}{b-a} \int_a^b f
+$$
 
 </div>
 
@@ -428,10 +478,12 @@ $$\frac{1}{n} \sum_{i=0}^{n-1} f\!\left(a + i\,\frac{b-a}{n}\right)
 
 <span class="bloc-titre">Exemple</span>
 
-$$\lim_{n \to +\infty} \frac{1}{n} \sum_{k=0}^{n} \frac{n+k}{n^2 + k^2}
+$$
+\lim_{n \to +\infty} \frac{1}{n} \sum_{k=0}^{n} \frac{n+k}{n^2 + k^2}
 = \int_0^1 \frac{1+x}{1+x^2}\, \mathrm{d}x
 = \Big[ \arctan x + \frac{1}{2} \ln(1+x^2) \Big]_0^1
-= \frac{\pi}{4} + \frac{1}{2} \ln 2$$
+= \frac{\pi}{4} + \frac{1}{2} \ln 2
+$$
 
 </div>
 
@@ -455,7 +507,9 @@ convergence de l'erreur $&#124;S_n - \int_0^1 f&#124;$.
 
 Soit $f$ intégrable sur $[a, b]$ et $c \in [a, b]$. Alors
 
-$$g : x \longmapsto \int_c^x f(t)\, \mathrm{d}t$$
+$$
+g : x \longmapsto \int_c^x f(t)\, \mathrm{d}t
+$$
 
 est bien définie et **continue** sur $[a, b]$. Si de plus $f$ est bornée sur
 $[a, b]$ ($&#124;f&#124; \leq M$), alors $g$ est $M$-lipschitzienne :
@@ -485,7 +539,9 @@ $&#124;g(x) - g(y)&#124; = \left&#124;\int_y^x f\right&#124; \leq \left&#124;\in
 Si $f$ est **continue** sur $[a, b]$, alors $g$ est de classe $\mathcal{C}^1$
 sur $[a, b]$ et
 
-$$g' = f$$
+$$
+g' = f
+$$
 
 </div>
 
@@ -495,8 +551,10 @@ $$g' = f$$
 
 Pour $x_0 \in [a, b]$ et $x \neq x_0$ :
 
-$$\frac{g(x) - g(x_0)}{x - x_0}
-= \frac{1}{x - x_0} \int_{x_0}^x f(t)\, \mathrm{d}t$$
+$$
+\frac{g(x) - g(x_0)}{x - x_0}
+= \frac{1}{x - x_0} \int_{x_0}^x f(t)\, \mathrm{d}t
+$$
 
 est la valeur moyenne de $f$ entre $x_0$ et $x$ (corollaire du théorème de la
 moyenne) ; elle tend vers $f(x_0)$ quand $x \to x_0$ par continuité de $f$.
@@ -533,7 +591,9 @@ Si $f$ est **continue** sur l'intervalle $I$, alors $f$ admet des primitives
 sur $I$. De plus, si $a \in I$, l'unique primitive de $f$ qui s'annule en $a$
 est
 
-$$F(x) = \int_a^x f(t)\, \mathrm{d}t$$
+$$
+F(x) = \int_a^x f(t)\, \mathrm{d}t
+$$
 
 </div>
 
@@ -560,7 +620,9 @@ s'annule en $a$, cette constante est $0$ et $G = F$.
 Si $f$ est continue sur $[a, b]$ et si $F$ est une primitive de $f$ sur
 $[a, b]$, alors
 
-$$\int_a^b f(x)\, \mathrm{d}x = F(b) - F(a) = \Big[ F \Big]_a^b$$
+$$
+\int_a^b f(x)\, \mathrm{d}x = F(b) - F(a) = \Big[ F \Big]_a^b
+$$
 
 </div>
 
@@ -570,7 +632,9 @@ $$\int_a^b f(x)\, \mathrm{d}x = F(b) - F(a) = \Big[ F \Big]_a^b$$
 
 $F$ s'écrit $F = c + \int_a^x f(t)&#92;&#44;\mathrm{d}t$ (proposition 1 du VII), donc
 
-$$F(b) - F(a) = \int_a^b f(t)\, \mathrm{d}t$$
+$$
+F(b) - F(a) = \int_a^b f(t)\, \mathrm{d}t
+$$
 
 </div>
 
@@ -582,8 +646,10 @@ $$F(b) - F(a) = \int_a^b f(t)\, \mathrm{d}t$$
 
 Si $u$ et $v$ sont de classe $\mathcal{C}^1$ sur $[a, b]$, alors
 
-$$\int_a^b u(x)\, v'(x)\, \mathrm{d}x
-= \Big[ u(x)\, v(x) \Big]_a^b - \int_a^b u'(x)\, v(x)\, \mathrm{d}x$$
+$$
+\int_a^b u(x)\, v'(x)\, \mathrm{d}x
+= \Big[ u(x)\, v(x) \Big]_a^b - \int_a^b u'(x)\, v(x)\, \mathrm{d}x
+$$
 
 </div>
 
@@ -595,7 +661,9 @@ $(uv)' = u'v + uv'$ ; comme $u$ et $v$ sont $\mathcal{C}^1$, les fonctions
 $u'v$ et $uv'$ sont continues, donc intégrables, et en intégrant l'égalité
 ci-dessus entre $a$ et $b$ (formule fondamentale appliquée à $uv$) :
 
-$$\Big[uv\Big]_a^b = \int_a^b u'v + \int_a^b uv'$$
+$$
+\Big[uv\Big]_a^b = \int_a^b u'v + \int_a^b uv'
+$$
 
 </div>
 
@@ -609,8 +677,10 @@ Soit $f$ continue sur $[a, b]$ et $\varphi$ de classe $\mathcal{C}^1$ sur
 $[\alpha, \beta]$ telle que $\varphi([\alpha, \beta]) \subset [a, b]$,
 $\varphi(\alpha) = a$ et $\varphi(\beta) = b$. Alors
 
-$$\int_a^b f(x)\, \mathrm{d}x
-= \int_\alpha^\beta f\big(\varphi(t)\big)\, \varphi'(t)\, \mathrm{d}t$$
+$$
+\int_a^b f(x)\, \mathrm{d}x
+= \int_\alpha^\beta f\big(\varphi(t)\big)\, \varphi'(t)\, \mathrm{d}t
+$$
 
 </div>
 
@@ -621,14 +691,18 @@ $$\int_a^b f(x)\, \mathrm{d}x
 Soit $F$ une primitive de $f$ sur $[a, b]$ ($f$ étant continue). Alors
 $F \circ \varphi$ est $\mathcal{C}^1$ sur $[\alpha, \beta]$ et
 
-$$(F \circ \varphi)'(t) = F'\big(\varphi(t)\big)\, \varphi'(t)
-= f\big(\varphi(t)\big)\, \varphi'(t)$$
+$$
+(F \circ \varphi)'(t) = F'\big(\varphi(t)\big)\, \varphi'(t)
+= f\big(\varphi(t)\big)\, \varphi'(t)
+$$
 
 donc $F \circ \varphi$ est une primitive de $(f \circ \varphi)&#92;&#44; \varphi'$, et
 
-$$\int_\alpha^\beta (f \circ \varphi)(t)\, \varphi'(t)\, \mathrm{d}t
+$$
+\int_\alpha^\beta (f \circ \varphi)(t)\, \varphi'(t)\, \mathrm{d}t
 = \Big[ F \circ \varphi \Big]_\alpha^\beta
-= F(b) - F(a) = \int_a^b f$$
+= F(b) - F(a) = \int_a^b f
+$$
 
 </div>
 
@@ -654,8 +728,10 @@ $$\int_\alpha^\beta (f \circ \varphi)(t)\, \varphi'(t)\, \mathrm{d}t
 
 Si $f$ est de classe $\mathcal{C}^{n+1}$ sur $[a, b]$, alors
 
-$$f(b) = \sum_{k=0}^{n} \frac{f^{(k)}(a)}{k!}\, (b-a)^k
-+ \int_a^b \frac{(b-t)^n}{n!}\, f^{(n+1)}(t)\, \mathrm{d}t$$
+$$
+f(b) = \sum_{k=0}^{n} \frac{f^{(k)}(a)}{k!}\, (b-a)^k
++ \int_a^b \frac{(b-t)^n}{n!}\, f^{(n+1)}(t)\, \mathrm{d}t
+$$
 
 </div>
 
@@ -670,9 +746,11 @@ $$f(b) = \sum_{k=0}^{n} \frac{f^{(k)}(a)}{k!}\, (b-a)^k
   par parties <span class="trnote" data-type="incertain" data-page="014" data-note="u et dv probablement intervertis : la formule affichée exige u = f^{(n+1)}(t), dv = (b-t)^n/n! dt ; scan 014 peu lisible sur ce point">avec $u(t) = \dfrac{(b-t)^n}{n!}$ et
   $\mathrm{d}v = f^{(n+1)}(t)&#92;&#44;\mathrm{d}t$</span> donne
 
-$$\int_a^b \frac{(b-t)^n}{n!} f^{(n+1)}(t)\, \mathrm{d}t
+$$
+\int_a^b \frac{(b-t)^n}{n!} f^{(n+1)}(t)\, \mathrm{d}t
 = \frac{(b-a)^{n+1}}{(n+1)!}\, f^{(n+1)}(a)
-+ \int_a^b \frac{(b-t)^{n+1}}{(n+1)!}\, f^{(n+2)}(t)\, \mathrm{d}t$$
++ \int_a^b \frac{(b-t)^{n+1}}{(n+1)!}\, f^{(n+2)}(t)\, \mathrm{d}t
+$$
 
 ce qui conclut la récurrence.
 
@@ -684,8 +762,10 @@ ce qui conclut la récurrence.
 
 Sous les mêmes hypothèses, il existe $c \in [a, b]$ tel que
 
-$$f(b) = \sum_{k=0}^{n} \frac{f^{(k)}(a)}{k!}\, (b-a)^k
-+ \frac{(b-a)^{n+1}}{(n+1)!}\, f^{(n+1)}(c)$$
+$$
+f(b) = \sum_{k=0}^{n} \frac{f^{(k)}(a)}{k!}\, (b-a)^k
++ \frac{(b-a)^{n+1}}{(n+1)!}\, f^{(n+1)}(c)
+$$
 
 </div>
 
@@ -698,9 +778,11 @@ $\int_a^b \dfrac{(b-t)^n}{n!} f^{(n+1)}(t)&#92;&#44;\mathrm{d}t$ : la fonction
 $t \mapsto \dfrac{(b-t)^n}{n!}$ est continue et de signe constant (positive) sur
 $[a, b]$, donc il existe $c \in [a, b]$ avec
 
-$$\int_a^b \frac{(b-t)^n}{n!} f^{(n+1)}(t)\, \mathrm{d}t
+$$
+\int_a^b \frac{(b-t)^n}{n!} f^{(n+1)}(t)\, \mathrm{d}t
 = f^{(n+1)}(c) \int_a^b \frac{(b-t)^n}{n!}\, \mathrm{d}t
-= \frac{(b-a)^{n+1}}{(n+1)!}\, f^{(n+1)}(c)$$
+= \frac{(b-a)^{n+1}}{(n+1)!}\, f^{(n+1)}(c)
+$$
 
 </div>
 
@@ -714,14 +796,14 @@ $$\int_a^b \frac{(b-t)^n}{n!} f^{(n+1)}(t)\, \mathrm{d}t
 <li>Soit $f$ l'application qui à tout $x$ de $[0, 1]$ associe la seconde décimale de sa représentation décimale. Montrer que $f$ est intégrable sur $[0, 1]$ et calculer son intégrale.</li>
 <li>La fonction $f$, définie par $f(x) = (-1)^{E(1/x)}$ (où $E$ désigne la partie entière) pour $x \neq 0$ et $f(0) = 0$, est-elle intégrable sur $[0, 1]$ ?</li>
 <li>Soit $a < b < c < d$ et $f$ intégrable sur $[a, d]$. Montrer que :
-<span class="trnote" data-type="incertain" data-page="023" data-note="bornes des intégrales lisibles avec doute sur le scan 023 (plusieurs signes ∫ à bornes en a,b,c,d) ; forme canonique de la relation de Chasles retenue">$$\int_a^b f + \int_b^c f + \int_c^d f + \int_d^a f = 0$$</span></li>
+<span class="trnote" data-type="incertain" data-page="023" data-note="bornes des intégrales lisibles avec doute sur le scan 023 (plusieurs signes ∫ à bornes en a,b,c,d) ; forme canonique de la relation de Chasles retenue">$\int_a^b f + \int_b^c f + \int_c^d f + \int_d^a f = 0$</span></li>
 <li>Soit $f$ continue sur $[a, b]$ telle que $\int_a^b f^2 = \int_a^b f^3 = \int_a^b f^4$. Montrer que $f$ est constante, égale à $0$ ou à $1$.</li>
 <li>Soit $f$ continue sur $[a, b]$ telle que, pour tout $k \in &#92;&#123;0, 1, \dots, n&#92;&#125;$,
 $\int_a^b t^k f(t)&#92;&#44; \mathrm{d}t = 0$. Montrer que $f$ admet au moins $n+1$ zéros dans $[a, b]$.</li>
 <li>
 <ol>
 <li>Montrer que si $(f_n)&#95;{n \in \mathbb{N}}$ est une suite de fonctions intégrables qui convergent uniformément vers $f$ sur $[a, b]$, alors $f$ est intégrable et
-$$\lim_{n \to +\infty} \int_a^b f_n(t)\, \mathrm{d}t = \int_a^b f(t)\, \mathrm{d}t$$</li>
+$\lim&#95;{n \to +\infty} \int_a^b f_n(t)&#92;&#44; \mathrm{d}t = \int_a^b f(t)&#92;&#44; \mathrm{d}t$</li>
 <li>On pose $f_n(t) = 2nt&#92;&#44; e^{-nt^2}$. Calculer
 $\lim&#95;{n \to +\infty} \int_0^1 f_n(t)&#92;&#44; \mathrm{d}t$ et
 $\int_0^1 \left( \lim&#95;{n \to +\infty} f_n(t) \right) \mathrm{d}t$. Que peut-on dire de cette suite de fonctions ?</li>
@@ -772,7 +854,7 @@ $\int_a^{a+T} f(t)&#92;&#44; \mathrm{d}t = \int_0^T f(t)&#92;&#44; \mathrm{d}t$.
 </ol>
 </li>
 <li>Soit $f$ continue positive sur $[0, 1]$. Montrer que
-$$\lim_{n \to +\infty} \left( \int_0^1 f^n(t)\, \mathrm{d}t \right)^{1/n} = \sup_{[0,1]} f$$</li>
+$\lim&#95;{n \to +\infty} \left( \int_0^1 f^n(t)&#92;&#44; \mathrm{d}t \right)^{1/n} = \sup&#95;{[0,1]} f$</li>
 <li>
 <ol>
 <li>Soit $f$ de classe $\mathcal{C}^1$ sur $[a, b]$. Montrer que

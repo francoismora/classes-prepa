@@ -4259,17 +4259,17 @@ Article imprimé (American Mathematical Monthly, problème 6486 [1985, 62], prop
 ## XVIII. Exercices (TD 19/10/94)
 
 <ol class="enonces">
-<li>Soit $A \in S_n(\mathbb{R})$, de valeurs propres $d_1, \dots, d_n$. Montrer que $$\sum_{i=1}^{n} d_i^2 = \sum_{i,j} a_{ij}^2.$$
+<li>Soit $A \in S_n(\mathbb{R})$, de valeurs propres $d_1, \dots, d_n$. Montrer que $\sum&#95;{i=1}^{n} d_i^2 = \sum&#95;{i,j} a&#95;{ij}^2.$
 </li>
-<li>On donne $n$ réels $x_1, \dots, x_n$ tous $> 0$ ($n \geq 1$). On pose $$Z = \lbrace z = (z_1, \dots, z_n) \mid \forall i,\ z_i \geq 0 \text{ et } \prod z_i = 1 \rbrace.$$ 1) Déterminer $$\inf_{z \in Z} \sum_{i=1}^{n} \frac{x_i z_i}{n}.$$
+<li>On donne $n$ réels $x_1, \dots, x_n$ tous $> 0$ ($n \geq 1$). On pose $Z = \lbrace z = (z_1, \dots, z_n) \mid \forall i,\ z_i \geq 0 \text{ et } \prod z_i = 1 \rbrace.$ 1) Déterminer $\inf&#95;{z \in Z} \sum&#95;{i=1}^{n} \frac{x_i z_i}{n}.$
 </li>
 <li><ol>
-<li>$B \in S_n(\mathbb{R})$, définie positive, montrer que : $$\sqrt[n]{\det(I + B)} \geq 1 + \sqrt[n]{\det B}.$$
+<li>$B \in S_n(\mathbb{R})$, définie positive, montrer que : $\sqrt[n]{\det(I + B)} \geq 1 + \sqrt[n]{\det B}.$
 </li>
-<li>$A$ et $B \in S_n(\mathbb{R})$, définies positives ; montrer que : $$\sqrt[n]{\det(A + B)} \geq \sqrt[n]{\det A} + \sqrt[n]{\det B}.$$
+<li>$A$ et $B \in S_n(\mathbb{R})$, définies positives ; montrer que : $\sqrt[n]{\det(A + B)} \geq \sqrt[n]{\det A} + \sqrt[n]{\det B}.$
 </li>
 </ol></li>
-<li>$E$ evn ; $U$ ouvert de $E$. Mq. $$F_2(U) = F_2(\overline{U}) \Leftrightarrow \overset{\circ}{\overline{U}} = U.$$
+<li>$E$ evn ; $U$ ouvert de $E$. Mq. $F_2(U) = F_2(\overline{U}) \Leftrightarrow \overset{\circ}{\overline{U}} = U.$
 </li>
 <li>$E$ evn, $F$ sev de $E$ tel que $F \neq \varnothing$. Mq. $F = E$.</li>
 <li>Sur $\mathbb{R}^2$, on définit $N : \mathbb{R}^2 \to \mathbb{R}$, $(x, y) \mapsto \sup\limits&#95;{\substack{(s,t) \in \mathbb{R}^2 \\ s^2 + t^2 = 1}} \lvert sx + ty \rvert$. Mq. $N$ est une norme et représenter $B(0,1)$.</li>
@@ -4288,7 +4288,9 @@ Article imprimé (American Mathematical Monthly, problème 6486 [1985, 62], prop
 ### Partie I — Étude d'un endomorphisme de l'espace des polynômes réels
 
 Soit $\varphi$ l'application qui, à un polynôme réel $P$, fait correspondre le polynôme $\varphi(P)$ défini par la relation :
-$$\varphi(P)(X) = P(X+1) + P(X).$$
+$$
+\varphi(P)(X) = P(X+1) + P(X).
+$$
 
 <ol class="enonces">
 <li>Vérifier brièvement que $\varphi$ est un endomorphisme de l'espace des polynômes réels $\mathbb{R}[X]$ et déterminer la seule valeur propre de $\varphi$. Déterminer le sous-espace propre associé $E$.</li>
@@ -4300,7 +4302,7 @@ $$\varphi(P)(X) = P(X+1) + P(X).$$
 <li><ol>
 <li>Démontrer que $\mathbb{R}[X]$ est égal à la somme directe du sous-espace vectoriel $E$ et du sous-espace vectoriel $\mathrm{Im}&#92;&#44;\varphi$, ensemble des polynômes égaux aux produits du polynôme $X$ et d'un polynôme quelconque de $\mathbb{R}[X]$.</li>
 <li>Démontrer que la restriction de $\varphi - 2&#92;&#44;\mathrm{Id}$ à $X\mathbb{R}[X]$ est une application injective. En déduire que la restriction de $\varphi - 2&#92;&#44;\mathrm{Id}$ à $X\mathbb{R}&#95;{n-1}[X]$ est une application bijective à valeurs dans $\mathbb{R}&#95;{n-1}[X]$. Donner une inégalité entre le degré du polynôme $P$ et celui du polynôme $(\varphi - 2&#92;&#44;\mathrm{Id})(P)$.</li>
-<li>En déduire qu'il existe une suite de polynômes $(U_n)&#95;{n=0,1,\dots}$ vérifiant les relations : $U_0 = 1$ ; pour tout $n$ entier, $n \geq 1$ : $$U_n(0) = 0,\qquad U_n(X+1) = U_n(X) + U_{n-1}(X).$$ Préciser le degré de $U_n$ et le terme dominant.</li>
+<li>En déduire qu'il existe une suite de polynômes $(U_n)&#95;{n=0,1,\dots}$ vérifiant les relations : $U_0 = 1$ ; pour tout $n$ entier, $n \geq 1$ : $U_n(0) = 0,\qquad U_n(X+1) = U_n(X) + U&#95;{n-1}(X).$ Préciser le degré de $U_n$ et le terme dominant.</li>
 </ol></li>
 </ol>
 
@@ -4321,12 +4323,12 @@ $$\varphi(P)(X) = P(X+1) + P(X).$$
 <li>Démontrer : pour tout entier $n$, $n \geq 1$, $P'&#95;n = n P&#95;{n-1}$. Calculer $P_3$, $P_4$, $P_5$.</li>
 <li>Dresser le tableau des variations des restrictions des fonctions polynômes $P_n$ à l'intervalle $[0,1]$ (on pourra utiliser une récurrence sur $n$).</li>
 </ol></li>
-<li>Démontrer que pour tout entier naturel $n$ et pour tout couple de réels $(x,y)$, on a la relation : $$P_n(x+y) = \sum_{k=0}^{n} C_n^k\, P_{n-k}(x)\, y^k.$$ $C_n^k$ est le coefficient binomial ; on pose $p_n = P_{2n+1}(1)$ ; établir la relation de récurrence : $$p_n = \frac{1}{2}\left(1 - \sum_{k=0}^{n-1} C_{2n+1}^{2k+1}\, p_k\right).$$
+<li>Démontrer que pour tout entier naturel $n$ et pour tout couple de réels $(x,y)$, on a la relation : $P_n(x+y) = \sum&#95;{k=0}^{n} C_n^k&#92;&#44; P&#95;{n-k}(x)&#92;&#44; y^k.$ $C_n^k$ est le coefficient binomial ; on pose $p_n = P&#95;{2n+1}(1)$ ; établir la relation de récurrence : $p_n = \frac{1}{2}\left(1 - \sum&#95;{k=0}^{n-1} C&#95;{2n+1}^{2k+1}&#92;&#44; p_k\right).$
 </li>
 <li>Développement en série trigonométrique des fonctions polynômes $P_n$ sur l'intervalle $[0,1]$.<ol>
-<li>Soit $g$ la fonction périodique de période égale à 2, paire, prenant mêmes valeurs que $P_1$ sur l'intervalle $[0,1]$. Développer $g$ en série de Fourier, en déduire les valeurs des sommes des séries $S_1$ et $S_2$ : $$S_1 = \sum_{n=0}^{\infty} \frac{1}{(2n+1)^2},\qquad S_2 = \sum_{n=1}^{\infty} \frac{1}{n^2}.$$
+<li>Soit $g$ la fonction périodique de période égale à 2, paire, prenant mêmes valeurs que $P_1$ sur l'intervalle $[0,1]$. Développer $g$ en série de Fourier, en déduire les valeurs des sommes des séries $S_1$ et $S_2$ : $S_1 = \sum&#95;{n=0}^{\infty} \frac{1}{(2n+1)^2},\qquad S_2 = \sum&#95;{n=1}^{\infty} \frac{1}{n^2}.$
 </li>
-<li>Établir, pour tout $x$ de l'intervalle $[0,1]$, et tout entier $k$, $k \geq 1$, les relations : $$P_{2k-1}(x) = (-1)^k\, \frac{4}{\pi^{2k}}\, (2k-1)!\ \sum_{n=0}^{\infty} \frac{\cos((2n+1)\pi x)}{(2n+1)^{2k}}.$$
+<li>Établir, pour tout $x$ de l'intervalle $[0,1]$, et tout entier $k$, $k \geq 1$, les relations : $P&#95;{2k-1}(x) = (-1)^k&#92;&#44; \frac{4}{\pi^{2k}}&#92;&#44; (2k-1)!\ \sum&#95;{n=0}^{\infty} \frac{\cos((2n+1)\pi x)}{(2n+1)^{2k}}.$
 </li>
 </ol></li>
 </ol>
@@ -4346,7 +4348,9 @@ Soit $E$ une partie de $V$ ; $f : E \to \mathbb{R}$, $x_0 \in E$.
 <span class="bloc-titre">Semi-continuité inférieure en un point (SCI)</span>
 
 On dit que $f$ est **semi-continue inférieurement** en $x_0$ (on abrège : SCI en $x_0$) si :
-$$\forall \varepsilon > 0,\ \exists V \in \mathcal{V}(x_0)\ \mid\ \forall x \in V \Rightarrow f(x) > f(x_0) - \varepsilon$$
+$$
+\forall \varepsilon > 0,\ \exists V \in \mathcal{V}(x_0)\ \mid\ \forall x \in V \Rightarrow f(x) > f(x_0) - \varepsilon
+$$
 où $\mathcal{V}(x_0)$ désigne l'ensemble des voisinages de $x_0$.
 
 </div>
@@ -4355,7 +4359,9 @@ où $\mathcal{V}(x_0)$ désigne l'ensemble des voisinages de $x_0$.
 <span class="bloc-titre">Semi-continuité supérieure en un point (SCS)</span>
 
 On dit que $f$ est **semi-continue supérieurement** (en abrégé : SCS) en $x_0$ si :
-$$\forall \varepsilon > 0,\ \exists V \in \mathcal{V}(x_0)\ \mid\ \forall x \in V \Rightarrow f(x) < f(x_0) + \varepsilon$$
+$$
+\forall \varepsilon > 0,\ \exists V \in \mathcal{V}(x_0)\ \mid\ \forall x \in V \Rightarrow f(x) < f(x_0) + \varepsilon
+$$
 
 </div>
 
@@ -4389,7 +4395,7 @@ On suppose toujours que $V$ est un $\mathbb{R}$-evn et $E$ une partie complète 
 <li>$\forall \varepsilon > 0,\ \exists \eta > 0,\ \forall (x,y) \in E^2$, $\max(\lVert x - f(x) \rVert, \lVert y - f(y) \rVert) \leq \eta \Rightarrow \lVert f(x) - f(y) \rVert \leq \varepsilon$</li>
 </ol>
 
-Pour tout $\alpha > 0$, on pose : $$G_\alpha = \lbrace x \in E \mid \lVert x - f(x) \rVert \leq \tfrac{1}{\alpha} \rbrace$$
+Pour tout $\alpha > 0$, on pose : $G&#95;\alpha = \lbrace x \in E \mid \lVert x - f(x) \rVert \leq \tfrac{1}{\alpha} \rbrace$
 
 <div class="trnote-bloc" data-type="illisible" data-page="037verso" data-note="page 037verso illisible ou quasi vierge (transparence du verso) — non transcrite"></div>
 
@@ -4421,7 +4427,9 @@ Pour tout $\alpha > 0$, on pose : $$G_\alpha = \lbrace x \in E \mid \lVert x - f
 
 
 Soit $E$ un $\mathbb{R}$-evn complet ; $B$ un convexe, fermé, borné de $E$ ; $f : B \to B$ vérifiant :
-$$\forall (x,y) \in B^2,\quad \lVert f(x) - f(y) \rVert \leq \lVert x - y \rVert \qquad (*)$$
+$$
+\forall (x,y) \in B^2,\quad \lVert f(x) - f(y) \rVert \leq \lVert x - y \rVert \qquad (*)
+$$
 
 <ol class="enonces">
 <li>Montrer que : $\forall \varepsilon > 0,\ \exists x&#95;\varepsilon \in B\ \mid\ \lVert f(x&#95;\varepsilon) - x&#95;\varepsilon \rVert \leq \varepsilon$ (on dit alors que $x&#95;\varepsilon$ est un $\varepsilon$-point fixe de $f$)</li>
@@ -4499,9 +4507,7 @@ $(e_1 \ldots e_n)$ base canonique de $\mathbb{R}^n$ ; $b \in \mathbb{R}^n$ ; $A 
 $\forall i \in [&#92;&#33;1,n&#92;&#33;]$, $A&#95;{\cdot i}$ : i-ème colonne de $A$.
 On définit la méthode itérative : $X^{(0)} \in \mathbb{R}^n$
 
-$$
-X^{(p+1)} = X^{(p)} - \frac{2}{n} \sum_{i=1}^{n} {}^t e_i (A X^{(p)} - b) \frac{({}^t A)_{\cdot i}}{\|({}^t A)_{\cdot i}\|^2}
-$$
+$X^{(p+1)} = X^{(p)} - \frac{2}{n} \sum&#95;{i=1}^{n} {}^t e_i (A X^{(p)} - b) \frac{({}^t A)&#95;{\cdot i}}{&#92;&#124;({}^t A)&#95;{\cdot i}&#92;&#124;^2}$
 
 <ol>
 <li>Montrer que (1) s'écrit : $X^{(p+1)} = \left( I - \frac{2}{n} S \right) X^{(p)} + K$ où $S \in S_n(\mathbb{R})$ et $K \in \mathbb{R}^n$.</li>
@@ -4535,9 +4541,7 @@ On désigne par $f : K \longrightarrow \mathbb{R}$, $(x_1, \ldots, x_n) \longmap
 <li>Montrer que ce maximum ne peut être obtenu que pour un point de $K$ dont toutes les coordonnées sont égales.</li>
 <li>En utilisant ce <span class="trnote" data-type="inferé" data-page="044recto">point</span> précis, montrer que si $x_1, \ldots, x_n$ sont $n$ réels positifs ou nuls, alors :
 
-$$
-\sqrt[n]{\prod_{i=1}^n x_i} \leq \frac{1}{n} \sum_{i=1}^n x_i
-$$
+$\sqrt[n]{\prod&#95;{i=1}^n x_i} \leq \frac{1}{n} \sum&#95;{i=1}^n x_i$
 
 </li>
 </ol>

@@ -52,7 +52,9 @@ $$
 
 <span class="bloc-titre">Exemple</span>
 
-$$\sin x = x - \frac{x^3}{6} + \mathrm{o}(x^3)$$
+$$
+\sin x = x - \frac{x^3}{6} + \mathrm{o}(x^3)
+$$
 
 </div>
 
@@ -408,7 +410,9 @@ conserve que les monômes de degré $\leq n$. **Écriture pratique** en tableau 
 
 <span class="bloc-titre">Exemple — $\ln(\cos x)$ à l'ordre 4 en 0</span>
 
-$$\cos x = 1 - \frac{x^2}{2} + \frac{x^4}{24} + \mathrm{o}(x^4)$$
+$$
+\cos x = 1 - \frac{x^2}{2} + \frac{x^4}{24} + \mathrm{o}(x^4)
+$$
 
 On pose $u(x) = \cos x - 1 = -\dfrac{x^2}{2} + \dfrac{x^4}{24} + \mathrm{o}(x^4)$, et
 $\ln(1+x) = x - \dfrac{x^2}{2} + \dfrac{x^3}{3} - \dfrac{x^4}{4} + \mathrm{o}(x^4)$ ; par composition :
@@ -519,7 +523,9 @@ $$
 
 <span class="bloc-titre">Exemple</span>
 
-$$\lim_{x\to 0} \frac{\ln(1+x) - x + \frac{x^2}{2}}{x^3}$$
+$$
+\lim_{x\to 0} \frac{\ln(1+x) - x + \frac{x^2}{2}}{x^3}
+$$
 
 <span class="trnote" data-type="corrigé" data-page="011" data-note="Scan 011 écrit ln(1+x) = 1+x-x^2/2+x^3/3+o(x^3) : le terme constant 1 est parasite (ln(1+0)=0), il est retiré ici">On a $\ln(1+x) = x - \dfrac{x^2}{2} + \dfrac{x^3}{3} + \mathrm{o}(x^3)$</span>, donc
 $\ln(1+x) - x + \dfrac{x^2}{2} \sim \dfrac{x^3}{3}$ et la limite vaut $\boxed{\dfrac{1}{3}}$.
@@ -662,9 +668,7 @@ alors :
 
 Avec $y = \dfrac{1}{x}$ :
 
-<span class="trnote" data-type="corrigé" data-page="016" data-note="Scan 016 : (2+y^2)/(y(1-y)) = (1/y)(2+2y+3y^2+o(y^2)), coefficients 2, 2, 3 et non 3, 3, 4">$$
-f(x) = g(y) = \frac{\frac{2}{y^2}+1}{\frac{1}{y}-1} = \frac{2+y^2}{y(1-y)} = \frac{1}{y}\big(2 + 2y + 3y^2 + \mathrm{o}(y^2)\big)
-$$</span>
+<span class="trnote" data-type="corrigé" data-page="016" data-note="Scan 016 : (2+y^2)/(y(1-y)) = (1/y)(2+2y+3y^2+o(y^2)), coefficients 2, 2, 3 et non 3, 3, 4">$f(x) = g(y) = \frac{\frac{2}{y^2}+1}{\frac{1}{y}-1} = \frac{2+y^2}{y(1-y)} = \frac{1}{y}\big(2 + 2y + 3y^2 + \mathrm{o}(y^2)\big)$</span>
 
 donc <span class="trnote" data-type="corrigé" data-page="016" data-note="Scan 016 : f(x) = 2x+2+3/x+o(1/x), asymptote (D) : y = 2x+2, a2 = 3">$f(x) = x\left(2 + \dfrac{2}{x} + \dfrac{3}{x^2} + \mathrm{o}&#92;&#33;\left(\dfrac{1}{x^2}\right)\right)
 = 2x + 2 + \dfrac{3}{x} + \mathrm{o}&#92;&#33;\left(\dfrac{1}{x}\right)$.

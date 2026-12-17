@@ -170,7 +170,9 @@ Quel que soit $n \in \mathbb{N}$, $4^n + 6n - 1$ est multiple de $9$.
 
 Par récurrence sur $n$. Pour $n = 0$ : $4^0 - 1 = 0$ est multiple de $9$. Supposons, pour un certain $n \geq 0$, $4^n + 6n - 1$ multiple de $9$. Alors
 
-$$4^{n+1} + 6(n+1) - 1 = (3+1)\,4^n + 6n + 6 = 3\,(4^n + 2) + (4^n + 6n - 1)$$
+$$
+4^{n+1} + 6(n+1) - 1 = (3+1)\,4^n + 6n + 6 = 3\,(4^n + 2) + (4^n + 6n - 1)
+$$
 
 Or $4^n + 2$ est multiple de $3$ (récurrence immédiate : $4^{n+1} + 2 = 3 \cdot 4^n + (4^n + 2)$), donc $4^{n+1} + 6(n+1) - 1$ est multiple de $9$ : la propriété est héréditaire.
 
@@ -184,7 +186,9 @@ Or $4^n + 2$ est multiple de $3$ (récurrence immédiate : $4^{n+1} + 2 = 3 \cdo
 
 Soit $(a, b) \in \mathbb{N} \times \mathbb{N}^&#42;$. Il existe un unique couple $(q, r) \in \mathbb{N}^2$ tel que
 
-$$a = bq + r \quad \text{et} \quad 0 \leq r < b$$
+$$
+a = bq + r \quad \text{et} \quad 0 \leq r < b
+$$
 
 $q$ s'appelle le **quotient** et $r$ le **reste** de la division euclidienne de $a$ par $b$.
 
@@ -237,12 +241,16 @@ Un ensemble $E$ est **fini** s'il existe une bijection avec un ensemble <span cl
 - une intersection d'ensembles finis est finie ;
 - une réunion de 2 ensembles finis est finie, et
 
-$$\mathrm{Card}(A \cup B) = \mathrm{Card}\,A + \mathrm{Card}\,B - \mathrm{Card}(A \cap B)$$
+$$
+\mathrm{Card}(A \cup B) = \mathrm{Card}\,A + \mathrm{Card}\,B - \mathrm{Card}(A \cap B)
+$$
 
 - une partie d'un ensemble fini est finie ;
 - un produit cartésien de 2 ensembles finis est fini, et
 
-$$\mathrm{Card}(A \times B) = \mathrm{Card}\,A \times \mathrm{Card}\,B$$
+$$
+\mathrm{Card}(A \times B) = \mathrm{Card}\,A \times \mathrm{Card}\,B
+$$
 
 </div>
 
@@ -321,7 +329,9 @@ Si $\mathrm{Card}&#92;&#44;E = n = \mathrm{Card}&#92;&#44;F$ et si $f : E \to F$
 
 Si $\mathrm{Card}&#92;&#44;E = n$ et $\mathrm{Card}&#92;&#44;F = m$, alors il y a $m^n$ applications de $E$ vers $F$ :
 
-$$\mathrm{Card}\,\mathcal{F}(E, F) = m^n$$
+$$
+\mathrm{Card}\,\mathcal{F}(E, F) = m^n
+$$
 
 où $\mathcal{F}(E, F)$ désigne l'ensemble des applications de $E$ dans $F$.
 
@@ -369,7 +379,9 @@ Il y a $n!$ bijections de $E$ vers $F$ (car une bijection de $E$ vers $F$ est un
 
 **b)** Si $\mathrm{Card}&#92;&#44;E = n$ et $p \leq n$, il y a $C_n^p$ parties de $E$ de cardinal $p$, avec
 
-$$C_n^p = \frac{n!}{p!\,(n-p)!} = \frac{n(n-1)\cdots(n-p+1)}{p!}$$
+$$
+C_n^p = \frac{n!}{p!\,(n-p)!} = \frac{n(n-1)\cdots(n-p+1)}{p!}
+$$
 
 </div>
 
@@ -383,7 +395,9 @@ $$C_n^p = \frac{n!}{p!\,(n-p)!} = \frac{n(n-1)\cdots(n-p+1)}{p!}$$
 
 Ainsi, **à une partie $P$ de cardinal $p$ correspondent exactement $p!$ injections de $\mathbb{N}&#95;p$ dans $E$ d'image $P$** (il y a $p!$ bijections de $\mathbb{N}&#95;p$). Or il y a $n(n-1)\cdots(n-p+1)$ injections de $\mathbb{N}&#95;p \to E$ (propriété 6), donc il y a
 
-$$\frac{n(n-1)\cdots(n-p+1)}{p!}$$
+$$
+\frac{n(n-1)\cdots(n-p+1)}{p!}
+$$
 
 parties de cardinal $p$.
 
@@ -417,7 +431,9 @@ parties de cardinal $p$.
 - Toute partie de $E$ est de cardinal $0$ (→ $C_n^0$), ou $1$ (→ $C_n^1$), \dots, ou $n$ (→ $C_n^n$) ; d'après la règle de la somme, les parties de $E$ sont au nombre de $2^n$, et c'est aussi $C_n^0 + C_n^1 + \cdots + C_n^n$.
 - L'application $\varphi : \mathcal{P}(E) \to \mathcal{P}(E)$, $A \mapsto E \setminus A$, est une bijection ; elle envoie l'ensemble des parties de cardinal $p$ sur l'ensemble des parties de cardinal $n-p$, donc
 
-$$\mathrm{Card}\{P \mid \mathrm{Card}\,P = p\} = \mathrm{Card}\{P \mid \mathrm{Card}\,P = n-p\}$$
+$$
+\mathrm{Card}\{P \mid \mathrm{Card}\,P = p\} = \mathrm{Card}\{P \mid \mathrm{Card}\,P = n-p\}
+$$
 
 - Soit $a \in E$. Je cherche les parties de $E$ de cardinal $p+1$. À une telle partie $A$ : si $A$ contient $a$, il reste à choisir $p$ éléments de $E \setminus &#92;&#123;a&#92;&#125;$, ce qui peut se faire de $C_n^p$ façons ; si $A$ ne contient pas $a$, il y a $C_n^{p+1}$ façons de la choisir. Au total, il y a $C&#95;{n+1}^{p+1} = C_n^p + C_n^{p+1}$ parties à $p+1$ éléments de $E$.
 
@@ -442,7 +458,9 @@ $$\mathrm{Card}\{P \mid \mathrm{Card}\,P = p\} = \mathrm{Card}\{P \mid \mathrm{C
 
 Soit $E$ un ensemble muni d'une addition $+$ et d'une multiplication $\times$, avec $+$ commutative et associative, $\times$ associative et distributive sur $+$. Soient $a$ et $b$ deux éléments de $E$ qui **commutent** ($ab = ba$). Alors, pour tout $n \in \mathbb{N}$ :
 
-$$(a+b)^n = C_n^0\, a^n b^0 + C_n^1\, a^{n-1} b^1 + \cdots + C_n^n\, a^0 b^n = \sum_{k=0}^{n} C_n^k\, a^{n-k} b^k$$
+$$
+(a+b)^n = C_n^0\, a^n b^0 + C_n^1\, a^{n-1} b^1 + \cdots + C_n^n\, a^0 b^n = \sum_{k=0}^{n} C_n^k\, a^{n-k} b^k
+$$
 
 </div>
 
@@ -476,11 +494,11 @@ $$(a+b)^n = C_n^0\, a^n b^0 + C_n^1\, a^{n-1} b^1 + \cdots + C_n^n\, a^0 b^n = \
 <ol class="enonces">
 <li>Démontrer que $4^n + 6n - 1$ est divisible par 9.</li>
 <li>Montrer que tout entier naturel non nul peut s'écrire de manière unique sous la forme
-$$n = a_1\, 1! + a_2\, 2! + \cdots + a_k\, k!, \qquad \text{avec } 0 \leq a_i \leq i \text{ et } a_k \neq 0$$</li>
+$n = a_1&#92;&#44; 1! + a_2&#92;&#44; 2! + \cdots + a_k&#92;&#44; k!, \qquad \text{avec } 0 \leq a_i \leq i \text{ et } a_k \neq 0$</li>
 <li>Problème des cocus de Bagdad. Le khâlife de Bagdad, irrité par la présence de cocus dans sa ville, fit paraître l'édit suivant : « Tout habitant de Bagdad qui se rendra compte que sa femme le trompe devra l'égorger la nuit suivant le jour où il s'en sera rendu compte ». Il y avait 32 cocus dans la ville. Il admit qu'il ne se passa rien pendant 32 jours et que le 33ème matin après la parution de l'édit, les 32 femmes indignes avaient été égorgées. Expliquer le raisonnement qu'ont suivi les habitants, sachant qu'ils sont d'excellents logiciens et que chacun peut dire avec certitude si un autre que lui est cocu mais n'a aucun moyen matériel de statuer sur son propre sort. (La présence de cocus est connue de tous.)</li>
 <li>Avec les 5 caractères d'imprimerie 1, 3, 4, 6, 7, combien de nombres de 5 chiffres peut-on former ? Quelle est leur somme ? Même question avec 0, 1, 3, 4, 5.</li>
 <li>Montrer que pour $n \in \mathbb{N}^&#42;$ et $p \in \mathbb{N}^&#42;$, le nombre de façons d'écrire
-$$x_1 + x_2 + \cdots + x_p = n$$
+$x_1 + x_2 + \cdots + x_p = n$
 avec les $x_i$ entiers naturels est $C&#95;{n+p-1}^{n}$ :
 <ol>
 <li>par un raisonnement combinatoire direct ;</li>
@@ -503,7 +521,7 @@ avec les $x_i$ entiers naturels est $C&#95;{n+p-1}^{n}$ :
 </ol>
 </li>
 <li>Soit $F_n$ la suite de Fibonacci : $F_0 = F_1 = 1$ et pour $n \geq 2$, $F_n = F&#95;{n-1} + F&#95;{n-2}$. On pose
-$$\alpha = \frac{1-\sqrt{5}}{2}, \qquad \beta = \frac{1+\sqrt{5}}{2}$$
+$\alpha = \frac{1-\sqrt{5}}{2}, \qquad \beta = \frac{1+\sqrt{5}}{2}$
 <ol>
 <li>Montrer que $\forall n \in \mathbb{N}$, $F_n = \dfrac{\sqrt{5}}{5}\big(\beta^{n+1} - \alpha^{n+1}\big)$.</li>
 <li>Montrer que $\forall n \in \mathbb{N}$, $F_n = C_n^0 + C&#95;{n-1}^1 + \cdots + \dots$</li>
@@ -512,7 +530,7 @@ $$\alpha = \frac{1-\sqrt{5}}{2}, \qquad \beta = \frac{1+\sqrt{5}}{2}$$
 </li>
 <li>Résoudre dans $\mathbb{N}^&#42; \times \mathbb{N}^&#42;$ l'équation $x^y = y^x$.</li>
 <li>En utilisant le produit $(a+b)^n (b+a)^n$, démontrer l'égalité
-$$S = (C_n^0)^2 + (C_n^1)^2 + \cdots + (C_n^n)^2 = C_{2n}^n$$
+$S = (C_n^0)^2 + (C_n^1)^2 + \cdots + (C_n^n)^2 = C&#95;{2n}^n$
 Retrouver le résultat par un raisonnement combinatoire.</li>
 </ol>
 
@@ -530,16 +548,16 @@ On pose $P_n(x) = (1+x)^n$.
 
 <ol class="enonces">
 <li>Calculer $P_n(1)$ et $P_n(-1)$ et en déduire :
-$$A = C_n^0 + C_n^2 + C_n^4 + \cdots, \qquad B = C_n^1 + C_n^3 + C_n^5 + \cdots$$
+$A = C_n^0 + C_n^2 + C_n^4 + \cdots, \qquad B = C_n^1 + C_n^3 + C_n^5 + \cdots$
 </li>
 <li>Calculer :
-$$C = C_n^1 + 2C_n^2 + 3C_n^3 + \cdots + nC_n^n$$</li>
+$C = C_n^1 + 2C_n^2 + 3C_n^3 + \cdots + nC_n^n$</li>
 <li>Calculer :
-$$D = C_n^1 + 2^2 C_n^2 + 3^2 C_n^3 + \cdots + n^2 C_n^n$$</li>
+$D = C_n^1 + 2^2 C_n^2 + 3^2 C_n^3 + \cdots + n^2 C_n^n$</li>
 <li>Calculer :
-$$E = C_n^1 + \frac{1}{2}C_n^2 + \frac{1}{3}C_n^3 + \cdots + \frac{1}{n}C_n^n$$</li>
+$E = C_n^1 + \frac{1}{2}C_n^2 + \frac{1}{3}C_n^3 + \cdots + \frac{1}{n}C_n^n$</li>
 <li>Calculer :
-$$X = C_n^0 + C_n^3 + C_n^6 + \cdots, \qquad Y = C_n^1 + C_n^4 + C_n^7 + \cdots, \qquad Z = C_n^2 + C_n^5 + C_n^8 + \cdots$$</li>
+$X = C_n^0 + C_n^3 + C_n^6 + \cdots, \qquad Y = C_n^1 + C_n^4 + C_n^7 + \cdots, \qquad Z = C_n^2 + C_n^5 + C_n^8 + \cdots$</li>
 <li>Quel est l'exercice suivant (si si !!!).</li>
 </ol>
 

@@ -42,15 +42,15 @@ pour $\varepsilon = 10^{-2}$, $x \neq 1$, $x > 0$ : $t^n < 10^{-2} \Leftrightarr
 
 ## II. Convergence uniforme
 
-**Def** : On dit que $(f_n)$ converge uniformément sur $I$ vers une fonction $f$ si $\mu_n = \sup_{x \in I} &#124;f_n(x) - f(x)&#124;$ converge vers 0 quand $n \to +\infty$.
+**Def** : On dit que $(f_n)$ converge uniformément sur $I$ vers une fonction $f$ si $\mu_n = \sup&#95;{x \in I} &#124;f_n(x) - f(x)&#124;$ converge vers 0 quand $n \to +\infty$.
 
 **Prop 1** : Si $(f_n)$ converge uniformément vers $f$, alors $(f_n)$ converge simplement vers $f$.
 
 Dem : $0 \le &#124;f_n(x) - f(x)&#124; \le \mu_n$ donc $f_n(x) \to f(x)$ quand $n \to +\infty$. $(f_n) \to f$ simplement.
 
-**Csq** : Pour étudier la cv uniforme, on étudie d'abord la convergence simple ; si $(f_n)$ cv simplement vers $f$, on étudie alors $\mu_n = \sup_{x \in I} &#124;f_n(x) - f(x)&#124;$.
+**Csq** : Pour étudier la cv uniforme, on étudie d'abord la convergence simple ; si $(f_n)$ cv simplement vers $f$, on étudie alors $\mu_n = \sup&#95;{x \in I} &#124;f_n(x) - f(x)&#124;$.
 
-ex : $(t^n)&#95;{n \in \mathbb{N}}$ : $f_n(x) - f(x) = t^n - 0$ sur $]0,1[$ = 0 en 1. $\sup_{t \in ]0,1[} &#124;f_n(t) - f(t)&#124; = \sup &#124;t^n&#124; = 1$ donc ce n'est pas uniforme.
+ex : $(t^n)&#95;{n \in \mathbb{N}}$ : $f_n(x) - f(x) = t^n - 0$ sur $]0,1[$ = 0 en 1. $\sup&#95;{t \in ]0,1[} &#124;f_n(t) - f(t)&#124; = \sup &#124;t^n&#124; = 1$ donc ce n'est pas uniforme.
 
 **T1** : Pour montrer une cv uniforme, on essaie de majorer &#124;f_n(x) - f(x)&#124; sur $I$ par une constante $\mu_n$ avec $\mu_n \to 0$ quand $n \to +\infty$.
 
@@ -76,7 +76,7 @@ ex 2 : <span class="trnote" data-type="inferé" data-page="003">$f_n(x) = n^n x 
 - si $x \neq 0$ : $n^n e^{-nx} \underset{n \to +\infty}{\longrightarrow} 0$
 - si $x = 0$ : $f_n(0) = 0 \underset{n}{\longrightarrow} 0$
 - $f_n \underset{n}{\longrightarrow} f = 0$
-- $\sup_{x \in [a,b], b > a > 0} &#124;f_n(x)&#124; \le n^n b e^{-na} \to 0$ si $a > 0$
+- $\sup&#95;{x \in [a,b], b > a > 0} &#124;f_n(x)&#124; \le n^n b e^{-na} \to 0$ si $a > 0$
 - d'où $(f_n)$ converge uniformément sur tout $[a,b] \subset \mathbb{R}&#95;+^&#42;$
 
 $$
@@ -107,21 +107,10 @@ $\mu_n = \frac{n^{n-1}}{e}$ si $n \ge 1$ : il n'y a pas cvu sur $\mathbb{R}&#95;
 <li>$f_n(x) = \frac{4 - (\ln x)^{2n}}{3 + (\ln x)^{2n}}$ sur $]0, 1]$</li>
 <li>$f_n(x) = -1$ si $x = 0$</li>
 <li>
-$$
-f_n(x) = \begin{cases}
-\left(1 - \frac{x}{n}\right)^n & \text{si } |x| < n\\
-0 & \text{si } |x| \ge n
-\end{cases}
-$$
+$f_n(x) = \begin{cases} \left(1 - \frac{x}{n}\right)^n & \text{si } &#124;x&#124; < n\\ 0 & \text{si } &#124;x&#124; \ge n \end{cases}$
 </li>
 <li>ex 3 :
-$$
-f_n(x) = \begin{cases}
-n^2 x & \text{si } x \in [0, \frac{1}{n}]\\
--n^2 x + 2n & \text{si } x \in [\frac{1}{n}, \frac{2}{n}]\\
-0 & \text{si } x \in [\frac{2}{n}, 1]
-\end{cases}
-$$
+$f_n(x) = \begin{cases} n^2 x & \text{si } x \in [0, \frac{1}{n}]\\ -n^2 x + 2n & \text{si } x \in [\frac{1}{n}, \frac{2}{n}]\\ 0 & \text{si } x \in [\frac{2}{n}, 1] \end{cases}$
 </li>
 </ol>
 
@@ -148,7 +137,7 @@ $$
 
 **a) fcts en escalier**
 
-**Def** : On dit que $f : [a,b] \to \mathbb{R}$ est une fonction en escalier s'il existe une subdivision $x_0 < x_1 < \ldots < x_{n+1}$ de $[a,b]$ telle que $f&#124;&#95;{]x_i, x_{i+1}[}$ soit constante.
+**Def** : On dit que $f : [a,b] \to \mathbb{R}$ est une fonction en escalier s'il existe une subdivision $x_0 < x_1 < \ldots < x&#95;{n+1}$ de $[a,b]$ telle que $f&#124;&#95;{]x_i, x&#95;{i+1}[}$ soit constante.
 
 *(Graphique : fonction en escalier.)*
 
@@ -165,13 +154,13 @@ $x_0 = a < x_1 < \ldots < x_n = b$ : subdivision associée à $f$
 
 $y_0 = a < y_1 < \ldots < y_m = b$ : « idem » à $g$
 
-sur $]x_i, x_{i+1}[$ : $\lambda f$ est constante, donc $\lambda f \in \mathcal{E}&#95;{[a,b]}$
+sur $]x_i, x&#95;{i+1}[$ : $\lambda f$ est constante, donc $\lambda f \in \mathcal{E}&#95;{[a,b]}$
 
 Soit $(z_0 < z_1 < \ldots < z_p)$ la subdivision de $[a,b]$ obtenue en réordonnant l'ensemble $&#92;&#123;x_i&#92;&#125;&#95;{i=0,\ldots,n} \cup &#92;&#123;y_j&#92;&#125;&#95;{j=0,\ldots,m}$
 
-sur $]z_i, z_{i+1}[$ : $f$ et $g$ st constantes car
+sur $]z_i, z&#95;{i+1}[$ : $f$ et $g$ st constantes car
 
-$]z_i, z_{i+1}[ \subset ]x_j, x_{j+1}[$ et $\subset ]y_k, y_{k+1}[$
+$]z_i, z&#95;{i+1}[ \subset ]x_j, x&#95;{j+1}[$ et $\subset ]y_k, y&#95;{k+1}[$
 
 donc $f + g$ et $fg$ sont constantes
 
@@ -180,7 +169,7 @@ donc $f + g$ et $fg$ sont constantes
 
 **b) fonctions affines par morceaux**
 
-**Def** : $f : [a,b] \to \mathbb{R}$ est affine par morceaux sur $[a,b]$ s'il existe une subdivision $x_0 = a < x_1 < \ldots < x_n = b$ de $[a,b]$ telle que $f&#124;&#95;{]x_i, x_{i+1}[}$ soit affine ($i = 0, \ldots, n-1$)
+**Def** : $f : [a,b] \to \mathbb{R}$ est affine par morceaux sur $[a,b]$ s'il existe une subdivision $x_0 = a < x_1 < \ldots < x_n = b$ de $[a,b]$ telle que $f&#124;&#95;{]x_i, x&#95;{i+1}[}$ soit affine ($i = 0, \ldots, n-1$)
 
 *(Graphique : fonction affine par morceaux.)*
 
@@ -188,13 +177,13 @@ donc $f + g$ et $fg$ sont constantes
 
 **c) fonctions continues par morceaux**
 
-**Def** : $f : [a,b] \to \mathbb{R}$ est continue par morceaux s'il existe une subdivision $x_0 = a < x_1 < \ldots < x_n = b$ telle que $f&#124;&#95;{]x_i, x_{i+1}[}$ soit prolongeable en une fonction continue sur $[x_i, x_{i+1}]$ ($i = 0, \ldots, n-1$)
+**Def** : $f : [a,b] \to \mathbb{R}$ est continue par morceaux s'il existe une subdivision $x_0 = a < x_1 < \ldots < x_n = b$ telle que $f&#124;&#95;{]x_i, x&#95;{i+1}[}$ soit prolongeable en une fonction continue sur $[x_i, x&#95;{i+1}]$ ($i = 0, \ldots, n-1$)
 
 *(Graphique : fonction continue par morceaux.)*
 
 ### 2) Approximation
 
-**Prop 1** : Soit $f$ continue $[a,b] \to \mathbb{R}$. $\forall \varepsilon > 0$, $\exists \varphi_\varepsilon \in \mathcal{E}&#95;{[a,b]}$, $\forall x \in [a,b]$, $&#124;f(x) - \varphi_\varepsilon(x)&#124; < \varepsilon$
+**Prop 1** : Soit $f$ continue $[a,b] \to \mathbb{R}$. $\forall \varepsilon > 0$, $\exists \varphi&#95;\varepsilon \in \mathcal{E}&#95;{[a,b]}$, $\forall x \in [a,b]$, $&#124;f(x) - \varphi&#95;\varepsilon(x)&#124; < \varepsilon$
 
 *(Graphique : approximation de $f$ par une fonction en escalier.)*
 
@@ -209,17 +198,17 @@ Dem : D'après Heine, $f$ est u.c. sur $[a,b]$
 
 *(Graphique : subdivision régulière de $[a,b]$ et approximation de $f$ en escalier.)*
 
-Soit $\varphi_\varepsilon$ fonction en escalier définie par $\varphi_\varepsilon&#124;&#95;{[x_i, x_{i+1}[} = f(x_i)$ ($i = 0, \ldots, n-1$)
+Soit $\varphi&#95;\varepsilon$ fonction en escalier définie par $\varphi&#95;\varepsilon&#124;&#95;{[x_i, x&#95;{i+1}[} = f(x_i)$ ($i = 0, \ldots, n-1$)
 
-sur $]x_i, x_{i+1}[$ : &#124;(f - \varphi_\varepsilon)(x)&#124; = &#124;f(x) - f(x_i)&#124;
+sur $]x_i, x&#95;{i+1}[$ : &#124;(f - \varphi_\varepsilon)(x)&#124; = &#124;f(x) - f(x_i)&#124;
 
-or $0 \le x - x_i < x_{i+1} - x_i = \frac{b-a}{n} < \alpha$
+or $0 \le x - x_i < x&#95;{i+1} - x_i = \frac{b-a}{n} < \alpha$
 
-donc $\forall x \in [a,b]$, $&#124;f(x) - \varphi_\varepsilon(x)&#124; < \varepsilon$
+donc $\forall x \in [a,b]$, $&#124;f(x) - \varphi&#95;\varepsilon(x)&#124; < \varepsilon$
 
-**Corollaire** : $(\varphi_{\frac{1}{n}})&#95;{n \in \mathbb{N}^&#42;}$ converge uniformément vers $f$
+**Corollaire** : $(\varphi&#95;{\frac{1}{n}})&#95;{n \in \mathbb{N}^&#42;}$ converge uniformément vers $f$
 
-**Prop 2** : Soit $f$ continue sur $[a,b]$. $\forall \varepsilon > 0$, $\exists \psi_\varepsilon$ telle que $\psi_\varepsilon$ soit continue affine par morceaux et $\forall x \in [a,b]$, $&#124;f(x) - \psi_\varepsilon(x)&#124; < \varepsilon$
+**Prop 2** : Soit $f$ continue sur $[a,b]$. $\forall \varepsilon > 0$, $\exists \psi&#95;\varepsilon$ telle que $\psi&#95;\varepsilon$ soit continue affine par morceaux et $\forall x \in [a,b]$, $&#124;f(x) - \psi&#95;\varepsilon(x)&#124; < \varepsilon$
 
 *(Graphique : approximation de $f$ par des segments.)*
 
@@ -235,11 +224,11 @@ $$
 \psi_\varepsilon(x) = (x - x_i)\left(\frac{f(x_{i+1}) - f(x_i)}{x_{i+1} - x_i}\right) + f(x_i) \quad \text{sur } [x_i, x_{i+1}[
 $$
 
-$\psi_\varepsilon$ est affine par morceaux
+$\psi&#95;\varepsilon$ est affine par morceaux
 
-$\psi_\varepsilon$ est continue
+$\psi&#95;\varepsilon$ est continue
 
-$\forall x \in ]x_i, x_{i+1}[$ :
+$\forall x \in ]x_i, x&#95;{i+1}[$ :
 
 $$
 \begin{aligned}
@@ -250,6 +239,6 @@ $$
 \end{aligned}
 $$
 
-avec $\frac{&#124;x - x_i&#124;}{&#124;x_{i+1} - x_i&#124;} \le 1$
+avec $\frac{&#124;x - x_i&#124;}{&#124;x&#95;{i+1} - x_i&#124;} \le 1$
 
 *(Graphiques : courbe de $f$ et de son approximation affine par morceaux.)*

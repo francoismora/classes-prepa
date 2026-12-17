@@ -21,7 +21,7 @@ pages: 62
 
 Soit $f : I \to \mathbb{R}$ ($I$ intervalle de $\mathbb{R}$), $x_0 \in I$, et $V : I \setminus &#92;&#123;x_0&#92;&#125; \to \mathbb{R}$, $x \mapsto \frac{f(x) - f(x_0)}{x - x_0}$, qui admet une limite dans $\mathbb{R}$ quand $x$ tend vers $x_0$ (en appartenant à $I \setminus &#92;&#123;x_0&#92;&#125;$).
 
-On dit que $f$ est dérivable en $x_0$. $\lim\limits_{\substack{x \to x_0 \\ x \in I \setminus &#92;&#123;x_0&#92;&#125;}} V$ est unique, s'appelle le nombre dérivé de $f$ en $x_0$ et se note $f'(x_0)$.
+On dit que $f$ est dérivable en $x_0$. $\lim\limits&#95;{\substack{x \to x_0 \\ x \in I \setminus &#92;&#123;x_0&#92;&#125;}} V$ est unique, s'appelle le nombre dérivé de $f$ en $x_0$ et se note $f'(x_0)$.
 
 </div>
 
@@ -29,7 +29,7 @@ On dit que $f$ est dérivable en $x_0$. $\lim\limits_{\substack{x \to x_0 \\ x \
 
 <span class="bloc-titre">Remarque</span>
 
-si $I = [a, +\infty[$, dire que $f$ est dérivable en $a$, c'est dire que $\lim\limits_{\substack{x \to a \\ x > a}} \frac{f(x) - f(a)}{x - a}$ existe.
+si $I = [a, +\infty[$, dire que $f$ est dérivable en $a$, c'est dire que $\lim\limits&#95;{\substack{x \to a \\ x > a}} \frac{f(x) - f(a)}{x - a}$ existe.
 
 </div>
 
@@ -37,9 +37,9 @@ si $I = [a, +\infty[$, dire que $f$ est dérivable en $a$, c'est dire que $\lim\
 
 <span class="bloc-titre">Définition 2</span>
 
-$f$ est dérivable à droite (resp. à gauche) en $x_0 \in I$ si $\lim\limits_{\substack{x \to x_0 \\ x > x_0}} V(x)$ existe (et $\in \mathbb{R}$) (resp. $\lim\limits_{\substack{x \to x_0 \\ x < x_0}} V(x)$ existe et $\in \mathbb{R}$).
+$f$ est dérivable à droite (resp. à gauche) en $x_0 \in I$ si $\lim\limits&#95;{\substack{x \to x_0 \\ x > x_0}} V(x)$ existe (et $\in \mathbb{R}$) (resp. $\lim\limits&#95;{\substack{x \to x_0 \\ x < x_0}} V(x)$ existe et $\in \mathbb{R}$).
 
-On appelle dérivée à droite (resp. à gauche) cette limite et on la note $f'_d(x_0)$ (resp. $f'_g(x_0)$).
+On appelle dérivée à droite (resp. à gauche) cette limite et on la note $f'&#95;d(x_0)$ (resp. $f'&#95;g(x_0)$).
 
 </div>
 
@@ -61,17 +61,17 @@ si $f$ est dérivable à droite (resp. à gauche) alors elle est continue à dro
 
 $&#124;f(x) - f(x_0)&#124; = \frac{&#124;f(x) - f(x_0)&#124;}{x - x_0}(x - x_0)$, $x \neq x_0$.
 
-$\lim\limits_{\substack{x \to x_0 \\ x \neq x_0}} &#124;f(x) - f(x_0)&#124; = 0 = f'(x_0) \cdot 0$
+$\lim\limits&#95;{\substack{x \to x_0 \\ x \neq x_0}} &#124;f(x) - f(x_0)&#124; = 0 = f'(x_0) \cdot 0$
 
 </div>
 
-$\lim\limits_{\substack{x \to x_0 \\ x \neq x_0}} &#124;f(x) - f(x_0)&#124; = 0$, donc $f(x_0 - 0) = f(x_0 + 0) = f(x_0)$.
+$\lim\limits&#95;{\substack{x \to x_0 \\ x \neq x_0}} &#124;f(x) - f(x_0)&#124; = 0$, donc $f(x_0 - 0) = f(x_0 + 0) = f(x_0)$.
 
 <div class="bloc propriete" markdown="1">
 
 <span class="bloc-titre">Propriété 2</span>
 
-$f$ est dérivable en $x_0$ si et seulement si $f$ est dérivable à droite et à gauche et $f'_d(x_0) = f'_g(x_0)$. Et on a alors $f'(x_0) = f'_d(x_0) = f'_g(x_0)$, car $g$ admet une limite en $x_0$ ssi $g$ admet une limite à droite et à gauche et $g(x_0 - 0) = g(x_0 + 0)$.
+$f$ est dérivable en $x_0$ si et seulement si $f$ est dérivable à droite et à gauche et $f'&#95;d(x_0) = f'&#95;g(x_0)$. Et on a alors $f'(x_0) = f'&#95;d(x_0) = f'&#95;g(x_0)$, car $g$ admet une limite en $x_0$ ssi $g$ admet une limite à droite et à gauche et $g(x_0 - 0) = g(x_0 + 0)$.
 
 On applique à $g(x) = V(x)$, $x \neq x_0$.
 
@@ -101,7 +101,7 @@ $\sqrt{x}$ n'est pas dérivable en $0$.
 
 - $&#124;x&#124;$ : $V(x) = -1$ si $x < 0$ ; $V(x) = 1$ si $x > 0$.
 
-$f'_d(0) = 1$, $f'_g(0) = -1$. donc $&#124;x&#124;$ n'est pas dérivable en $0$.
+$f'&#95;d(0) = 1$, $f'&#95;g(0) = -1$. donc $&#124;x&#124;$ n'est pas dérivable en $0$.
 
 </div>
 
@@ -259,7 +259,7 @@ $$
 
 <span class="bloc-titre">Remarque</span>
 
-$(f_1 f_2 \cdots f_n)' = \sum\limits_{i=1}^{n} f_1 \cdots f_{i-1} f_i' f_{i+1} \cdots f_n$
+$(f_1 f_2 \cdots f_n)' = \sum\limits&#95;{i=1}^{n} f_1 \cdots f&#95;{i-1} f_i' f&#95;{i+1} \cdots f_n$
 
 </div>
 
@@ -712,7 +712,7 @@ si $m = M$, $f$ est constante et n'importe quel point convient.
 
 si $m \neq M$ : $&#92;&#123;f(a), f(b)&#92;&#125; \neq &#92;&#123;m, M&#92;&#125;$.
 
-supposons par ex : $f(a) \neq M$. $M = f(x_0) = \max\limits_{x \in [a, b]} f(x)$.
+supposons par ex : $f(a) \neq M$. $M = f(x_0) = \max\limits&#95;{x \in [a, b]} f(x)$.
 
 $f$ admet un maximum (local) en $x_0$ ;
 
@@ -849,7 +849,7 @@ $$
 
 </div>
 
-App : $U_{n+1} = \frac{1}{2}\left(U_n + \frac{a}{U_n}\right)$, $a > 0$
+App : $U&#95;{n+1} = \frac{1}{2}\left(U_n + \frac{a}{U_n}\right)$, $a > 0$
 
 $f(x) = \frac{1}{2}\left(x + \frac{a}{x}\right)$
 
@@ -920,7 +920,7 @@ $$
 V(x) \underset{x \to x_0^+}{\longrightarrow} \ell
 $$
 
-donc $f$ est dérivable à droite et $f'_d(x_0) = \ell$ ;
+donc $f$ est dérivable à droite et $f'&#95;d(x_0) = \ell$ ;
 
 et chose à gauche ;
 
@@ -1467,9 +1467,7 @@ a) Justifier l'existence de $M_1 = \sup&#95;{x \in [a, b]} &#124;f'(x)&#124;$ et
 
 b) Montrer que pour $x$ fixé dans $]a, b[$, il existe $d \in ]a, b[$ tel que :
 
-$$
-f(x) = f(a) + \frac{f(b) - f(a)}{b - a}(x - a) + \frac{(x-a)(x-b)}{2} f''(d)
-$$
+$f(x) = f(a) + \frac{f(b) - f(a)}{b - a}(x - a) + \frac{(x-a)(x-b)}{2} f''(d)$
 
 c) Que représente la quantité $Q(x) = f(x) - f(a) - \frac{f(b)-f(a)}{b-a}(x-a)$ ?
 

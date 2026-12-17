@@ -61,7 +61,9 @@ $I = [0, 1[$ : $\sup I = 1$.
 
 Soit $A$ une partie de $\mathbb{R}$ non vide et majorée, et soit $M$ un majorant de $A$. Alors
 
-$$M = \sup A \iff \Big(\forall \varepsilon > 0,\ \exists a \in A,\quad M - \varepsilon < a \leq M\Big)$$
+$$
+M = \sup A \iff \Big(\forall \varepsilon > 0,\ \exists a \in A,\quad M - \varepsilon < a \leq M\Big)
+$$
 
 </div>
 
@@ -95,7 +97,9 @@ Soit $A$ non vide, minorée par $m$. Posons $(-A) = &#92;&#123;-a \mid a \in A&#
 
 $A$ non vide et minorée, avec $m = \inf A$, si et seulement si
 
-$$\forall \varepsilon > 0,\ \exists a \in A,\quad m \leq a \leq m + \varepsilon$$
+$$
+\forall \varepsilon > 0,\ \exists a \in A,\quad m \leq a \leq m + \varepsilon
+$$
 
 </div>
 
@@ -103,7 +107,9 @@ $$\forall \varepsilon > 0,\ \exists a \in A,\quad m \leq a \leq m + \varepsilon$
 
 <span class="bloc-titre">Propriété 4 ($\mathbb{R}$ est archimédien)</span>
 
-$$\forall (a, b) \in \mathbb{R}_+^* \times \mathbb{R},\quad \exists n \in \mathbb{N},\quad n a > b$$
+$$
+\forall (a, b) \in \mathbb{R}_+^* \times \mathbb{R},\quad \exists n \in \mathbb{N},\quad n a > b
+$$
 
 </div>
 
@@ -133,7 +139,9 @@ Posons $A = &#92;&#123;n \in \mathbb{N} \mid n \leq x&#92;&#125;$. Comme $\mathb
 
 ### 2) Rationnels et irrationnels
 
-$$\mathbb{R} \setminus \mathbb{Q} \neq \varnothing \quad \text{car} \quad \sqrt{2} \in \mathbb{R} \setminus \mathbb{Q}$$
+$$
+\mathbb{R} \setminus \mathbb{Q} \neq \varnothing \quad \text{car} \quad \sqrt{2} \in \mathbb{R} \setminus \mathbb{Q}
+$$
 
 <div class="bloc propriete" markdown="1">
 
@@ -165,7 +173,9 @@ Entre deux rationnels, il existe un irrationnel.
 
 Soient $x < x'$ deux rationnels. Soit $I > 0$ un irrationnel (par exemple $\sqrt{2}$) et posons $y = \dfrac{x' - x}{I} > 0$ : il existe un rationnel $r$ dans $]0, y[$ (propriété 1). Posons $\alpha = x + r I$ : alors $x < \alpha$ et
 
-$$\alpha < x + y I = x + \frac{x'-x}{I}\, I = x'$$
+$$
+\alpha < x + y I = x + \frac{x'-x}{I}\, I = x'
+$$
 
 De plus $\alpha$ est irrationnel : sinon $r \neq 0$ et $I = \dfrac{\alpha - x}{r} \in \mathbb{Q}$, contradiction.
 
@@ -181,7 +191,9 @@ De plus $\alpha$ est irrationnel : sinon $r \neq 0$ et $I = \dfrac{\alpha - x}{r
 
 Une **suite réelle** est une application de $\mathbb{N}$ dans $\mathbb{R}$ :
 
-$$n \longmapsto u_n$$
+$$
+n \longmapsto u_n
+$$
 
 L'application se note $(u_n)$ ou $(u_n)&#95;{n \in \mathbb{N}}$ (c'est la suite). L'ensemble des suites réelles est noté $\mathbb{R}^{\mathbb{N}}$.
 
@@ -189,7 +201,9 @@ L'application se note $(u_n)$ ou $(u_n)&#95;{n \in \mathbb{N}}$ (c'est la suite)
 
 On définit les lois usuelles :
 
-$$(u_n) + (v_n) = (u_n + v_n), \qquad (u_n)(v_n) = (u_n v_n), \qquad \lambda \in \mathbb{R},\ \lambda (u_n) = (\lambda u_n)$$
+$$
+(u_n) + (v_n) = (u_n + v_n), \qquad (u_n)(v_n) = (u_n v_n), \qquad \lambda \in \mathbb{R},\ \lambda (u_n) = (\lambda u_n)
+$$
 
 ### 2) Suites majorées, minorées, bornées
 
@@ -305,7 +319,9 @@ $u_n \to l$, donc $\forall \varepsilon > 0$, pour $\varepsilon = 1$ : $\exists N
 
 Si $u_n \to l$ et $v_n \to l'$, alors
 
-$$u_n + v_n \to l + l', \qquad u_n v_n \to l l', \qquad \lambda u_n \to \lambda l \quad (\lambda \in \mathbb{R})$$
+$$
+u_n + v_n \to l + l', \qquad u_n v_n \to l l', \qquad \lambda u_n \to \lambda l \quad (\lambda \in \mathbb{R})
+$$
 
 - si $u_n \to 0$ et $(v_n)$ est bornée, alors $u_n v_n \to 0$ ;
 - si $u_n \to l$ et $l \neq 0$, le terme général de la suite est non nul à partir d'un certain rang $n_0$, la suite $\left(\dfrac{1}{u_n}\right)$ est définie pour $n \geq n_0$ et tend vers $\dfrac{1}{l}$.
@@ -371,7 +387,9 @@ Pour $n \geq 1$ : $u_n = \dfrac{1}{n}$ et $v_n = -\dfrac{1}{n}$ ; on a $u_n > v_
 
 $\forall \varepsilon > 0,\ \exists N_1 \in \mathbb{N},\ \forall n \geq N_1,\ &#124;u_n - l&#124; \leq \varepsilon$ et $\exists N_2 \in \mathbb{N},\ \forall n \geq N_2,\ &#124;v_n - l'&#124; \leq \varepsilon$. Soit $\varepsilon > 0$, et $N = \max(N_1, N_2)$. Pour $n \geq N$ : $-\varepsilon \leq u_n - l \leq \varepsilon$ et $-\varepsilon \leq v_n - l' \leq \varepsilon$. Comme $u_n \leq v_n$ :
 
-$$l' - l = (l' - v_n) + (v_n - u_n) + (u_n - l) \geq -2\varepsilon$$
+$$
+l' - l = (l' - v_n) + (v_n - u_n) + (u_n - l) \geq -2\varepsilon
+$$
 
 Or $l' - l > 0$ pour $\varepsilon = \dfrac{&#124;l'-l&#124;}{4}$ serait absurde. Donc $l' - l \leq 0$, i.e. $l \leq l'$.
 
@@ -398,7 +416,9 @@ Si $a_n \leq u_n \leq b_n$, et si $a_n \to l$ et $b_n \to l$, alors $u_n \to l$.
 
 Soit $\varepsilon > 0$ : $\exists N_1 \in \mathbb{N},\ \forall n \geq N_1,\ -\varepsilon \leq a_n - l \leq \varepsilon$ et $\exists N_2 \in \mathbb{N},\ \forall n \geq N_2,\ -\varepsilon \leq b_n - l \leq \varepsilon$. Alors
 
-$$-\varepsilon \leq a_n - l \leq u_n - l \leq b_n - l \leq \varepsilon$$
+$$
+-\varepsilon \leq a_n - l \leq u_n - l \leq b_n - l \leq \varepsilon
+$$
 
 donc $\forall \varepsilon > 0,\ \exists N = \max(N_1, N_2),\ \forall n \geq N,\ &#124;u_n - l&#124; \leq \varepsilon$.
 
@@ -412,11 +432,15 @@ donc $\forall \varepsilon > 0,\ \exists N = \max(N_1, N_2),\ \forall n \geq N,\ 
 
 - On dit que $(u_n)$ **tend vers $+\infty$** si
 
-$$\forall A \in \mathbb{R},\ \exists N \in \mathbb{N},\ \forall n \geq N,\quad u_n \geq A$$
+$$
+\forall A \in \mathbb{R},\ \exists N \in \mathbb{N},\ \forall n \geq N,\quad u_n \geq A
+$$
 
 - On dit que $(u_n)$ **tend vers $-\infty$** si
 
-$$\forall A \in \mathbb{R},\ \exists N \in \mathbb{N},\ \forall n \geq N,\quad u_n \leq A$$
+$$
+\forall A \in \mathbb{R},\ \exists N \in \mathbb{N},\ \forall n \geq N,\quad u_n \leq A
+$$
 
 </div>
 
@@ -460,7 +484,9 @@ $u_n = \dfrac{(-1)^n}{n}$ : $\dfrac{1}{u_n} = (-1)^n n$ ne tend pas vers $+\inft
 
 <span class="bloc-titre">Formes indéterminées</span>
 
-$$\text{« }+\infty + (-\infty)\text{ »}, \quad \text{« }0 \times +\infty\text{ »}, \quad \text{« }\frac{+\infty}{+\infty}\text{ »}, \quad \text{« }\frac{0}{0}\text{ »}$$
+$$
+\text{« }+\infty + (-\infty)\text{ »}, \quad \text{« }0 \times +\infty\text{ »}, \quad \text{« }\frac{+\infty}{+\infty}\text{ »}, \quad \text{« }\frac{0}{0}\text{ »}
+$$
 
 </div>
 
@@ -509,7 +535,9 @@ Sinon, $\lim u_n = +\infty$ (resp. $-\infty$).
 
 Posons $X = &#92;&#123;u_n \mid n \in \mathbb{N}&#92;&#125;$, et supposons $X$ majoré, non vide : il admet une borne sup $l$. Soit $\varepsilon > 0$ : il existe $n_0 \in \mathbb{N}$ tel que $l - \varepsilon \leq u&#95;{n_0} \leq l$, donc $0 \leq l - u&#95;{n_0} \leq \varepsilon$. Or $(u_n)$ est croissante, donc $u_n \geq u&#95;{n_0}$ pour $n \geq n_0$, d'où
 
-$$\forall n \geq n_0,\quad 0 \leq l - u_n \leq \varepsilon$$
+$$
+\forall n \geq n_0,\quad 0 \leq l - u_n \leq \varepsilon
+$$
 
 Si $X$ n'est pas majoré, on dit que $(u_n)$ tend vers $+\infty$ : $\forall A \in \mathbb{R},\ \exists n_0 \in \mathbb{N},\ u&#95;{n_0} > A$. Or $(u_n)$ est croissante, donc $\forall A \in \mathbb{R},\ \exists n_0 \in \mathbb{N},\ \forall n \geq n_0,\ u_n > A$.
 
@@ -538,7 +566,9 @@ Deux suites adjacentes convergent et ont la même limite.
 
 Soit $c_n = b_n - a_n$, avec $(a_n)$ croissante et $(b_n)$ décroissante. Alors
 
-$$c_{n+1} - c_n = (b_{n+1} - b_n) - (a_{n+1} - a_n) \leq 0$$
+$$
+c_{n+1} - c_n = (b_{n+1} - b_n) - (a_{n+1} - a_n) \leq 0
+$$
 
 donc $(c_n)$ est décroissante. Or $c_n \to 0$. Soit $N$ tel que $\forall n \geq N,\ c_n \geq c_N$ ; par passage à la limite, $c_n \geq 0$. Finalement $\forall n \in \mathbb{N},\ c_n \geq 0$, c'est-à-dire $\forall n \in \mathbb{N},\ b_n \geq a_n$.
 
@@ -550,7 +580,9 @@ Pour tout $n \in \mathbb{N}$ : $b_n \geq a_n \geq a_0$, donc $a_0$ minore $(b_n)
 
 <span class="bloc-titre">Remarque</span>
 
-$$\forall n \in \mathbb{N},\quad a_n \leq l \leq b_n \qquad (a_1 < a_2 < \dots < a_n \leq l \leq b_n < \dots < b_2 < b_1)$$
+$$
+\forall n \in \mathbb{N},\quad a_n \leq l \leq b_n \qquad (a_1 < a_2 < \dots < a_n \leq l \leq b_n < \dots < b_2 < b_1)
+$$
 
 </div>
 
@@ -562,7 +594,9 @@ $$\forall n \in \mathbb{N},\quad a_n \leq l \leq b_n \qquad (a_1 < a_2 < \dots <
 
 Soit une suite de segments de $\mathbb{R}$, $F_n = [a_n, b_n]$, emboîtés, c'est-à-dire $F&#95;{n+1} \subset F_n$, de diamètre tendant vers $0$ (c'est-à-dire $b_n - a_n \to 0$). Alors
 
-$$\bigcap_{n \in \mathbb{N}} F_n \text{ est un singleton}$$
+$$
+\bigcap_{n \in \mathbb{N}} F_n \text{ est un singleton}
+$$
 
 </div>
 
@@ -579,7 +613,9 @@ Soit $x \in \bigcap&#95;{n \in \mathbb{N}} F_n$ : $\forall n \in \mathbb{N},\ a_
 
 <span class="bloc-titre">Exemple</span>
 
-$$S_n = 1 + \frac{1}{2!} + \frac{1}{3!} + \dots + \frac{1}{n!}, \qquad T_n = S_n + \frac{1}{n \cdot n!}$$
+$$
+S_n = 1 + \frac{1}{2!} + \frac{1}{3!} + \dots + \frac{1}{n!}, \qquad T_n = S_n + \frac{1}{n \cdot n!}
+$$
 
 Les suites $(S_n)$ et $(T_n)$ sont adjacentes.
 
@@ -744,7 +780,9 @@ Si $(u_n)$ admet une limite $l$, alors $u&#95;{n+1} = u_n \times a$ donne à la 
 
 Si $a \neq 1$, posons $v_n = u_n - l$. Alors
 
-$$v_{n+1} = u_{n+1} - l = a u_n + b - (a l + b) = a v_n$$
+$$
+v_{n+1} = u_{n+1} - l = a u_n + b - (a l + b) = a v_n
+$$
 
 - si $&#124;a&#124; < 1$ : $v_n \to 0$, donc $u_n \to l$ ;
 - si $&#124;a&#124; > 1$ : $v_n$ diverge, donc $(u_n)$ aussi.
@@ -856,7 +894,9 @@ De toute suite complexe bornée, on peut extraire une sous-suite convergente.
 
 Soit $z_n = x_n + i y_n$. Alors $&#124;x_n&#124; \leq &#124;z_n&#124; \leq M$ et $&#124;y_n&#124; \leq &#124;z_n&#124; \leq M$ : il existe une sous-suite $x&#95;{\varphi(n)}$ convergente vers $a \in \mathbb{R}$, donc $x&#95;{\varphi(n)} \to a$. La suite $y&#95;{\varphi(n)}$ est bornée : d'après Bolzano-Weierstrass (réel), il existe une application $\psi : \mathbb{N} \to \mathbb{N}$ strictement croissante telle que $y&#95;{\varphi \circ \psi(n)} \to b$. Comme $x&#95;{\varphi \circ \psi(n)}$ est une sous-suite de $x&#95;{\varphi(n)}$, on a $x&#95;{\varphi \circ \psi(n)} \to a$. Finalement
 
-$$z_{(\varphi \circ \psi)(n)} \to a + i b$$
+$$
+z_{(\varphi \circ \psi)(n)} \to a + i b
+$$
 
 </div>
 
@@ -870,11 +910,15 @@ $$z_{(\varphi \circ \psi)(n)} \to a + i b$$
 
 Soit $(u_n)$ une suite réelle ou complexe. On appelle **série de terme général** $u_n$ la suite $(U_n)$ définie par
 
-$$U_n = u_0 + u_1 + \dots + u_n = \sum_{k=0}^{n} u_k$$
+$$
+U_n = u_0 + u_1 + \dots + u_n = \sum_{k=0}^{n} u_k
+$$
 
 On dira que la **série converge** si la suite $(U_n)$ converge, et on appellera **somme de la série** sa limite, notée
 
-$$\sum_{k=0}^{+\infty} u_k = l$$
+$$
+\sum_{k=0}^{+\infty} u_k = l
+$$
 
 </div>
 
@@ -884,7 +928,9 @@ $$\sum_{k=0}^{+\infty} u_k = l$$
 
 Soit $a \in \mathbb{R}$, la série de terme général $a^n$. Alors
 
-$$S_n = \sum_{k=0}^{n} a^k = \frac{1 - a^{n+1}}{1-a} \quad \text{si } a \neq 1, \qquad S_n = n+1 \quad \text{si } a = 1$$
+$$
+S_n = \sum_{k=0}^{n} a^k = \frac{1 - a^{n+1}}{1-a} \quad \text{si } a \neq 1, \qquad S_n = n+1 \quad \text{si } a = 1
+$$
 
 - si $&#124;a&#124; < 1$ : la suite converge et sa somme est $\displaystyle\sum&#95;{k=0}^{+\infty} a^k = \frac{1}{1-a}$ ;
 - si $&#124;a&#124; \geq 1$ : la série diverge.
@@ -924,13 +970,17 @@ $U_n - U&#95;{n-1} = u_n$ ; or si $U_n \to l$, alors $U&#95;{n+1} \to l$ et $U&#
 
 Exemple ($U_n = \sum&#95;{k=0}^{n} \frac{1}{k}$) :
 
-$$U_{2n} - U_n = \sum_{k=n+1}^{2n} \frac{1}{k} \geq \sum_{k=n+1}^{2n} \frac{1}{2n} = \frac{1}{2}$$
+$$
+U_{2n} - U_n = \sum_{k=n+1}^{2n} \frac{1}{k} \geq \sum_{k=n+1}^{2n} \frac{1}{2n} = \frac{1}{2}
+$$
 
 $(U_n)$ est croissante ; si elle était majorée, elle convergerait vers $L$, et $U&#95;{2n} \to L$ et $U_n \to L$ entraîneraient $U&#95;{2n} - U_n \to 0$, absurde. Donc $U_n \to +\infty$.
 
 Plus généralement, pour $a \leq 1$ et $k \geq 1$ : $k^a \leq k$ donc $\dfrac{1}{k^a} \geq \dfrac{1}{k}$, d'où
 
-$$\sum_{k=1}^{n} \frac{1}{k^a} \geq \sum_{k=1}^{n} \frac{1}{k} \to +\infty$$
+$$
+\sum_{k=1}^{n} \frac{1}{k^a} \geq \sum_{k=1}^{n} \frac{1}{k} \to +\infty
+$$
 
 </div>
 
@@ -940,11 +990,15 @@ $$\sum_{k=1}^{n} \frac{1}{k^a} \geq \sum_{k=1}^{n} \frac{1}{k} \to +\infty$$
 
 La série $\displaystyle\sum&#95;{n \geq 1} \frac{1}{n^2}$ converge (vers $\dfrac{\pi^2}{6}$). En effet, pour $k \geq 2$ :
 
-$$\frac{1}{k^2} \leq \frac{1}{k(k-1)} = \frac{1}{k-1} - \frac{1}{k}$$
+$$
+\frac{1}{k^2} \leq \frac{1}{k(k-1)} = \frac{1}{k-1} - \frac{1}{k}
+$$
 
 (d'où $\frac{1}{(k-1)^2} \leq \frac{1}{k-2} - \frac{1}{k-1}$, ..., $\frac{1}{2^2} \leq 1 - \frac{1}{2}$), donc par télescopage
 
-$$\sum_{k=2}^{n} \frac{1}{k^2} \leq 1 - \frac{1}{n} \leq 1$$
+$$
+\sum_{k=2}^{n} \frac{1}{k^2} \leq 1 - \frac{1}{n} \leq 1
+$$
 
 $S_n = \sum&#95;{k=1}^{n} \frac{1}{k^2}$ est majorée par $2$ et croissante, donc convergente.
 
@@ -958,7 +1012,9 @@ $S_n = \sum&#95;{k=1}^{n} \frac{1}{k^2}$ est majorée par $2$ et croissante, don
 
 Soit $x \in \mathbb{R}$ et
 
-$$x_n = \frac{E(10^n x)}{10^n}, \qquad y_n = x_n + \frac{1}{10^n}$$
+$$
+x_n = \frac{E(10^n x)}{10^n}, \qquad y_n = x_n + \frac{1}{10^n}
+$$
 
 Alors $x_n$ et $y_n$ sont adjacentes et convergent vers $x$.
 
@@ -967,17 +1023,27 @@ Alors $x_n$ et $y_n$ sont adjacentes et convergent vers $x$.
 <div class="bloc demo" markdown="1">
 <span class="bloc-titre">Démonstration</span>
 
-$$E(10^n x) \leq 10^n x < E(10^n x) + 1$$
-$$10\, E(10^n x) \leq 10^{n+1} x < 10\, E(10^n x) + 10$$
-$$E(10^{n+1} x) \leq 10^{n+1} x < E(10^{n+1} x) + 1$$
+$$
+E(10^n x) \leq 10^n x < E(10^n x) + 1
+$$
+$$
+10\, E(10^n x) \leq 10^{n+1} x < 10\, E(10^n x) + 10
+$$
+$$
+E(10^{n+1} x) \leq 10^{n+1} x < E(10^{n+1} x) + 1
+$$
 
 d'où
 
-$$10\, E(10^n x) \leq E(10^{n+1} x) \leq 10^{n+1} x < E(10^{n+1} x) + 1 \leq 10\, E(10^n x) + 10$$
+$$
+10\, E(10^n x) \leq E(10^{n+1} x) \leq 10^{n+1} x < E(10^{n+1} x) + 1 \leq 10\, E(10^n x) + 10
+$$
 
 et donc
 
-$$\frac{E(10^n x)}{10^n} \leq \frac{E(10^{n+1} x)}{10^{n+1}} \leq x < \frac{E(10^{n+1} x)}{10^{n+1}} + \frac{1}{10^{n+1}} < \frac{E(10^n x)}{10^n} + \frac{1}{10^n}$$
+$$
+\frac{E(10^n x)}{10^n} \leq \frac{E(10^{n+1} x)}{10^{n+1}} \leq x < \frac{E(10^{n+1} x)}{10^{n+1}} + \frac{1}{10^{n+1}} < \frac{E(10^n x)}{10^n} + \frac{1}{10^n}
+$$
 
 c'est-à-dire $x_n \leq x&#95;{n+1} \leq x < y&#95;{n+1} < y_n$. Donc $(x_n)$ est croissante, $(y_n)$ est décroissante, et $y_n - x_n = \dfrac{1}{10^n} \to 0$ quand $n \to +\infty$ : $x_n$ et $y_n$ sont adjacentes. Comme $x_n \leq x \leq y_n$, on a $x_n \to x$ et $y_n \to x$.
 
@@ -1004,28 +1070,40 @@ $a&#95;{n+1} = E(10^{n+1} x) - 10&#92;&#44; E(10^n x)$. Alors :
 
 - Si $a_0 = 0$ et $a_n = 9$ pour $n \geq 1$ :
 
-$$0{,}999\ldots 99 = \sum_{n \geq 1} \frac{9}{10^n} = 9\left(\frac{1}{1 - \frac{1}{10}} - 1\right) = 9\left(\frac{10}{9} - \frac{9}{9}\right) = 1$$
+$$
+0{,}999\ldots 99 = \sum_{n \geq 1} \frac{9}{10^n} = 9\left(\frac{1}{1 - \frac{1}{10}} - 1\right) = 9\left(\frac{10}{9} - \frac{9}{9}\right) = 1
+$$
 
 - D'après 1), $0 \leq a_n < 10$, donc $0 \leq a_n \leq 9$.
 - En posant $x_n = \dfrac{E(10^n x)}{10^n}$, on a, pour $n \geq 0$ :
 
-$$x_{n+1} - x_n = \frac{E(10^{n+1} x)}{10^{n+1}} - \frac{E(10^n x)}{10^n} = \frac{a_{n+1}}{10^{n+1}}$$
+$$
+x_{n+1} - x_n = \frac{E(10^{n+1} x)}{10^{n+1}} - \frac{E(10^n x)}{10^n} = \frac{a_{n+1}}{10^{n+1}}
+$$
 
 - $x_0 = E(x) = a_0$, et par télescopage :
 
-$$\sum_{k=0}^{n+1} (x_{k+1} - x_k) = x_{n+1} - x_0 = \sum_{k=0}^{n} \frac{a_{k+1}}{10^{k+1}} = \sum_{k=1}^{n+1} \frac{a_k}{10^k}$$
+$$
+\sum_{k=0}^{n+1} (x_{k+1} - x_k) = x_{n+1} - x_0 = \sum_{k=0}^{n} \frac{a_{k+1}}{10^{k+1}} = \sum_{k=1}^{n+1} \frac{a_k}{10^k}
+$$
 
 donc
 
-$$x_{n+1} = \sum_{k=0}^{n+1} \frac{a_k}{10^k}$$
+$$
+x_{n+1} = \sum_{k=0}^{n+1} \frac{a_k}{10^k}
+$$
 
 - Comme $x&#95;{n+1} \to x$, la série $\sum&#95;{k \geq 0} \frac{a_k}{10^k}$ converge et sa somme est $x$ :
 
-$$x = \sum_{k \geq 0} \frac{a_k}{10^k}$$
+$$
+x = \sum_{k \geq 0} \frac{a_k}{10^k}
+$$
 
 - Supposons que $a_n = 9$ pour tout $n \geq n_0$. Alors
 
-$$\sum_{k=n_0+1}^{n} \frac{1}{10^k} = \frac{1}{10^{n_0+1}}\left(1 + \cdots + \frac{1}{10^{n-n_0-1}}\right) = \frac{1}{10^{n_0+1}} \cdot \frac{1 - \left(\frac{1}{10}\right)^{n-n_0}}{1 - \frac{1}{10}} = \frac{1}{9 \cdot 10^{n_0}}\left(1 - \left(\frac{1}{10}\right)^{n-n_0}\right)$$
+$$
+\sum_{k=n_0+1}^{n} \frac{1}{10^k} = \frac{1}{10^{n_0+1}}\left(1 + \cdots + \frac{1}{10^{n-n_0-1}}\right) = \frac{1}{10^{n_0+1}} \cdot \frac{1 - \left(\frac{1}{10}\right)^{n-n_0}}{1 - \frac{1}{10}} = \frac{1}{9 \cdot 10^{n_0}}\left(1 - \left(\frac{1}{10}\right)^{n-n_0}\right)
+$$
 
 d'où $x = \sum&#95;{k=0}^{n_0} \frac{a_k}{10^k} + \frac{1}{10^{n_0}}$. En posant
 $y_n = \sum&#95;{k=0}^{n} \frac{a_k}{10^k} + \frac{1}{10^n}$, on a $y_n \to x$ et
@@ -1040,7 +1118,9 @@ $y_n = x$ pour $n \geq n_0$ : d'après 1), impossible.
 Soit $\Sigma$ l'ensemble des suites $(a_n)$ de chiffres vérifiant que les $a_n$
 ne sont pas tous égaux à $9$ à partir d'un certain rang. L'application
 
-$$\varphi : \mathbb{R} \to \Sigma, \qquad x \mapsto (a_n) \text{ définie par } a_0 = E(x),\ a_{n+1} = E(10^{n+1} x) - 10\, E(10^n x)$$
+$$
+\varphi : \mathbb{R} \to \Sigma, \qquad x \mapsto (a_n) \text{ définie par } a_0 = E(x),\ a_{n+1} = E(10^{n+1} x) - 10\, E(10^n x)
+$$
 
 est une **bijection**.
 
@@ -1061,7 +1141,7 @@ est une **bijection**.
 </ol>
 </li>
 <li>Montrer que :
-<span class="trnote" data-type="corrigé" data-page="029" data-note="Feuille n°5, ex. 2 : le scan 029 (confirmé par la correction manuscrite du scan 033) donne sup_{1≤i≤n}|a_i| comme premier facteur, et non Σ|a_i|">$$\left| \sum_{i=1}^{n} a_i b_i \right| \leq \left( \sup_{1 \leq i \leq n} |a_i| \right)\!\left( \sum_{i=1}^{n} |b_i| \right) \leq n \left( \sup_{1 \leq i \leq n} |a_i| \right)\!\left( \sup_{1 \leq i \leq n} |b_i| \right)$$</span>
+<span class="trnote" data-type="corrigé" data-page="029" data-note="Feuille n°5, ex. 2 : le scan 029 (confirmé par la correction manuscrite du scan 033) donne sup_{1≤i≤n}|a_i| comme premier facteur, et non Σ|a_i|">$\left&#124; \sum&#95;{i=1}^{n} a_i b_i \right&#124; \leq \left( \sup&#95;{1 \leq i \leq n} &#124;a_i&#124; \right)&#92;&#33;\left( \sum&#95;{i=1}^{n} &#124;b_i&#124; \right) \leq n \left( \sup&#95;{1 \leq i \leq n} &#124;a_i&#124; \right)&#92;&#33;\left( \sup&#95;{1 \leq i \leq n} &#124;b_i&#124; \right)$</span>
 et que $&#124;\sup_I f - \sup_I g&#124; \leq \sup_I &#124;f - g&#124;$ si $f$ et $g$ sont bornées sur $I$.</li>
 <li>Déterminer $\inf(A)$ et $\sup(A)$ pour les parties $A$ suivantes :
 <ol>
@@ -1071,7 +1151,7 @@ et que $&#124;\sup_I f - \sup_I g&#124; \leq \sup_I &#124;f - g&#124;$ si $f$ et
 </li>
 <li>Soit $x, y$ réels. Exprimer $E(x+y)$, $E(x-y)$, $E&#92;&#33;\left(\dfrac{E(nx)}{n}\right)$ en fonction de $E(x)$ et $E(y)$.</li>
 <li>Soit $x$ réel. Montrer l'égalité :
-$$E(x) + E\!\left(x + \frac{1}{n}\right) + E\!\left(x + \frac{2}{n}\right) + \dots + E\!\left(x + \frac{n-1}{n}\right) = E(nx)$$</li>
+$E(x) + E&#92;&#33;\left(x + \frac{1}{n}\right) + E&#92;&#33;\left(x + \frac{2}{n}\right) + \dots + E&#92;&#33;\left(x + \frac{n-1}{n}\right) = E(nx)$</li>
 <li>Soit $a, b, c, d$ rationnels et tels que $b \geq 0$, $d \geq 0$ et $b$ n'admette pas de racine dans $\mathbb{Q}$. Prouver que :
 <ol>
 <li>$a + \sqrt{b} = c + \sqrt{d} \Rightarrow (a = c \text{ et } b = d)$ ;</li>
@@ -1081,7 +1161,7 @@ $$E(x) + E\!\left(x + \frac{1}{n}\right) + E\!\left(x + \frac{2}{n}\right) + \do
 <li>Démontrer que $\sqrt[3]{20 + 14\sqrt{2}} + \sqrt[3]{20 - 14\sqrt{2}}$ est rationnel.</li>
 <li>Calculer $S = \sqrt{2}&#92;&#44;\sqrt[4]{7 + 4\sqrt{3}} + \sqrt{2}&#92;&#44;\sqrt[4]{7 - 4\sqrt{3}}$.</li>
 <li>Soit $n \in \mathbb{N}^&#42;$ et $x_i \in [-1, 1]$ ($1 \leq i \leq n$) tels que $x_1 + x_2 + \dots + x_n = 0$. Montrer que
-$$\left| x_1 + 2x_2 + \dots + n x_n \right| \leq E\!\left(\frac{n^2}{4}\right)$$</li>
+$\left&#124; x_1 + 2x_2 + \dots + n x_n \right&#124; \leq E&#92;&#33;\left(\frac{n^2}{4}\right)$</li>
 </ol>
 
 </div>
@@ -1105,12 +1185,12 @@ $$\left| x_1 + 2x_2 + \dots + n x_n \right| \leq E\!\left(\frac{n^2}{4}\right)$$
 </ol>
 </li>
 <li>Soit $0 \leq a \leq b$, et $(a_n)$ et $(b_n)$ définies par :
-$$a_0 = a, \quad b_0 = b, \quad a_{n+1} = \sqrt{a_n b_n}, \quad b_{n+1} = \frac{1}{2}(a_n + b_n)$$
+$a_0 = a, \quad b_0 = b, \quad a&#95;{n+1} = \sqrt{a_n b_n}, \quad b&#95;{n+1} = \frac{1}{2}(a_n + b_n)$
 Montrer que les deux suites convergent. Donner une majoration de $b&#95;{n+1} - a&#95;{n+1}$ en fonction de $b_n - a_n$. Pour $a = 2$, $b = 3$, trouver $n$ pour que $a_n$ soit une approximation de la limite de cette suite à $10^{-50}$ près.</li>
 <li>Soit $(u_n)$ une suite réelle ou complexe. On suppose que $(u&#95;{2n+1})$, $(u&#95;{2n})$, $(u&#95;{3n})$ sont convergentes. Démontrer que $(u_n)$ l'est aussi.</li>
 <li>Soit $f : \mathbb{N} \to \mathbb{N}$. On suppose que $f$ est injective ; montrer que $f(n) \xrightarrow[n \to +\infty]{} +\infty$.</li>
 <li>Soit $(u_n)$ une suite réelle ou complexe convergente vers $l$. On pose, pour $n \geq 1$ :
-$$v_n = \frac{u_1 + u_2 + \cdots + u_n}{n}$$
+$v_n = \frac{u_1 + u_2 + \cdots + u_n}{n}$
 <ol>
 <li>Prouver que $(v_n)$ converge vers $l$ (théorème de Cesàro) ;</li>
 <li>prouver que la réciproque est fausse ;</li>
@@ -1140,11 +1220,9 @@ $$v_n = \frac{u_1 + u_2 + \cdots + u_n}{n}$$
 </ol>
 </li>
 <li>Montrer que $(u_n)$ admet une valeur d'adhérence $a$ si et seulement si
-$$\forall \varepsilon > 0,\ \forall N \in \mathbb{N},\ \exists n \geq N,\quad |u_n - a| \leq \varepsilon$$</li>
+$\forall \varepsilon > 0,\ \forall N \in \mathbb{N},\ \exists n \geq N,\quad &#124;u_n - a&#124; \leq \varepsilon$</li>
 <li>Suites de Cauchy : on dit que $(u_n)$ est une suite de Cauchy si elle vérifie :
-$$
-\forall \varepsilon > 0,\ \exists N \in \mathbb{N},\ \forall p \geq N,\ \forall q \geq N,\quad |u_p - u_q| \leq \varepsilon
-$$
+$\forall \varepsilon > 0,\ \exists N \in \mathbb{N},\ \forall p \geq N,\ \forall q \geq N,\quad &#124;u_p - u_q&#124; \leq \varepsilon$
 <ol>
 <li>montrer que si $(u_n)$ est convergente, c'est une suite de Cauchy ;</li>
 <li>montrer qu'une suite de Cauchy est bornée ;</li>

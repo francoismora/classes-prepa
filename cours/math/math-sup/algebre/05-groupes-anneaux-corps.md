@@ -38,11 +38,15 @@ Si de plus $&#42;$ est commutative, on dit que $G$ est un **groupe commutatif** 
 - le groupe des isométries du plan ou de l'espace, pour la loi $\circ$ : $\circ$ est associative, $\mathrm{Id}$ est neutre, et si $f$ est une isométrie alors $f^{-1}$ est une isométrie, qui est le symétrique de $f$ ;
 - $\sigma(E) = &#92;&#123; f \mid f \text{ bijection de } E \text{ dans } E &#92;&#125;$, muni de $\circ$ (permutations si $E$ est fini) : son élément neutre est $\mathrm{Id}&#95;E$ ;
 
-$$(f \circ g) \circ h = f \circ (g \circ h), \qquad f^{-1} : E \to E \text{ donc } f^{-1} \in \sigma(E) \text{ et } f \circ f^{-1} = f^{-1} \circ f = \mathrm{Id}_E$$
+$$
+(f \circ g) \circ h = f \circ (g \circ h), \qquad f^{-1} : E \to E \text{ donc } f^{-1} \in \sigma(E) \text{ et } f \circ f^{-1} = f^{-1} \circ f = \mathrm{Id}_E
+$$
 
 Pour $\mathrm{card}&#92;&#44; E \geq 3$, $\sigma(E)$ n'est pas abélien : soient $a, b, c$ trois éléments distincts de $E$, et
 
-$$f : a \mapsto b,\ b \mapsto a,\ x \mapsto x \ (x \notin \{a, b\}), \qquad g : a \mapsto c,\ c \mapsto a,\ x \mapsto x \ (x \notin \{a, c\})$$
+$$
+f : a \mapsto b,\ b \mapsto a,\ x \mapsto x \ (x \notin \{a, b\}), \qquad g : a \mapsto c,\ c \mapsto a,\ x \mapsto x \ (x \notin \{a, c\})
+$$
 
 alors $(f \circ g)(a) = c \neq (g \circ f)(a) = b$ : $\circ$ n'est pas commutative ;
 
@@ -59,7 +63,9 @@ alors $(f \circ g)(a) = c \neq (g \circ f)(a) = b$ : $\circ$ n'est pas commutati
 - a) $(x &#42; y)^{-1} = y^{-1} &#42; x^{-1}$ (un groupe est un magma associatif unitaire) ;
 - b) convention $a^0 = 1$ ; pour $n \in \mathbb{N}^&#42;$ :
 
-$$a^n = \underbrace{a * a * \dots * a}_{n \text{ fois}}$$
+$$
+a^n = \underbrace{a * a * \dots * a}_{n \text{ fois}}
+$$
 
 et pour $n \in \mathbb{Z} \setminus \mathbb{N}$ : $a^n = (a^{-n})^{-1}$.
 
@@ -69,7 +75,9 @@ et pour $n \in \mathbb{Z} \setminus \mathbb{N}$ : $a^n = (a^{-n})^{-1}$.
 
 <span class="bloc-titre">Propriété</span>
 
-$$\forall n \in \mathbb{Z}, \qquad a^n = (a^{-n})^{-1} = (a^{-1})^{-n}$$
+$$
+\forall n \in \mathbb{Z}, \qquad a^n = (a^{-n})^{-1} = (a^{-1})^{-n}
+$$
 
 </div>
 
@@ -157,7 +165,9 @@ $\circ$ est une loi interne sur $G$ ; $\mathrm{Id}$ est neutre ; $\circ$ est ass
 
 Si $G_1, \dots, G_n$ sont des groupes munis de $&#42;$, alors $G = G_1 \times G_2 \times \dots \times G_n$ est un groupe pour la loi $&#42;$ définie par : si $X = (x_1, \dots, x_n)$ et $Y = (y_1, \dots, y_n)$,
 
-$$X * Y = (x_1 * y_1,\ x_2 * y_2,\ \dots,\ x_n * y_n)$$
+$$
+X * Y = (x_1 * y_1,\ x_2 * y_2,\ \dots,\ x_n * y_n)
+$$
 
 De plus, $G$ est abélien si tous les $G_i$ sont abéliens.
 
@@ -194,13 +204,17 @@ $H$ est un sous-groupe de $(G, &#42;)$ si et seulement si :
 
 **Sens direct.** Si $H$ est un sous-groupe de $G$ : 1) par définition d'un sous-groupe ; 2) parce que la loi s'induit sur $H$, donc $H$ est stable pour $&#42;$. $H$ est un groupe pour $&#42;$, notons $1_H$ son neutre. Alors
 
-$$\forall a \in H,\ a * 1_H = 1_H * a = a, \qquad \forall a \in G,\ a * 1_G = 1_G * a = a$$
+$$
+\forall a \in H,\ a * 1_H = 1_H * a = a, \qquad \forall a \in G,\ a * 1_G = 1_G * a = a
+$$
 
 et pour $a \in H$ : $a &#42; 1_G = 1_G &#42; a = a = a &#42; 1_H$, donc par régularité $1_G = 1_H$. Soit $a \in H$, $a'$ son symétrique dans $H$ et $a^{-1}$ son inverse dans $G$ : $a' &#42; a = a &#42; a' = 1_H$ et $a^{-1} &#42; a = a &#42; a^{-1} = 1_G = 1_H$, donc $a &#42; a' = a &#42; a^{-1}$, d'où $a' = a^{-1} \in H$ <span class="trnote" data-type="corrigé" data-page="003recto" data-note="le scan indique « d'après 3) » (car a^{-1} ∈ H par le point 3)">d'après 3)</span>.
 
 **Réciproque.** On suppose 1), 2), 3). $H$ non vide ; la loi s'induit sur $H$, stable pour $&#42;$ d'après 2) ; $\bar{&#42;}$ est associative : $\forall (a, b, c) \in H^3$,
 
-$$a \bar{*} (b \bar{*} c) = a * (b * c) = (a * b) * c = (a \bar{*} b) \bar{*} c$$
+$$
+a \bar{*} (b \bar{*} c) = a * (b * c) = (a * b) * c = (a \bar{*} b) \bar{*} c
+$$
 
 De plus, $a \in H$ et $a^{-1} \in H$ (3) donnent $1_G = a &#42; a^{-1} \in H$ (2), et $\forall a \in H$, $a \bar{&#42;} 1_G = a &#42; 1_G = 1_G &#42; a = 1_G \bar{&#42;} a$ : $1_G$ est neutre pour $\bar{&#42;}$. Enfin, soit $a \in H$ : $a$ est inversible dans $G$ pour $&#42;$, d'inverse $a^{-1}$, et $a^{-1} \in H$ d'après 3) ; comme $a &#42; a^{-1} = 1_G = a^{-1} &#42; a$, $a$ admet un inverse dans $H$ pour $\bar{&#42;}$. Donc $H$ est un sous-groupe de $G$, ce qui prouve aussi la caractérisation équivalente : $H$ sous-groupe de $G$ ssi $H$ non vide et $\forall (x, y) \in H^2$, $x &#42; y^{-1} \in H$ (si $H$ est un sous-groupe, on a 1), 2), 3), donc $y^{-1} \in H$ puis $x &#42; y^{-1} \in H$ ; réciproquement, si $H$ non vide et $x &#42; y^{-1} \in H$ pour tous $x, y \in H$, alors avec $x = y = a \in H$ : $1_G = a &#42; a^{-1} \in H$, puis $1_G &#42; y^{-1} \in H$ donne 3), puis $x &#42; (y^{-1})^{-1} = x &#42; y \in H$ donne 2), et la proposition 1 conclut).
 
@@ -265,11 +279,15 @@ La somme de $n$ sous-groupes d'un groupe commutatif est un sous-groupe (commutat
 
 Un sous-groupe d'un groupe commutatif est commutatif. Soient $H_1, \dots, H_n$ des sous-groupes de $(G, +)$ et
 
-$$H = H_1 + \dots + H_n = \{ x \in G \mid x = x_1 + x_2 + \dots + x_n,\ \text{avec } x_i \in H_i \}$$
+$$
+H = H_1 + \dots + H_n = \{ x \in G \mid x = x_1 + x_2 + \dots + x_n,\ \text{avec } x_i \in H_i \}
+$$
 
 $0 \in H$ (prendre $x_i = 0$ pour tout $i$) : $H$ est non vide. Soient $x, y \in H$, $x = x_1 + \dots + x_n$, $y = y_1 + \dots + y_n$ :
 
-$$x - y = (x_1 - y_1) + (x_2 - y_2) + \dots + (x_n - y_n) \in H$$
+$$
+x - y = (x_1 - y_1) + (x_2 - y_2) + \dots + (x_n - y_n) \in H
+$$
 
 car $x_i - y_i \in H_i$ pour tout $i$. Donc $H$ est un sous-groupe de $(G, +)$.
 
@@ -307,7 +325,9 @@ Extension du vocabulaire : **endomorphisme**, **isomorphisme**, **automorphisme*
 
 Si $f : G \to G'$ est un morphisme de groupes, alors :
 
-$$f(1_G) = 1_{G'}, \qquad [f(x)]^{-1} = f(x^{-1}), \qquad \forall n \in \mathbb{Z},\ f(a^n) = (f(a))^n$$
+$$
+f(1_G) = 1_{G'}, \qquad [f(x)]^{-1} = f(x^{-1}), \qquad \forall n \in \mathbb{Z},\ f(a^n) = (f(a))^n
+$$
 
 </div>
 
@@ -334,7 +354,9 @@ L'image d'un sous-groupe $H$ de $G$ par un morphisme de groupes $f : G \to G'$ e
 
 Soit $H' = f(H)$. $H'$ est non vide car $1_G \in H$ et $f(1_G) = 1&#95;{G'}$. Soient $x', y' \in H'$ : $x' = f(x)$ avec $x \in H$ et $y' = f(y)$ avec $y \in H$ ; alors
 
-$$x' \star y'^{-1} = f(x) \star f(y)^{-1} = f(x) \star f(y^{-1}) = f(x * y^{-1})$$
+$$
+x' \star y'^{-1} = f(x) \star f(y)^{-1} = f(x) \star f(y^{-1}) = f(x * y^{-1})
+$$
 
 et $x &#42; y^{-1} \in H$ car $H$ est un sous-groupe, donc $x' \star y'^{-1} \in f(H) = H'$.
 
@@ -361,7 +383,9 @@ Si $G$ est un groupe, $(G', \star)$ un magma et $f$ un isomorphisme du magma $(G
 
 Soit $y \in G'$ : $y = f(x)$ car $f$ est surjective. $f(1_G) \star f(x) = f(1_G &#42; x) = f(x)$ et $f(x) \star f(1_G) = f(x &#42; 1_G) = f(x)$ : $f(1_G)$ est neutre pour $G'$. Soient $x', y', z' \in G'$ avec $f(x) = x'$, $f(y) = y'$, $f(z) = z'$ :
 
-$$x' \star (y' \star z') = f(x) \star \big(f(y) \star f(z)\big) = f\big(x * (y * z)\big) = f\big((x * y) * z\big) = \big(f(x) \star f(y)\big) \star f(z) = (x' \star y') \star z'$$
+$$
+x' \star (y' \star z') = f(x) \star \big(f(y) \star f(z)\big) = f\big(x * (y * z)\big) = f\big((x * y) * z\big) = \big(f(x) \star f(y)\big) \star f(z) = (x' \star y') \star z'
+$$
 
 donc $\star$ est associative. Enfin, soit $x' = f(x) \in G'$ : $f(x^{-1}) \star f(x) = f(x^{-1} &#42; x) = f(1_G)$ et $f(x) \star f(x^{-1}) = f(x &#42; x^{-1}) = f(1_G)$ : $f(x^{-1})$ est le symétrique de $x'$. Donc $G'$ est un groupe.
 
@@ -382,7 +406,9 @@ L'image réciproque d'un sous-groupe $H'$ du groupe $G'$ par un morphisme de gro
 
 $f(1_G) = 1&#95;{G'}$ et $1&#95;{G'} \in H'$, donc $1_G \in f^{-1}(H')$. Soient $x, y \in G$ tels que $f(x) \in H'$ et $f(y) \in H'$ :
 
-$$f(x * y^{-1}) = f(x) \star f(y)^{-1}$$
+$$
+f(x * y^{-1}) = f(x) \star f(y)^{-1}
+$$
 
 avec $f(x) \in H'$ et $f(y)^{-1} \in H'$, donc $f(x &#42; y^{-1}) \in H'$, c'est-à-dire $x &#42; y^{-1} \in f^{-1}(H')$ : $f^{-1}(H')$ est un sous-groupe de $G$.
 
@@ -468,7 +494,9 @@ Soit $\mathcal{F} = &#92;&#123; F \mid F \text{ sous-groupe de } G \text{ et } A
 
 <span class="bloc-titre">Caractérisation</span>
 
-$$\mathrm{gr}(A) = \left\{ u_1 * u_2 * \dots * u_k \mid k \in \mathbb{N},\ u_i \in A \text{ ou } u_i^{-1} \in A \right\}$$
+$$
+\mathrm{gr}(A) = \left\{ u_1 * u_2 * \dots * u_k \mid k \in \mathbb{N},\ u_i \in A \text{ ou } u_i^{-1} \in A \right\}
+$$
 
 </div>
 
@@ -477,7 +505,9 @@ $$\mathrm{gr}(A) = \left\{ u_1 * u_2 * \dots * u_k \mid k \in \mathbb{N},\ u_i \
 
 Notons $H = &#92;&#123; u_1 &#42; u_2 &#42; \dots &#42; u_k \mid k \in \mathbb{N},\ u_i \in A \text{ ou } u_i^{-1} \in A &#92;&#125;$. Si $a \in A$, alors $a \in H$ (prendre $k = 1$, $u_1 = a$) : $A \subset H$, et $H$ est non vide. Soient $x, y \in H$, $x = u_1 &#42; \dots &#42; u_k$, $y = v_1 &#42; \dots &#42; v_m$ :
 
-$$x * y^{-1} = u_1 * \dots * u_k * \big(v_m^{-1} * v_{m-1}^{-1} * \dots * v_1^{-1}\big) = w_1 * \dots * w_{k+m}$$
+$$
+x * y^{-1} = u_1 * \dots * u_k * \big(v_m^{-1} * v_{m-1}^{-1} * \dots * v_1^{-1}\big) = w_1 * \dots * w_{k+m}
+$$
 
 avec, pour chaque $w_i$ : si $w_i = u_j$, $w_i \in A$ ou $w_i^{-1} \in A$ ; si $w_i = v_j^{-1}$, $v_j^{-1} \in A$ ou $(v_j^{-1})^{-1} = v_j \in A$ (car $v_j \in A$ ou $v_j^{-1} \in A$). Donc $x &#42; y^{-1} \in H$ : $H$ est un sous-groupe contenant $A$.
 
@@ -498,7 +528,7 @@ La réunion de $n$ sous-groupes d'un groupe commutatif engendre leur somme.
 <div class="bloc demo" markdown="1">
 <span class="bloc-titre">Démonstration</span>
 
-Soient $H_1, \dots, H_n$ des sous-groupes de $(G, +)$ et $S = H_1 + \dots + H_n$. Si $h_i \in H_i$, alors $h_i + 0 + \dots + 0 \in S$ : $H_i \subset S$, donc $\bigcup_{i=1}^{n} H_i \subset S$ ; $S$ est un sous-groupe contenant $\bigcup_{i=1}^{n} H_i$. Soit $H$ un sous-groupe contenant $\bigcup_{i=1}^{n} H_i$ : pour tout $i$, $H_i \subset H$ ; comme $H$ est stable par $+$, il contient $S$. Donc $S \subset H$ : $S$ est le plus petit sous-groupe contenant $\bigcup_{i=1}^{n} H_i$, c'est-à-dire $\mathrm{gr}\big(\bigcup_{i=1}^{n} H_i\big) = S$.
+Soient $H_1, \dots, H_n$ des sous-groupes de $(G, +)$ et $S = H_1 + \dots + H_n$. Si $h_i \in H_i$, alors $h_i + 0 + \dots + 0 \in S$ : $H_i \subset S$, donc $\bigcup&#95;{i=1}^{n} H_i \subset S$ ; $S$ est un sous-groupe contenant $\bigcup&#95;{i=1}^{n} H_i$. Soit $H$ un sous-groupe contenant $\bigcup&#95;{i=1}^{n} H_i$ : pour tout $i$, $H_i \subset H$ ; comme $H$ est stable par $+$, il contient $S$. Donc $S \subset H$ : $S$ est le plus petit sous-groupe contenant $\bigcup&#95;{i=1}^{n} H_i$, c'est-à-dire $\mathrm{gr}\big(\bigcup&#95;{i=1}^{n} H_i\big) = S$.
 
 </div>
 
@@ -512,7 +542,9 @@ Soient $H_1, \dots, H_n$ des sous-groupes de $(G, +)$ et $S = H_1 + \dots + H_n$
 
 Un (sous-)groupe est **monogène** s'il est engendré par un singleton : $H = \mathrm{gr}&#92;&#123;a&#92;&#125;$. On note aussi $H = \mathrm{gr}(a)$, et
 
-$$\mathrm{gr}(a) = \{ a^n \mid n \in \mathbb{Z} \}$$
+$$
+\mathrm{gr}(a) = \{ a^n \mid n \in \mathbb{Z} \}
+$$
 
 </div>
 
@@ -532,7 +564,9 @@ Un sous-groupe monogène $H = \mathrm{gr}(a)$ est :
 
 Soit $\varphi : (\mathbb{Z}, +) \to (H, \cdot)$, $n \mapsto a^n$, avec $H = \mathrm{gr}(a)$ : $\varphi$ est un morphisme de groupes, et il est surjectif d'après la description de $H$. $\mathrm{Ker}&#92;&#44; \varphi$ est un sous-groupe de $\mathbb{Z}$, donc de la forme $n\mathbb{Z}$ :
 
-$$a^k = 1 \iff n \mid k$$
+$$
+a^k = 1 \iff n \mid k
+$$
 
 - si $n \neq 0$ : $\forall m \neq 0$, $a^m \neq 1$ ; si $n = 1$ : $H = &#92;&#123;1_G&#92;&#125;$ ;
 - si $n \geq 2$ : montrons que $H = &#92;&#123;1, a, \dots, a^{n-1}&#92;&#125;$. Posons $H' = &#92;&#123;1, a, \dots, a^{n-1}&#92;&#125; \subset H$. Soit $b \in H$, $b = a^k$ avec $k \in \mathbb{Z}$ :
@@ -560,7 +594,9 @@ $$a^k = 1 \iff n \mid k$$
 
 $a$ est d'ordre $n$ si et seulement si $n$ est le plus petit entier $k > 0$ (au sens de la divisibilité) qui vérifie $a^k = 1$, c'est-à-dire :
 
-$$\begin{cases} a^n = 1 \\ a^k = 1 \Rightarrow n \mid k \end{cases}$$
+$$
+\begin{cases} a^n = 1 \\ a^k = 1 \Rightarrow n \mid k \end{cases}
+$$
 
 </div>
 
@@ -592,11 +628,15 @@ Soit $\mathcal{R}$ la relation sur $G$ définie par $x \mathcal{R} y \iff x^{-1}
 
 La classe de $x$ est :
 
-$$C_x = \{ y \in G \mid x^{-1} * y \in H \} = \{ y \in G \mid y = x * h,\ h \in H \} = x * H = \{ x * h \mid h \in H \}$$
+$$
+C_x = \{ y \in G \mid x^{-1} * y \in H \} = \{ y \in G \mid y = x * h,\ h \in H \} = x * H = \{ x * h \mid h \in H \}
+$$
 
 Soit $x$ fixé ; $\varphi_x : H 	o x &#42; H$, $h \mapsto x &#42; h$ est surjective (si $y \in xH$, $y = x &#42; h$ avec $h \in H$, et $h$ est un antécédent) et injective (si $x &#42; h_1 = x &#42; h_2$, alors $h_1 = h_2$ car $x$ est régulier) : $\varphi_x$ est bijective, donc $\mathrm{card}&#92;&#44; H = \mathrm{card}&#92;&#44; C_x$. Les classes $C_x$ forment une partition de $G$ ; en choisissant un représentant et un seul de chaque classe :
 
-$$n = \mathrm{card}\, G = \sum_{C_x \in G/\mathcal{R}} \mathrm{card}(C_x) = \mathrm{card}\, H \times \mathrm{card}(G/\mathcal{R})$$
+$$
+n = \mathrm{card}\, G = \sum_{C_x \in G/\mathcal{R}} \mathrm{card}(C_x) = \mathrm{card}\, H \times \mathrm{card}(G/\mathcal{R})
+$$
 
 donc $\mathrm{card}&#92;&#44; H \mid n$.
 
@@ -675,7 +715,9 @@ eq 0$).
 
 Si $x$ et $y$ commutent, alors $\forall n \in \mathbb{N}^&#42;$ :
 
-$$(x + y)^n = \sum_{k=0}^{n} \binom{n}{k} x^k y^{n-k}$$
+$$
+(x + y)^n = \sum_{k=0}^{n} \binom{n}{k} x^k y^{n-k}
+$$
 
 avec la convention $x^0 = 1$.
 
@@ -687,7 +729,9 @@ avec la convention $x^0 = 1$.
 
 Si $x$ et $y$ commutent, alors $\forall n \geq 2$ :
 
-$$x^n - y^n = (x - y)\left( x^{n-1} + x^{n-2} y + \dots + x y^{n-2} + y^{n-1} \right)$$
+$$
+x^n - y^n = (x - y)\left( x^{n-1} + x^{n-2} y + \dots + x y^{n-2} + y^{n-1} \right)
+$$
 
 </div>
 
@@ -985,7 +1029,9 @@ $&#42;$ Soit $\mathcal{J}$ une famille d'idéaux de $A$ et $D = \bigcap&#95;{I \
 
 $&#42;&#42;$ Soient $I_1, \dots, I_n$ des idéaux de $A$ et $I = I_1 + I_2 + \dots + I_n$. C'est un sous-groupe de $(A, +)$ (somme de sous-groupes). Soit $a \in A$ et $x = x_1 + x_2 + \dots + x_n \in I$ (avec $x_i \in I_i$) :
 
-$$a x = a x_1 + a x_2 + \dots + a x_n$$
+$$
+a x = a x_1 + a x_2 + \dots + a x_n
+$$
 
 et $a x_i \in I_i$ car $I_i$ est un idéal de $A$ ; donc $a x \in I$.
 
@@ -1029,7 +1075,9 @@ Soit $\mathcal{J}$ un idéal contenant $x$ : $\forall a \in A,\ x a \in \mathcal
 
 Soient $(A, +, \cdot)$ et $(B, +, \cdot)$ deux anneaux et $f : A \to B$. On dit que $f$ est un **morphisme d'anneau** si :
 
-$$\forall x, y \in A^2,\quad f(x + y) = f(x) + f(y) \quad \text{et} \quad f(x \cdot y) = f(x) \cdot f(y)$$
+$$
+\forall x, y \in A^2,\quad f(x + y) = f(x) + f(y) \quad \text{et} \quad f(x \cdot y) = f(x) \cdot f(y)
+$$
 
 et si de plus $f(1_A) = 1_B$.
 
@@ -1058,7 +1106,9 @@ L'image directe d'un sous-anneau (resp. d'un corps) par un morphisme d'anneaux (
 
 Soit $f : A \to B$ un morphisme d'anneaux, $S$ un sous-anneau de $A$ et $T = f(S)$. Comme $1_A \in S$, on a $f(1_A) = 1_B \in T$. Soient $x', y' \in T$, avec $x' = f(x)$ et $y' = f(y)$ ($x, y \in S$) :
 
-$$x' - y' = f(x) - f(y) = f(x - y), \qquad x' y' = f(x)\, f(y) = f(x y)$$
+$$
+x' - y' = f(x) - f(y) = f(x - y), \qquad x' y' = f(x)\, f(y) = f(x y)
+$$
 
 Or $x - y \in S$ et $x y \in S$ car $S$ est un sous-anneau : donc $x' - y' \in T$ et $x' y' \in T$. Ainsi $T$ est un sous-anneau de $B$.
 
@@ -1070,7 +1120,9 @@ Or $x - y \in S$ et $x y \in S$ car $S$ est un sous-anneau : donc $x' - y' \in T
 
 Si $x \in A$ est inversible dans l'anneau $A$, alors $f(x)$ est inversible dans $B$ et
 
-$$f(x)^{-1} = f\big(x^{-1}\big)$$
+$$
+f(x)^{-1} = f\big(x^{-1}\big)
+$$
 
 En effet, $f(x x^{-1}) = f(1_A) = 1_B$, donc $f(x)&#92;&#44; f(x^{-1}) = 1_B$, et de même $f(x^{-1})&#92;&#44; f(x) = 1_B$ ; d'où $f(x)^{-1} = f(x^{-1})$.
 
@@ -1104,7 +1156,9 @@ Si $A$ et $B$ sont des anneaux commutatifs, l'image réciproque d'un idéal $\ma
 
 Posons $I = f^{-1}(\mathcal{J})$ : $(I, +)$ est un sous-groupe de $A$. Soit $a \in A$ et $x \in I$ :
 
-$$f(a x) = f(a) \cdot f(x)$$
+$$
+f(a x) = f(a) \cdot f(x)
+$$
 
 avec $f(a) \in B$ et $f(x) \in \mathcal{J}$ ; comme $\mathcal{J}$ est un idéal, $f(a)&#92;&#44; f(x) \in \mathcal{J}$, donc $a x \in I$.
 
@@ -1193,14 +1247,18 @@ Vocabulaire, pour une loi $&#42;$ sur un ensemble $E$ :
 1. $(x y)^{-1} = y^{-1} x^{-1}$ ;
 2. **puissances** : pour tout $n \in \mathbb{Z}$,
 
-$$a^{-n} = \big(a^{-1}\big)^n = \big(a^{n}\big)^{-1}, \qquad (a^{m})^{n} = a^{mn}, \qquad a^{n} * a^{m} = a^{n+m}$$
+$$
+a^{-n} = \big(a^{-1}\big)^n = \big(a^{n}\big)^{-1}, \qquad (a^{m})^{n} = a^{mn}, \qquad a^{n} * a^{m} = a^{n+m}
+$$
 
 #### 2) Propriétés
 
 1. $\forall x \in G$, $x$ est régulier ;
 2. si $G = G_1 \times G_2 \times \dots \times G_n$ avec $(G_i, \times_i)$ des groupes, alors $(G, \times)$ est un groupe pour
 
-$$\times : \big((x_1, \dots, x_n), (y_1, \dots, y_n)\big) \longmapsto (x_1 y_1, \dots, x_n y_n)$$
+$$
+\times : \big((x_1, \dots, x_n), (y_1, \dots, y_n)\big) \longmapsto (x_1 y_1, \dots, x_n y_n)
+$$
 
 ### II. Sous-groupes
 
@@ -1273,11 +1331,15 @@ Soient $G, G'$ des groupes et $f : G \to G'$ un morphisme de groupe :
 
 <span class="bloc-titre">Définition (groupe engendré)</span>
 
-$$\operatorname{gr}(A) = \big\{ u_1 u_2 \dots u_k \mid k \in \mathbb{N},\ u_i \in A \text{ ou } u_i^{-1} \in A \big\}$$
+$$
+\operatorname{gr}(A) = \big\{ u_1 u_2 \dots u_k \mid k \in \mathbb{N},\ u_i \in A \text{ ou } u_i^{-1} \in A \big\}
+$$
 
 et, si les $A_i$ sont des sous-groupes d'un groupe commutatif $G$ :
 
-$$\operatorname{gr}\Big(\bigcup_{i \in I} A_i\Big) = \big\{ x_1 x_2 \dots x_n \mid x_i \in A_i \big\}$$
+$$
+\operatorname{gr}\Big(\bigcup_{i \in I} A_i\Big) = \big\{ x_1 x_2 \dots x_n \mid x_i \in A_i \big\}
+$$
 
 </div>
 
@@ -1297,7 +1359,7 @@ $$\operatorname{gr}\Big(\bigcup_{i \in I} A_i\Big) = \big\{ x_1 x_2 \dots x_n \m
 
 <ol class="enonces">
 <li>On munit $\mathbb{R}^2$ des lois
-$$(a, b) + (a', b') = (a + a',\, b + b') \qquad (a, b) \cdot (a', b') = (a a',\, a b' + a' b)$$
+$(a, b) + (a', b') = (a + a',&#92;&#44; b + b') \qquad (a, b) \cdot (a', b') = (a a',&#92;&#44; a b' + a' b)$
 <ol>
 <li>Montrer que l'on obtient un anneau commutatif. Préciser l'élément unité.</li>
 <li>Trouver les diviseurs de zéro.</li>
@@ -1332,7 +1394,7 @@ $(u_n) + (v_n) = (u_n + v_n)$ et $(u_n) \cdot (v_n) = (u_n \cdot v_n)$.
 </ol>
 </li>
 <li>On munit $\mathbb{R}^2$ des lois
-$$(a, b) + (a', b') = (a + a',\, b + b') \qquad (a, b) \cdot (a', b') = (a a' + m\, b b',\, a b' + a' b)$$
+$(a, b) + (a', b') = (a + a',&#92;&#44; b + b') \qquad (a, b) \cdot (a', b') = (a a' + m&#92;&#44; b b',&#92;&#44; a b' + a' b)$
 Pour quelles valeurs de $m$ ces lois définissent-elles une structure de corps sur $\mathbb{R}^2$ (resp. sur $\mathbb{Q}^2$) ?</li>
 <li>Soit $A$ un anneau commutatif. Montrer que $A$ est un corps si et seulement si les seuls idéaux de $A$ sont $&#92;&#123;0&#92;&#125;$ et $A$.</li>
 <li>Soit $r$ un rationnel $> 0$ tel que $\sqrt{r} \notin \mathbb{Q}$. On note $\mathbb{Q}(\sqrt{r}) = &#92;&#123;a + b\sqrt{r} \mid (a, b) \in \mathbb{Q}^2&#92;&#125;$.

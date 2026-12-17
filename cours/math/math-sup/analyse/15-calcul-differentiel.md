@@ -393,9 +393,7 @@ $$
 
 Selon quelles directions $f$ admet-elle une dérivée en $(0,0)$ ?
 
-Soit $\vec u = (h,k)$. <span class="trnote" data-type="inferé" data-page="006">$$
-\frac{f(th,tk) - f(0,0)}{t} = \frac{1}{t}\cdot\frac{h^2}{h^2 + (h-k)^2}
-$$</span>
+Soit $\vec u = (h,k)$. <span class="trnote" data-type="inferé" data-page="006">$\frac{f(th,tk) - f(0,0)}{t} = \frac{1}{t}\cdot\frac{h^2}{h^2 + (h-k)^2}$</span>
 
 - si $h \neq 0$ : pas de limite quand $t \to 0$
 - si $h = 0$ (c'est-à-dire $\vec u \in \mathrm{Vect}(0,1)$) : la limite vaut $0$
@@ -637,9 +635,7 @@ $$
 
 $f : \mathbb{R}^3 \to \mathbb{R}$, $(x,y,z) \mapsto f(x,y,z)$ de classe $C^2$ :
 
-<span class="trnote" data-type="inferé" data-page="010">$$
-\frac{\partial^2 f}{\partial z \partial y} = \frac{\partial^2 f}{\partial y \partial z}
-$$</span>
+<span class="trnote" data-type="inferé" data-page="010">$\frac{\partial^2 f}{\partial z \partial y} = \frac{\partial^2 f}{\partial y \partial z}$</span>
 
 </div>
 
@@ -859,9 +855,7 @@ $$
 \int_{C^{\ast}} \omega = \int_0^{2\pi} \big[\omega(\varphi(t))\big]\big(\varphi'(t)\big)\,dt = \int_0^{2\pi} \Big[ (\cos^2 t)(1-\cos t)\sin t - (1-\cos t)\sin^2 t \cos t \Big] dt
 $$
 
-<span class="trnote" data-type="inferé" data-page="014">$$
-= \int_0^{2\pi} \Big( \cos^3 t + 2\sin t\cos t + \sin^2 t\cos^2 t + \sin t\cos^2 t \Big) dt
-$$</span>
+<span class="trnote" data-type="inferé" data-page="014">$= \int_0^{2\pi} \Big( \cos^3 t + 2\sin t\cos t + \sin^2 t\cos^2 t + \sin t\cos^2 t \Big) dt$</span>
 
 $$
 \int_0^{2\pi} \cos^3 t\,dt = 0 \quad ; \quad \cos t \sin^2 t = (1 - \cos^2 t)\cos t,\ \int_0^{2\pi} \cos t\sin^2 t\,dt = 0
@@ -1012,9 +1006,7 @@ La tangente en $a$ est dirigée par $(\psi'(y_0), 1)$ ou $\left( -\frac{\frac{\p
 <div class="bloc remarque" markdown="1">
 <span class="bloc-titre">Remarque</span>
 
-En dimension 3 : si $a$ est un point non critique, $\Gamma$ admet en $a$ un plan tangent, d'équation <span class="trnote" data-type="inferé" data-page="016">$$
-\frac{\partial f}{\partial x}(a)(x-x_0) + \frac{\partial f}{\partial y}(a)(y-y_0) + \frac{\partial f}{\partial z}(a)(z-z_0) = 0
-$$</span>
+En dimension 3 : si $a$ est un point non critique, $\Gamma$ admet en $a$ un plan tangent, d'équation <span class="trnote" data-type="inferé" data-page="016">$\frac{\partial f}{\partial x}(a)(x-x_0) + \frac{\partial f}{\partial y}(a)(y-y_0) + \frac{\partial f}{\partial z}(a)(z-z_0) = 0$</span>
 
 </div>
 
@@ -1073,23 +1065,33 @@ $$
 
 Si $\overrightarrow{F}(t)$ est une courbe tracée sur $\mathcal S$, c'est-à-dire :
 
-$$\overrightarrow{F}(t) = \begin{pmatrix} x(t) \\ y(t) \\ z(t) \end{pmatrix}$$
+$$
+\overrightarrow{F}(t) = \begin{pmatrix} x(t) \\ y(t) \\ z(t) \end{pmatrix}
+$$
 
 alors :
 
-$$\overrightarrow{F}'(t) = \begin{pmatrix} x'(t) \\ y'(t) \\ z'(t) \end{pmatrix}$$
+$$
+\overrightarrow{F}'(t) = \begin{pmatrix} x'(t) \\ y'(t) \\ z'(t) \end{pmatrix}
+$$
 
 et on a, pour tout $t$ :
 
-$$\dfrac{\partial f}{\partial x}\bigl(\overrightarrow{F}(t)\bigr)\, x'(t) + \dfrac{\partial f}{\partial y}\bigl(\overrightarrow{F}(t)\bigr)\, y'(t) + \dfrac{\partial f}{\partial z}\bigl(\overrightarrow{F}(t)\bigr)\, z'(t) = 0$$
+$$
+\dfrac{\partial f}{\partial x}\bigl(\overrightarrow{F}(t)\bigr)\, x'(t) + \dfrac{\partial f}{\partial y}\bigl(\overrightarrow{F}(t)\bigr)\, y'(t) + \dfrac{\partial f}{\partial z}\bigl(\overrightarrow{F}(t)\bigr)\, z'(t) = 0
+$$
 
 Pour $t = t_0$ :
 
-$$\dfrac{\partial f}{\partial x}(a)\, x'(t_0) + \dfrac{\partial f}{\partial y}(a)\, y'(t_0) + \dfrac{\partial f}{\partial z}(a)\, z'(t_0) = 0$$
+$$
+\dfrac{\partial f}{\partial x}(a)\, x'(t_0) + \dfrac{\partial f}{\partial y}(a)\, y'(t_0) + \dfrac{\partial f}{\partial z}(a)\, z'(t_0) = 0
+$$
 
 $\overrightarrow{F}'(t_0)$ appartient au plan d'équation ; la tangente en $a$ à la courbe de paramétrage $\overrightarrow{F}(t)$ est contenue dans le plan d'équation :
 
-$$\dfrac{\partial f}{\partial x}(a)\,(x - x_0) + \dfrac{\partial f}{\partial y}(a)\,(y - y_0) + \dfrac{\partial f}{\partial z}(a)\,(z - z_0) = 0$$
+$$
+\dfrac{\partial f}{\partial x}(a)\,(x - x_0) + \dfrac{\partial f}{\partial y}(a)\,(y - y_0) + \dfrac{\partial f}{\partial z}(a)\,(z - z_0) = 0
+$$
 
 </div>
 
@@ -1099,11 +1101,15 @@ $$\dfrac{\partial f}{\partial x}(a)\,(x - x_0) + \dfrac{\partial f}{\partial y}(
 
 On appelle **plan tangent en $a$ à la surface**
 
-$$\mathcal S = \{(x,y,z) \in \mathbb R^3 \mid f(x,y,z) = k\}$$
+$$
+\mathcal S = \{(x,y,z) \in \mathbb R^3 \mid f(x,y,z) = k\}
+$$
 
 le plan d'équation :
 
-$$\dfrac{\partial f}{\partial x}(a)\,(x - x_0) + \dfrac{\partial f}{\partial y}(a)\,(y - y_0) + \dfrac{\partial f}{\partial z}(a)\,(z - z_0) = 0$$
+$$
+\dfrac{\partial f}{\partial x}(a)\,(x - x_0) + \dfrac{\partial f}{\partial y}(a)\,(y - y_0) + \dfrac{\partial f}{\partial z}(a)\,(z - z_0) = 0
+$$
 
 </div>
 
@@ -1133,7 +1139,9 @@ $\mathbb R^p$ ($p = 2$ ou $3$) est muni de sa structure d'espace affine euclidie
 
 On appelle **champ de vecteurs** (à $p$ composantes) une application :
 
-$$\overrightarrow{F} : \mathcal D \subset \mathbb R^n \longrightarrow \mathbb R^p, \qquad M \longmapsto \overrightarrow{F(M)}$$
+$$
+\overrightarrow{F} : \mathcal D \subset \mathbb R^n \longrightarrow \mathbb R^p, \qquad M \longmapsto \overrightarrow{F(M)}
+$$
 
 </div>
 
@@ -1143,7 +1151,9 @@ $$\overrightarrow{F} : \mathcal D \subset \mathbb R^n \longrightarrow \mathbb R^
 
 On appelle **champ scalaire** une application :
 
-$$\mathcal D \subset \mathbb R^p \longrightarrow \mathbb R, \qquad M \longmapsto V(M)$$
+$$
+\mathcal D \subset \mathbb R^p \longrightarrow \mathbb R, \qquad M \longmapsto V(M)
+$$
 
 </div>
 
@@ -1175,7 +1185,9 @@ ce vecteur s'appelle le **gradient de $f$ au point $a$**.
 
 Pour $p = 3$, avec $f : (x,y,z) \mapsto f(x,y,z)$ :
 
-$$\overrightarrow{\operatorname{grad} f}(a) = \begin{pmatrix} \dfrac{\partial f}{\partial x}(a) \\[1.5ex] \dfrac{\partial f}{\partial y}(a) \\[1.5ex] \dfrac{\partial f}{\partial z}(a) \end{pmatrix}$$
+$$
+\overrightarrow{\operatorname{grad} f}(a) = \begin{pmatrix} \dfrac{\partial f}{\partial x}(a) \\[1.5ex] \dfrac{\partial f}{\partial y}(a) \\[1.5ex] \dfrac{\partial f}{\partial z}(a) \end{pmatrix}
+$$
 
 - $\overrightarrow{\operatorname{grad} f}(a)$ est indépendant de la base choisie ;
 - on considère $\overrightarrow{\operatorname{grad} f}$ comme un champ de vecteurs : $(x,y,z) \mapsto \overrightarrow{\operatorname{grad} f}(x,y,z)$.
@@ -1186,7 +1198,9 @@ $$\overrightarrow{\operatorname{grad} f}(a) = \begin{pmatrix} \dfrac{\partial f}
 
 <span class="bloc-titre">Propriété 1 — Linéarité</span>
 
-$$\overrightarrow{\operatorname{grad}(f \times g)}(a) = f(a)\, \overrightarrow{\operatorname{grad} g}(a) + \overrightarrow{\operatorname{grad} f}(a)\, g(a)$$
+$$
+\overrightarrow{\operatorname{grad}(f \times g)}(a) = f(a)\, \overrightarrow{\operatorname{grad} g}(a) + \overrightarrow{\operatorname{grad} f}(a)\, g(a)
+$$
 
 </div>
 
@@ -1196,17 +1210,23 @@ $$\overrightarrow{\operatorname{grad}(f \times g)}(a) = f(a)\, \overrightarrow{\
 
 Si $f$ est $C^1$ et
 
-$$\Gamma = \{(x,y) \mid f(x,y) = 0\}$$
+$$
+\Gamma = \{(x,y) \mid f(x,y) = 0\}
+$$
 
 alors, pour $a \in \Gamma$ non critique, $\overrightarrow{\operatorname{grad} f}(a)$ est orthogonal à la tangente en $a$ à $\Gamma$ ; on dira qu'il est normal à $\Gamma$ en $a$.
 
 Équation de la tangente $(\mathrm T)$ :
 
-$$(\mathrm T) : \dfrac{\partial f}{\partial x}(a)\,(x - x_0) + \dfrac{\partial f}{\partial y}(a)\,(y - y_0) = 0$$
+$$
+(\mathrm T) : \dfrac{\partial f}{\partial x}(a)\,(x - x_0) + \dfrac{\partial f}{\partial y}(a)\,(y - y_0) = 0
+$$
 
 Si $f$ est $C^1$ et
 
-$$\Gamma = \{(x,y,z) \mid f(x,y,z) = 0\}$$
+$$
+\Gamma = \{(x,y,z) \mid f(x,y,z) = 0\}
+$$
 
 alors, pour $a \in \Gamma$ non critique, $\overrightarrow{\operatorname{grad} f}(a)$ dirige la normale au plan tangent et est orthogonal à $\Gamma$ en $a$.
 
@@ -1226,7 +1246,9 @@ Si $\overrightarrow{F}$ est considéré comme un champ de vecteurs, $\operatorna
 
 Expression en coordonnées cartésiennes, pour $p = 3$ :
 
-$$\overrightarrow{F} : \mathbb R^3 \to \mathbb R^3, \qquad (x,y,z) \mapsto \begin{pmatrix} P(x,y,z) \\ Q(x,y,z) \\ R(x,y,z) \end{pmatrix}$$
+$$
+\overrightarrow{F} : \mathbb R^3 \to \mathbb R^3, \qquad (x,y,z) \mapsto \begin{pmatrix} P(x,y,z) \\ Q(x,y,z) \\ R(x,y,z) \end{pmatrix}
+$$
 
 </div>
 
@@ -1234,11 +1256,17 @@ $$\overrightarrow{F} : \mathbb R^3 \to \mathbb R^3, \qquad (x,y,z) \mapsto \begi
 
 <span class="bloc-titre">Calcul de la matrice jacobienne</span>
 
-$$\mathrm d\overrightarrow{F}(a)(h) = \begin{cases} \dfrac{\partial P}{\partial x}(a)\, h_1 + \dfrac{\partial P}{\partial y}(a)\, h_2 + \dfrac{\partial P}{\partial z}(a)\, h_3 \\[2ex] \dfrac{\partial Q}{\partial x}(a)\, h_1 + \dfrac{\partial Q}{\partial y}(a)\, h_2 + \dfrac{\partial Q}{\partial z}(a)\, h_3 \\[2ex] \dfrac{\partial R}{\partial x}(a)\, h_1 + \dfrac{\partial R}{\partial y}(a)\, h_2 + \dfrac{\partial R}{\partial z}(a)\, h_3 \end{cases}$$
+$$
+\mathrm d\overrightarrow{F}(a)(h) = \begin{cases} \dfrac{\partial P}{\partial x}(a)\, h_1 + \dfrac{\partial P}{\partial y}(a)\, h_2 + \dfrac{\partial P}{\partial z}(a)\, h_3 \\[2ex] \dfrac{\partial Q}{\partial x}(a)\, h_1 + \dfrac{\partial Q}{\partial y}(a)\, h_2 + \dfrac{\partial Q}{\partial z}(a)\, h_3 \\[2ex] \dfrac{\partial R}{\partial x}(a)\, h_1 + \dfrac{\partial R}{\partial y}(a)\, h_2 + \dfrac{\partial R}{\partial z}(a)\, h_3 \end{cases}
+$$
 
-$$\mathcal M\bigl(\mathrm d\overrightarrow{F}(a)\bigr) = \begin{pmatrix} \dfrac{\partial P}{\partial x} & \dfrac{\partial P}{\partial y} & \dfrac{\partial P}{\partial z} \\[2ex] \dfrac{\partial Q}{\partial x} & \dfrac{\partial Q}{\partial y} & \dfrac{\partial Q}{\partial z} \\[2ex] \dfrac{\partial R}{\partial x} & \dfrac{\partial R}{\partial y} & \dfrac{\partial R}{\partial z} \end{pmatrix} = \operatorname{Jac}(\overrightarrow{F})(a)$$
+$$
+\mathcal M\bigl(\mathrm d\overrightarrow{F}(a)\bigr) = \begin{pmatrix} \dfrac{\partial P}{\partial x} & \dfrac{\partial P}{\partial y} & \dfrac{\partial P}{\partial z} \\[2ex] \dfrac{\partial Q}{\partial x} & \dfrac{\partial Q}{\partial y} & \dfrac{\partial Q}{\partial z} \\[2ex] \dfrac{\partial R}{\partial x} & \dfrac{\partial R}{\partial y} & \dfrac{\partial R}{\partial z} \end{pmatrix} = \operatorname{Jac}(\overrightarrow{F})(a)
+$$
 
-$$\operatorname{div}(\overrightarrow{F})(a) = \dfrac{\partial P}{\partial x}(a) + \dfrac{\partial Q}{\partial y}(a) + \dfrac{\partial R}{\partial z}(a)$$
+$$
+\operatorname{div}(\overrightarrow{F})(a) = \dfrac{\partial P}{\partial x}(a) + \dfrac{\partial Q}{\partial y}(a) + \dfrac{\partial R}{\partial z}(a)
+$$
 
 </div>
 
@@ -1246,7 +1274,9 @@ $$\operatorname{div}(\overrightarrow{F})(a) = \dfrac{\partial P}{\partial x}(a) 
 
 <span class="bloc-titre">Propriété 1 — Linéarité</span>
 
-$$\operatorname{div}(\overrightarrow{F} + \lambda \overrightarrow{G}) = \operatorname{div} \overrightarrow{F} + \lambda \operatorname{div} \overrightarrow{G}$$
+$$
+\operatorname{div}(\overrightarrow{F} + \lambda \overrightarrow{G}) = \operatorname{div} \overrightarrow{F} + \lambda \operatorname{div} \overrightarrow{G}
+$$
 
 </div>
 
@@ -1258,11 +1288,15 @@ $$\operatorname{div}(\overrightarrow{F} + \lambda \overrightarrow{G}) = \operato
 
 Dans une base $(\vec\imath, \vec\jmath, \vec k)$ de $\mathbb R^3$, pour $\overrightarrow{F} : \Omega \subset \mathbb R^3 \to \mathbb R^3$, $(x,y,z) \mapsto \overrightarrow{F}(x,y,z)$, on a, pour tout $M \in \Omega$ :
 
-$$\overrightarrow{\operatorname{rot} F}(M) = \vec\imath \wedge \dfrac{\partial \overrightarrow{F}}{\partial x}(M) + \vec\jmath \wedge \dfrac{\partial \overrightarrow{F}}{\partial y}(M) + \vec k \wedge \dfrac{\partial \overrightarrow{F}}{\partial z}(M)$$
+$$
+\overrightarrow{\operatorname{rot} F}(M) = \vec\imath \wedge \dfrac{\partial \overrightarrow{F}}{\partial x}(M) + \vec\jmath \wedge \dfrac{\partial \overrightarrow{F}}{\partial y}(M) + \vec k \wedge \dfrac{\partial \overrightarrow{F}}{\partial z}(M)
+$$
 
 On vérifie que ceci est indépendant du choix de la base ; en coordonnées cartésiennes :
 
-$$\overrightarrow{\operatorname{rot} F}(M) = \begin{pmatrix} \dfrac{\partial R}{\partial y} - \dfrac{\partial Q}{\partial z} \\[1.5ex] \dfrac{\partial P}{\partial z} - \dfrac{\partial R}{\partial x} \\[1.5ex] \dfrac{\partial Q}{\partial x} - \dfrac{\partial P}{\partial y} \end{pmatrix}$$
+$$
+\overrightarrow{\operatorname{rot} F}(M) = \begin{pmatrix} \dfrac{\partial R}{\partial y} - \dfrac{\partial Q}{\partial z} \\[1.5ex] \dfrac{\partial P}{\partial z} - \dfrac{\partial R}{\partial x} \\[1.5ex] \dfrac{\partial Q}{\partial x} - \dfrac{\partial P}{\partial y} \end{pmatrix}
+$$
 
 </div>
 
@@ -1272,7 +1306,9 @@ $$\overrightarrow{\operatorname{rot} F}(M) = \begin{pmatrix} \dfrac{\partial R}{
 
 Soit $V$ un champ scalaire $C^2$ :
 
-$$\overrightarrow{\operatorname{rot}(\operatorname{grad} V)} = \vec 0$$
+$$
+\overrightarrow{\operatorname{rot}(\operatorname{grad} V)} = \vec 0
+$$
 
 </div>
 
@@ -1280,7 +1316,9 @@ $$\overrightarrow{\operatorname{rot}(\operatorname{grad} V)} = \vec 0$$
 
 <span class="bloc-titre">Démonstration</span>
 
-$$\operatorname{grad} V = \begin{pmatrix} \dfrac{\partial V}{\partial x} \\[1.5ex] \dfrac{\partial V}{\partial y} \\[1.5ex] \dfrac{\partial V}{\partial z} \end{pmatrix} \qquad \overrightarrow{\operatorname{rot} F} = \begin{pmatrix} \dfrac{\partial R}{\partial y} - \dfrac{\partial Q}{\partial z} \\[1.5ex] \dfrac{\partial P}{\partial z} - \dfrac{\partial R}{\partial x} \\[1.5ex] \dfrac{\partial Q}{\partial x} - \dfrac{\partial P}{\partial y} \end{pmatrix}$$
+$$
+\operatorname{grad} V = \begin{pmatrix} \dfrac{\partial V}{\partial x} \\[1.5ex] \dfrac{\partial V}{\partial y} \\[1.5ex] \dfrac{\partial V}{\partial z} \end{pmatrix} \qquad \overrightarrow{\operatorname{rot} F} = \begin{pmatrix} \dfrac{\partial R}{\partial y} - \dfrac{\partial Q}{\partial z} \\[1.5ex] \dfrac{\partial P}{\partial z} - \dfrac{\partial R}{\partial x} \\[1.5ex] \dfrac{\partial Q}{\partial x} - \dfrac{\partial P}{\partial y} \end{pmatrix}
+$$
 
 </div>
 
@@ -1290,7 +1328,9 @@ $$\operatorname{grad} V = \begin{pmatrix} \dfrac{\partial V}{\partial x} \\[1.5e
 
 Si $V$ est $C^2$, alors $\overrightarrow{\operatorname{grad} V}$ est $C^1$, donc $\overrightarrow{\operatorname{rot} \operatorname{grad} V}$ existe et a pour composantes :
 
-$$\dfrac{\partial}{\partial y}\left(\dfrac{\partial V}{\partial z}\right) - \dfrac{\partial}{\partial z}\left(\dfrac{\partial V}{\partial y}\right) = 0$$
+$$
+\dfrac{\partial}{\partial y}\left(\dfrac{\partial V}{\partial z}\right) - \dfrac{\partial}{\partial z}\left(\dfrac{\partial V}{\partial y}\right) = 0
+$$
 
 D'après Schwarz, $\overrightarrow{\operatorname{rot} \operatorname{grad} V} = \vec 0$.
 
@@ -1302,7 +1342,9 @@ D'après Schwarz, $\overrightarrow{\operatorname{rot} \operatorname{grad} V} = \
 
 Pour $\overrightarrow{F}$ de classe $C^2$ :
 
-$$\operatorname{div}(\overrightarrow{\operatorname{rot} F}) = 0$$
+$$
+\operatorname{div}(\overrightarrow{\operatorname{rot} F}) = 0
+$$
 
 (démonstration : avec Schwarz)
 
@@ -1314,7 +1356,9 @@ $$\operatorname{div}(\overrightarrow{\operatorname{rot} F}) = 0$$
 
 <span class="bloc-titre">Définition — Laplacien</span>
 
-$$\Delta f = \dfrac{\partial^2 f}{\partial x^2} + \dfrac{\partial^2 f}{\partial y^2} + \dfrac{\partial^2 f}{\partial z^2}$$
+$$
+\Delta f = \dfrac{\partial^2 f}{\partial x^2} + \dfrac{\partial^2 f}{\partial y^2} + \dfrac{\partial^2 f}{\partial z^2}
+$$
 
 </div>
 
@@ -1322,7 +1366,9 @@ $$\Delta f = \dfrac{\partial^2 f}{\partial x^2} + \dfrac{\partial^2 f}{\partial 
 
 <span class="bloc-titre">Propriété 1</span>
 
-$$\Delta V = \operatorname{div}(\overrightarrow{\operatorname{grad} V})$$
+$$
+\Delta V = \operatorname{div}(\overrightarrow{\operatorname{grad} V})
+$$
 
 </div>
 
@@ -1330,7 +1376,9 @@ $$\Delta V = \operatorname{div}(\overrightarrow{\operatorname{grad} V})$$
 
 <span class="bloc-titre">Exemple</span>
 
-$$\overrightarrow{\operatorname{rot} \operatorname{rot} F} = -\Delta \overrightarrow{F} + \overrightarrow{\operatorname{grad} \operatorname{div} \overrightarrow{F}}$$
+$$
+\overrightarrow{\operatorname{rot} \operatorname{rot} F} = -\Delta \overrightarrow{F} + \overrightarrow{\operatorname{grad} \operatorname{div} \overrightarrow{F}}
+$$
 
 </div>
 
@@ -1342,7 +1390,9 @@ $$\overrightarrow{\operatorname{rot} \operatorname{rot} F} = -\Delta \overrighta
 
 Soit $\overrightarrow{F}$ un champ de vecteurs $C^0$ ; on dit que $\overrightarrow{F}$ est un **champ de gradient** si $\overrightarrow{F}$ dérive d'un potentiel $V$ :
 
-$$\overrightarrow{F} = \overrightarrow{\operatorname{grad} V}$$
+$$
+\overrightarrow{F} = \overrightarrow{\operatorname{grad} V}
+$$
 
 </div>
 
@@ -1352,7 +1402,9 @@ $$\overrightarrow{F} = \overrightarrow{\operatorname{grad} V}$$
 
 Si $\overrightarrow{F}$ est un champ $C^1$ et $\overrightarrow{F}$ dérive d'un potentiel $V$, alors $V$ est $C^2$ et :
 
-$$\overrightarrow{\operatorname{rot}(\overrightarrow{F})} = \vec 0$$
+$$
+\overrightarrow{\operatorname{rot}(\overrightarrow{F})} = \vec 0
+$$
 
 </div>
 
@@ -1364,7 +1416,9 @@ Si $\overrightarrow{F}$ est un champ $C^1$ sur un ouvert étoilé tel que $\over
 
 D'où : $\overrightarrow{\operatorname{rot} F} = \vec 0$, $\overrightarrow{F}$ est exacte et $\omega = \mathrm dV$, avec
 
-$$\overrightarrow{F} = \begin{pmatrix} P \\ Q \\ R \end{pmatrix}, \qquad P = \dfrac{\partial V}{\partial x}, \quad Q = \dfrac{\partial V}{\partial y}, \quad R = \dfrac{\partial V}{\partial z}, \qquad \overrightarrow{F} = \overrightarrow{\operatorname{grad} V}$$
+$$
+\overrightarrow{F} = \begin{pmatrix} P \\ Q \\ R \end{pmatrix}, \qquad P = \dfrac{\partial V}{\partial x}, \quad Q = \dfrac{\partial V}{\partial y}, \quad R = \dfrac{\partial V}{\partial z}, \qquad \overrightarrow{F} = \overrightarrow{\operatorname{grad} V}
+$$
 
 </div>
 
@@ -1376,7 +1430,9 @@ $$\overrightarrow{F} = \begin{pmatrix} P \\ Q \\ R \end{pmatrix}, \qquad P = \df
 
 On dira que $\overrightarrow{F}$ est un **champ de rotationnel** si $\overrightarrow{F}$ dérive d'un champ de vecteurs $\overrightarrow{W}$ :
 
-$$\overrightarrow{F} = \overrightarrow{\operatorname{rot} W}$$
+$$
+\overrightarrow{F} = \overrightarrow{\operatorname{rot} W}
+$$
 
 </div>
 
@@ -1386,7 +1442,9 @@ $$\overrightarrow{F} = \overrightarrow{\operatorname{rot} W}$$
 
 Si $\overrightarrow{F}$ dérive d'un champ $\overrightarrow{W}$, alors :
 
-$$\operatorname{div} \overrightarrow{F} = 0$$
+$$
+\operatorname{div} \overrightarrow{F} = 0
+$$
 
 </div>
 
@@ -1398,11 +1456,15 @@ $$\operatorname{div} \overrightarrow{F} = 0$$
 
 Si $\gamma$ est un arc $C^1$ par morceaux, de support $\Gamma$ orienté, et si $\overrightarrow{F}$ est un champ de vecteurs $C^0$ (avec $p = 3$) :
 
-$$\overrightarrow{F} = \begin{pmatrix} P \\ Q \\ R \end{pmatrix}$$
+$$
+\overrightarrow{F} = \begin{pmatrix} P \\ Q \\ R \end{pmatrix}
+$$
 
 La **circulation** de $\overrightarrow{F}$ sur $\Gamma$ est l'intégrale curviligne :
 
-$$\int_{\Gamma} P\, \mathrm dx + Q\, \mathrm dy + R\, \mathrm dz$$
+$$
+\int_{\Gamma} P\, \mathrm dx + Q\, \mathrm dy + R\, \mathrm dz
+$$
 
 </div>
 
@@ -1422,17 +1484,17 @@ La circulation d'un champ ne dépend pas du chemin suivi ; si le contour est fer
 <ol type="a">
 <li>
 
-$$f(x,y) = \begin{cases} \dfrac{x \sin y - y \sin x}{x^2 + y^2} & \text{si } (x,y) \neq (0,0) \\ 0 & \text{si } (x,y) = (0,0) \end{cases}$$
+$f(x,y) = \begin{cases} \dfrac{x \sin y - y \sin x}{x^2 + y^2} & \text{si } (x,y) \neq (0,0) \\ 0 & \text{si } (x,y) = (0,0) \end{cases}$
 
 </li>
 <li>
 
-$$f(x,y) = \begin{cases} e^{\frac{1}{x^2+y^2-1}} & \text{si } x^2 + y^2 < 1 \\ 0 & \text{si } x^2 + y^2 \geq 1 \end{cases}$$
+$f(x,y) = \begin{cases} e^{\frac{1}{x^2+y^2-1}} & \text{si } x^2 + y^2 < 1 \\ 0 & \text{si } x^2 + y^2 \geq 1 \end{cases}$
 
 </li>
 <li>
 
-$$f(x,y) = \begin{cases} (x^2 + y^2)^x & \text{si } (x,y) \neq (0,0) \\ 1 & \text{si } (x,y) = (0,0) \end{cases}$$
+$f(x,y) = \begin{cases} (x^2 + y^2)^x & \text{si } (x,y) \neq (0,0) \\ 1 & \text{si } (x,y) = (0,0) \end{cases}$
 
 </li>
 <li>$f(x,y) = x^2$ si $\lvert x \rvert > \lvert y \rvert$ ; $f(x,y) = y^2$ si $\lvert x \rvert \leq \lvert y \rvert$.</li>
@@ -1441,7 +1503,7 @@ $$f(x,y) = \begin{cases} (x^2 + y^2)^x & \text{si } (x,y) \neq (0,0) \\ 1 & \tex
 
 <li>(Suite ex 8 feuille 29) Soit $g$ une application $C^2$ de $\mathbb R$ dans $\mathbb R$ et
 
-$$f(x,y) = \begin{cases} \dfrac{g(x) - g(y)}{x - y} & \text{si } x \neq y \\ g'(x) & \text{si } x = y \end{cases}$$
+$f(x,y) = \begin{cases} \dfrac{g(x) - g(y)}{x - y} & \text{si } x \neq y \\ g'(x) & \text{si } x = y \end{cases}$
 
 Montrer que $f$ est $C^1$ sur $\mathbb R^2$.
 
@@ -1457,7 +1519,7 @@ Montrer que $f$ est $C^1$ sur $\mathbb R^2$.
 
 <li>La fonction suivante est-elle continue sur $\mathbb R^2$ ? $C^1$ sur $\mathbb R^2$ ? $C^2$ sur $\mathbb R^2$ ?
 
-$$f(x,y) = \begin{cases} \dfrac{xy(x^2 - y^2)}{x^2 + y^2} & \text{si } (x,y) \neq (0,0) \\ 0 & \text{si } (x,y) = (0,0) \end{cases}$$
+$f(x,y) = \begin{cases} \dfrac{xy(x^2 - y^2)}{x^2 + y^2} & \text{si } (x,y) \neq (0,0) \\ 0 & \text{si } (x,y) = (0,0) \end{cases}$
 
 </li>
 
@@ -1472,7 +1534,7 @@ $$f(x,y) = \begin{cases} \dfrac{xy(x^2 - y^2)}{x^2 + y^2} & \text{si } (x,y) \ne
 
 <li>Chercher les solutions $C^2$ de l'équation sur $\mathbb R^{\ast} \times \mathbb R$ de
 
-$$x^2 \dfrac{\partial^2 f}{\partial x^2} + 2xy \dfrac{\partial^2 f}{\partial x \partial y} + y^2 \dfrac{\partial^2 f}{\partial y^2} = 0$$
+$x^2 \dfrac{\partial^2 f}{\partial x^2} + 2xy \dfrac{\partial^2 f}{\partial x \partial y} + y^2 \dfrac{\partial^2 f}{\partial y^2} = 0$
 
 (On pourra poser $u = x$ et $v = y/x$.)
 
@@ -1484,12 +1546,12 @@ $$x^2 \dfrac{\partial^2 f}{\partial x^2} + 2xy \dfrac{\partial^2 f}{\partial x \
 <ol type="a">
 <li>
 
-$$\omega = \dfrac{xy - 2x^2 - 1}{\sqrt{x^2+1}}\, \mathrm dx + \sqrt{x^2+1}\, \mathrm dy$$
+$\omega = \dfrac{xy - 2x^2 - 1}{\sqrt{x^2+1}}&#92;&#44; \mathrm dx + \sqrt{x^2+1}&#92;&#44; \mathrm dy$
 
 </li>
 <li>
 
-$$\omega = \operatorname{Arctan}\left(\dfrac{y}{x}\right) \mathrm dx + \ln\left(\sqrt{x^2+y^2}\right) \mathrm dy$$
+$\omega = \operatorname{Arctan}\left(\dfrac{y}{x}\right) \mathrm dx + \ln\left(\sqrt{x^2+y^2}\right) \mathrm dy$
 
 </li>
 </ol>
@@ -1503,19 +1565,19 @@ $$\omega = \operatorname{Arctan}\left(\dfrac{y}{x}\right) \mathrm dx + \ln\left(
 
 <li>Soit le champ de vecteurs
 
-$$\overrightarrow{f}(M) = \begin{cases} P = \dfrac{x^3 - 3xy^2}{(x^2+y^2)^n} \\[2ex] Q = \dfrac{3xy^2 - y^3}{(x^2+y^2)^n} \end{cases}$$
+$\overrightarrow{f}(M) = \begin{cases} P = \dfrac{x^3 - 3xy^2}{(x^2+y^2)^n} \\[2ex] Q = \dfrac{3xy^2 - y^3}{(x^2+y^2)^n} \end{cases}$
 
 Trouver $n$ pour que ce champ dérive d'un potentiel scalaire. Étudier les équipotentielles (courbes de potentiel constant) en polaires.</li>
 
 <li>À $\varphi$ fonction de $\mathbb R$ dans $\mathbb R$, on associe le champ de vecteurs
 
-$$\overrightarrow{f}(M) = \begin{cases} P = (1+x^2)\varphi(x) \\ Q = 2xy\,\varphi(x) \\ R = -3z \end{cases}$$
+$\overrightarrow{f}(M) = \begin{cases} P = (1+x^2)\varphi(x) \\ Q = 2xy&#92;&#44;\varphi(x) \\ R = -3z \end{cases}$
 
 <ol type="a">
 <li>Trouver une fonction $\varphi$ telle que $\varphi(0) = 0$ et telle que le champ de vecteurs associé dérive d'un potentiel vecteur $\overrightarrow{W}$.</li>
 <li>Déterminer $\overrightarrow{W}$ pour que sa troisième composante soit nulle et calculer alors sa circulation le long du cercle d'équations
 
-$$C = \begin{cases} x^2 + y^2 = 1 \\ z = 1 \end{cases}$$
+$C = \begin{cases} x^2 + y^2 = 1 \\ z = 1 \end{cases}$
 
 orienté dans le sens trigonométrique.</li>
 </ol>

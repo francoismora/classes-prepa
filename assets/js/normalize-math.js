@@ -91,11 +91,36 @@ function normaliser(md) {
   var dansFront = lignes[0] === "---";
   var frontFini = !dansFront;
   var displayOuvert = false;
-  var dansHtmlBrut = false;
+  var profHtml = 0;   /* blocs HTML brut ouverts (<ol>, <ul>… sans markdown="1") */
+  var dansLi = false; /* <li> ouvert et non fermé sur sa ligne */
 
   function ligneOuvreHtmlBrut(l) {
     return /^\s*<\s*(ol|ul|table|dl|blockquote|pre|h[1-6]|hr)\b[^>]*>/i.test(l) && !/markdown\s*=/.test(l);
   }
+  /* mode displayHtml : un $$ ouvert sur une ligne HTML brut (<li>, <span class="trnote">…)
+     est replié en inline $…$ à la fermeture (règles 9 et 13 : jamais de bloc display
+     dans un bloc HTML brut, il avalerait le </li>/</span>). */
+  var displayHtml = false;
+  var prefixeHtml = "";
+  var accumHtml = [];
+
+  /* Encode les formules inline $…$ d'une ligne (règle 10c). */
+  function encoderLigneInline(brut) {
+    var nbDollars = (brut.match(/\$/g) || []).length;
+    if (nbDollars === 0 || nbDollars % 2 !== 0) { return brut; } /* impair : laissé tel quel */
+    var sauv = [];
+    var masque = brut.replace(/`[^`]*`|\$\$/g, function (m) {
+      sauv.push(m);
+      return "\u0000" + (sauv.length - 1) + "\u0000";
+    });
+    var traite = masque.replace(/\$([^$]+)\$/g, function (m, tex) {
+      var enc = encoderInline(tex);
+      if (enc !== tex) { stats.inline++; corrections++; }
+      return "$" + enc + "$";
+    });
+    return traite.replace(/\u0000(\d+)\u0000/g, function (m, k) { return sauv[parseInt(k, 10)]; });
+  }
+
   /* Pousse une ligne de contenu de bloc display en décodant les entités (règle 10b). */
   function pousserDisplay(texte) {
     var d = decoderEntitesNumeriques(texte);
@@ -105,6 +130,17 @@ function normaliser(md) {
 
   for (var i = 0; i < lignes.length; i++) {
     var brut = lignes[i];
+
+    /* suivi du contexte HTML brut (pour ne jamais laisser un bloc display multi-lignes
+       à l'intérieur d'un <li>/<ol>… : il avalerait la balise fermante) */
+    if (frontFini && !dansCode && !displayOuvert && !displayHtml) {
+      if (ligneOuvreHtmlBrut(brut)) profHtml++;
+      if (/<\/\s*(ol|ul|table|dl|blockquote|pre|h[1-6])\s*>/i.test(brut)) profHtml = Math.max(0, profHtml - 1);
+      var liOuvre = (brut.match(/<li\b/gi) || []).length;
+      var liFerme = (brut.match(/<\/\s*li\s*>/gi) || []).length;
+      if (liOuvre > 0 && liFerme === 0) dansLi = true;
+      else if (liFerme > 0 && liOuvre <= liFerme) dansLi = false;
+    }
 
     /* (d) front matter : intouchable */
     if (!frontFini) {
@@ -116,6 +152,18 @@ function normaliser(md) {
     if (/^\s*```/.test(brut)) { dansCode = !dansCode; out.push(brut); continue; }
     if (dansCode) { out.push(brut); continue; }
 
+    /* ---- mode displayHtml : on accumule le contenu d'un $$ ouvert dans une ligne
+       HTML brut, jusqu'au $$ fermant (qui peut être suivi de </li>, </span>…) ---- */
+    if (displayHtml) {
+      var p2 = brut.indexOf("$$");
+      if (p2 === -1) { accumHtml.push(brut); continue; }
+      var contenuHtml = accumHtml.concat([brut.slice(0, p2)]).join(" ").replace(/\s+/g, " ").trim();
+      var suffixeHtml = brut.slice(p2 + 2);
+      out.push(prefixeHtml + "$" + encoderInline(contenuHtml) + "$" + suffixeHtml);
+      displayHtml = false; stats.blocs++; corrections++;
+      continue;
+    }
+
     /* Lignes HTML (<li>, <ol>, <div …>) : la balise est intouchable, MAIS les formules
        inline $…$ qu'elles contiennent sont encodées quand même (règle 10 : le validateur
        exige l'encodage dans les <li> des <ol class="enonces">). Les lignes de balise pure
@@ -124,13 +172,15 @@ function normaliser(md) {
     /* ---- à l'intérieur d'un bloc display ---- */
     if (displayOuvert) {
       if (/^\s*\$\$\s*$/.test(brut)) { out.push("$$"); displayOuvert = false; continue; }
-      var f = brut.match(/^(.*?)\$\$\s*$/);
-      if (f && f[1].length > 0 && !/^\s*$/.test(f[1])) {
-        /* (a) ligne fermante dégénérée « X$$ » */
-        pousserDisplay(f[1].replace(/\s+$/, ""));
+      var pF = brut.indexOf("$$");
+      if (pF !== -1) {
+        /* ligne fermante, éventuellement suivie d'un reste (ex. « …$$</li> ») */
+        var avantF = brut.slice(0, pF).replace(/\s+$/, "");
+        if (avantF) { pousserDisplay(avantF); stats.blocs++; corrections++; }
         out.push("$$");
         displayOuvert = false;
-        stats.blocs++; corrections++;
+        var resteF = brut.slice(pF + 2);
+        if (resteF.trim()) out.push(resteF);
         continue;
       }
       pousserDisplay(brut); /* (b) contenu display : entités décodées */
@@ -138,7 +188,32 @@ function normaliser(md) {
     }
 
     /* ---- hors bloc display ---- */
-    /* (a) bloc mono-ligne « $$X$$ » */
+    var purDollar = /^\s*\$\$\s*$/.test(brut);
+    var baliseBrute = /<[a-zA-Z][^>]*>/.test(brut) && !/markdown\s*=/.test(brut);
+    var marqueurListe = /^\s*(?:[-*+]|\d+[.)])\s+/.test(brut);
+    /* Contexte « repli inline » : à l'intérieur d'un <li>/<ol> HTML brut, sur une ligne
+       contenant une balise (sans markdown="1"), ou après un marqueur de liste — on y
+       replie tout $$ en inline $…$ (règles 9, 10 et 13) car un bloc display y serait
+       avalé par la balise fermante ou non reconnu par kramdown. */
+    var dansContexteRepli = dansLi || profHtml > 0 || baliseBrute ||
+      (marqueurListe && brut.indexOf("$$") !== -1);
+    if (purDollar && !dansContexteRepli) { out.push("$$"); displayOuvert = true; continue; }
+    if (dansContexteRepli && brut.indexOf("$$") !== -1) {
+      var conv = brut.replace(/\$\$([^$]+?)\$\$/g, function (m, tex) {
+        stats.blocs++; corrections++;
+        return "$" + tex + "$";
+      });
+      var p3 = conv.indexOf("$$");
+      if (p3 !== -1) {
+        prefixeHtml = conv.slice(0, p3);
+        accumHtml = [conv.slice(p3 + 2)]; /* texte après le $$ ouvrant */
+        displayHtml = true;
+        continue;
+      }
+      out.push(encoderLigneInline(conv));
+      continue;
+    }
+    /* (a) bloc mono-ligne « $$X$$ » en paragraphe pur */
     var mono = brut.match(/^\s*\$\$(.+)\$\$\s*$/);
     if (mono) {
       out.push("$$");
@@ -147,7 +222,16 @@ function normaliser(md) {
       stats.blocs++; corrections++;
       continue;
     }
-    /* (a) ligne ouvrante dégénérée « $$X » */
+    /* (e2) paire $$X$$ non seule sur sa ligne (texte autour) : repli inline $X$ */
+    if (!purDollar && /\$\$[^$]+\$\$/.test(brut)) {
+      var conv2 = brut.replace(/\$\$([^$]+?)\$\$/g, function (m, tex) {
+        stats.blocs++; corrections++;
+        return "$" + tex + "$";
+      });
+      out.push(encoderLigneInline(conv2));
+      continue;
+    }
+    /* (a) ligne ouvrante dégénérée « $$X » en paragraphe pur */
     var ouv = brut.match(/^\s*\$\$(.+)$/);
     if (ouv && /\S/.test(ouv[1])) {
       out.push("$$");
@@ -157,7 +241,7 @@ function normaliser(md) {
       continue;
     }
     /* délimiteur « $$ » seul sur sa ligne : ouverture */
-    if (/^\s*\$\$\s*$/.test(brut)) { out.push("$$"); displayOuvert = true; continue; }
+    if (purDollar) { out.push("$$"); displayOuvert = true; continue; }
     /* (a) ligne fermante dégénérée « X$$ » hors bloc display */
     var fer = brut.match(/^(.+?)\$\$\s*$/);
     if (fer && /\S/.test(fer[1])) {
@@ -172,20 +256,13 @@ function normaliser(md) {
     if (/^\s*#/.test(brut)) { out.push(brut); continue; }
 
     /* (c) formules inline $…$ */
-    var nbDollars = (brut.match(/\$/g) || []).length;
-    if (nbDollars === 0 || nbDollars % 2 !== 0) { out.push(brut); continue; } /* impair : laissé tel quel */
-    var sauv = [];
-    var masque = brut.replace(/`[^`]*`|\$\$/g, function (m) {
-      sauv.push(m);
-      return "\u0000" + (sauv.length - 1) + "\u0000";
-    });
-    var traite = masque.replace(/\$([^$]+)\$/g, function (m, tex) {
-      var enc = encoderInline(tex);
-      if (enc !== tex) { stats.inline++; corrections++; }
-      return "$" + enc + "$";
-    });
-    var resultat = traite.replace(/\u0000(\d+)\u0000/g, function (m, k) { return sauv[parseInt(k, 10)]; });
-    out.push(resultat);
+    out.push(encoderLigneInline(brut));
+  }
+
+  if (displayHtml) {
+    /* repli jamais fermé : on rend les lignes telles quelles plutôt que de perdre du texte */
+    out.push(prefixeHtml + "$$");
+    accumHtml.forEach(function (l) { out.push(l); });
   }
 
   return { texte: out.join(sep), corrections: corrections, stats: stats };
@@ -215,7 +292,15 @@ function selftest() {
     "",
     "$$S&#95;n",
     "= &#92;&#123; x &#124; y",
-    "R&#125;$$"
+    "R&#125;$$",
+    "",
+    "<li>Montrer que $$\\sum_{i=1}^{n} d_i^2 = \\sum_{i,j} a_{ij}^2.$$</li>",
+    "<li>Poser :",
+    "$$",
+    "Z = \\lbrace z \\mid \\prod z_i = 1 \\rbrace",
+    "$$ </li>",
+    "",
+    "Texte avec $$G_\\alpha = \\lbrace x \\rbrace$$ au milieu."
   ].join("\n");
 
   var attendu = [
@@ -243,12 +328,23 @@ function selftest() {
     "S_n",
     "= \\{ x | y",
     "R}",
-    "$$"
+    "$$",
+    "",
+    "<li>Montrer que $\\sum&#95;{i=1}^{n} d_i^2 = \\sum&#95;{i,j} a&#95;{ij}^2.$</li>",
+    "<li>Poser :",
+    "$Z = \\lbrace z \\mid \\prod z_i = 1 \\rbrace$ </li>",
+    "",
+    "Texte avec $G&#95;\\alpha = \\lbrace x \\rbrace$ au milieu."
   ].join("\n");
 
   var res = normaliser(sale);
   if (res.texte !== attendu) {
-    throw new Error("selftest : résultat inattendu.\n--- obtenu ---\n" + res.texte + "\n--- attendu ---\n" + attendu);
+    var ol = res.texte.split("\n"), al = attendu.split("\n");
+    var msg = "selftest : résultat inattendu.\n";
+    for (var k = 0; k < Math.max(ol.length, al.length); k++) {
+      if (ol[k] !== al[k]) msg += "L" + (k + 1) + " OBT: " + JSON.stringify(ol[k]) + "  ATT: " + JSON.stringify(al[k]) + "\n";
+    }
+    throw new Error(msg);
   }
   if (res.corrections === 0) { throw new Error("selftest : aucune correction détectée sur l'extrait sale"); }
   var res2 = normaliser(res.texte);

@@ -2207,7 +2207,9 @@ $E$ : espace vectoriel euclidien orienté, dimension 3.
 On donne une rotation d'axe $D$, et d'angle de mesure $\theta$. On oriente $D$ en choisissant un vecteur unitaire $\vec{w}$, et on oriente le plan $P = (\mathbb{R}w)^{\perp}$, en choisissant une base orthonormale $(\vec{i}, \vec{j})$ de $P$ de manière à ce que $(\vec{i}, \vec{j}, \vec{w})$ soit une b.o.n. directe de $E$.
 
 La matrice de la rotation $R$ d'axe $D$ et d'angle de mesure $\theta$, est, dans la base $(\vec{i}, \vec{j}, \vec{w})$ :
-$$\begin{pmatrix} \cos\theta & -\sin\theta & 0 \\ \sin\theta & \cos\theta & 0 \\ 0 & 0 & 1 \end{pmatrix}$$
+$$
+\begin{pmatrix} \cos\theta & -\sin\theta & 0 \\ \sin\theta & \cos\theta & 0 \\ 0 & 0 & 1 \end{pmatrix}
+$$
 
 **Convention et notation** : soit un vecteur unitaire $w \in E$, et $\theta \in ]0, 2\pi[$, alors $[w; \theta]$ représente l'unique rotation de $E$, qui laisse $w$ invariant, et induit, sur $(\mathbb{R}w)^{\perp}$, orienté par $D$, la rotation (plane) d'angle de mesure $\theta$.
 
@@ -2315,10 +2317,10 @@ $E \to \mathcal{A}(E)$, $w \mapsto u_w$ est un isomorphisme (Pourquoi $\dim E = 
 <li>**Ex 2.** Calculer $I = \int&#95;{0}^{+\infty} \ln\left(x + \frac{1}{x}\right) \frac{dx}{x^2+1}$</li>
 <li>**Ex 3.** $A \in \mathcal{M}&#95;{2}(\mathbb{R})$ ; on suppose que $A$ a 2 valeurs propres $\alpha \pm i\beta$ où $\beta \neq 0$ ; montrer que $A$ est semblable à $\begin{pmatrix} \alpha & \beta \\ -\beta & \alpha \end{pmatrix}$</li>
 <li>**Ex 4.** Valeurs propres de
-$$\begin{pmatrix} 0 & \cdots & 0 & a_1 \\ \vdots & & \vdots & a_2 \\ 0 & \cdots & 0 & \vdots \\ a_1 & a_2 & \cdots & a_n \end{pmatrix}$$
+$\begin{pmatrix} 0 & \cdots & 0 & a_1 \\ \vdots & & \vdots & a_2 \\ 0 & \cdots & 0 & \vdots \\ a_1 & a_2 & \cdots & a_n \end{pmatrix}$
 </li>
 <li>**Ex 5.** (*) Soient $n$ et $p$ deux entiers <span class="trnote" data-type="corrigé" data-page="021recto" data-note="scan 021recto (Ex 5) : « entiers pairs » (et non « premiers »)">pairs</span> non nuls ; $f : \mathbb{R} \to \mathbb{R}$ telle que :
-$$\forall (x_1, \ldots, x_n) \in \mathbb{R}^n, \quad f\left(\frac{1}{n}(x_1^p + \ldots + x_n^p)\right) = \frac{1}{n} \sum_{i=1}^{n} (f(x_i))^p$$
+$\forall (x_1, \ldots, x_n) \in \mathbb{R}^n, \quad f\left(\frac{1}{n}(x_1^p + \ldots + x_n^p)\right) = \frac{1}{n} \sum&#95;{i=1}^{n} (f(x_i))^p$
 Calculer $f(1989)$ sachant qu'il est $> 1$.</li>
 </ol>
 
@@ -2384,7 +2386,7 @@ Soit $A$ une matrice de rang 1 définie par $A = X.{}^{t}Y$ ; soit $a$ le réel 
 <li>a. Démontrer que la matrice $A$ annule un polynôme de degré 2. En déduire les valeurs propres possibles de $A$.</li>
 <li>b. Pour quelles valeurs du réel $a$ la matrice $A$ est-elle diagonalisable ?</li>
 <li>c. **Exemple** : Considérer le cas suivant : $n = 3$,
-$$X = \begin{pmatrix}1\\0\\1\end{pmatrix}, \quad Y = \begin{pmatrix}1\\0\\\alpha\end{pmatrix}, \quad \alpha \text{ est un réel}.$$
+$X = \begin{pmatrix}1\\0\\1\end{pmatrix}, \quad Y = \begin{pmatrix}1\\0\\\alpha\end{pmatrix}, \quad \alpha \text{ est un réel}.$
 Discuter la diagonalisation de $A = X.{}^{t}Y$ suivant les valeurs de $\alpha$.</li>
 <li>d. Démontrer que les matrices diagonalisables de rang 1 engendrent $E$.</li>
 </ol>
@@ -2392,7 +2394,9 @@ Discuter la diagonalisation de $A = X.{}^{t}Y$ suivant les valeurs de $\alpha$.<
 ### Deuxième partie
 
 Soient $A$, $B$ deux matrices de $E$, soit $\Phi&#95;{A,B}$ l'endomorphisme de $E$ défini par la relation :
-$$\Phi_{A,B}(M) = A.M.{}^{t}B.$$
+$$
+\Phi_{A,B}(M) = A.M.{}^{t}B.
+$$
 
 Cette partie a pour but d'établir des propriétés de l'endomorphisme $\Phi&#95;{A,B}$.
 
@@ -2413,7 +2417,7 @@ Cette partie a pour but d'établir des propriétés de l'endomorphisme $\Phi&#95
 <li>c. Soit $X.{}^{t}Y$ une matrice de rang 1, vecteur propre associée à la valeur propre $\mu$, différente de zéro, de $\Phi&#95;{A,B}$. Est-ce que $X$ et $Y$ sont des vecteurs propres de $A$ et $B$ ?</li>
 <li>d. Démontrer que si $A$ et $B$ sont des matrices diagonalisables, l'endomorphisme $\Phi&#95;{A,B}$ est aussi diagonalisable. Calculer alors la trace de $\Phi&#95;{A,B}$.</li>
 <li>e. Déterminer les valeurs propres et les vecteurs propres de $\Phi&#95;{A,B}$, dans le cas suivant :
-$$n = 2 \text{ ; } A = B = \begin{pmatrix}0 & -1\\ 1 & 0\end{pmatrix}.$$
+$n = 2 \text{ ; } A = B = \begin{pmatrix}0 & -1\\ 1 & 0\end{pmatrix}.$
 </li>
 </ol>
 
@@ -2431,17 +2435,21 @@ Désignons par $m$ l'endomorphisme de $\mathbb{R}^n$ associé dans la base canon
 #### III.1 Valeurs propres de l'endomorphisme $m&#42; \circ m$
 
 Montrer que le rang de l'endomorphisme composé $m&#42; \circ m$ est égal à $r$. Etablir l'existence d'une base orthonormée de $\mathbb{R}^n$ constituée de vecteurs propres $(v_i)$, $1 \le i \le n$ de $m&#42; \circ m$ telle que les valeurs propres $\alpha_i$ associées vérifient les relations :
-$$\alpha_{1} \ge \alpha_{2} \ge \ldots \ge \alpha_{r} > 0$$
+$$
+\alpha_{1} \ge \alpha_{2} \ge \ldots \ge \alpha_{r} > 0
+$$
 
 et si $r < n$ :
-$$\alpha_{r+1} = \alpha_{r+2} = \ldots = \alpha_{n} = 0.$$
+$$
+\alpha_{r+1} = \alpha_{r+2} = \ldots = \alpha_{n} = 0.
+$$
 
 #### III.2
 
 <ol class="enonces">
 <li>a. Démontrer que les vecteurs $m(v_i)$ sont orthogonaux deux à deux. Calculer leurs normes.</li>
 <li>b. En déduire qu'il existe deux bases orthonormées de $\mathbb{R}^n$, $(Z_i)$, $1 \le i \le n$ et $(Y_i)$, $1 \le i \le n$ telles que :
-$$M = \sum_{i=1}^{n} \sqrt{\alpha_i}\, Y_i\, {}^{t}Z_i.$$
+$M = \sum&#95;{i=1}^{n} \sqrt{\alpha_i}&#92;&#44; Y_i&#92;&#44; {}^{t}Z_i.$
 </li>
 </ol>
 
@@ -2458,7 +2466,9 @@ d(M, \mathcal{R}_{s}) = \inf \{ ||M - N|| \mid N \in \mathcal{R}_{s} \}.
 $$
 
 Il sera admis dans la suite que si $N$ est une matrice de rang $q$, et $M$ une matrice de rang $r$, la suite décroissante $(\gamma_i)$ des valeurs propres de la matrice ${}^{t}(M - N)(M - N)$ vérifie pour $i$, $1 \le i \le n - q$, l'inégalité :
-$$\gamma_{i} \ge \alpha_{i+q}$$
+$$
+\gamma_{i} \ge \alpha_{i+q}
+$$
 où $\alpha_i$ est la suite décroissante des valeurs propres de ${}^{t}M.M$.
 
 #### IV.1 Résolution du problème d'approximation
@@ -2519,7 +2529,9 @@ Tournez la page S.V.P.
 ### II — Valeurs et vecteurs propres d'un élément de E
 
 Dans toute la suite du problème, on posera :
-$$\Pi_{0} = \frac{1}{p} U \text{ et } \Pi_{1} = I - \Pi_{0}, \quad F_{0} = \operatorname{Ker} \Pi_{0} \text{ et } F_{1} = \operatorname{Ker} \Pi_{1}.$$
+$$
+\Pi_{0} = \frac{1}{p} U \text{ et } \Pi_{1} = I - \Pi_{0}, \quad F_{0} = \operatorname{Ker} \Pi_{0} \text{ et } F_{1} = \operatorname{Ker} \Pi_{1}.
+$$
 
 <ol class="enonces">
 <li>**1)** a) Montrer que $\Pi&#95;{0}$ et $\Pi&#95;{1}$ sont des projecteurs ; préciser leurs sous-espaces propres. b) Donner les images de $\Pi&#95;{0}$ et de $\Pi&#95;{1}$. Expliciter une base de $F&#95;{0}$ et une base de $F&#95;{1}$ en fonction des $e_j$ et du vecteur $f = \frac{1}{p}(e&#95;{1} + e&#95;{2} + \ldots + e&#95;{p})$.</li>
@@ -2546,7 +2558,9 @@ Fin de l'énoncé.
 ### III — Application à la résolution de systèmes différentiels
 
 Soit $A = \alpha I + \beta U$, un élément donné de $E$. On se propose d'étudier les solutions sur $\mathbb{R}$ du système différentiel :
-$$X' = AX \quad \text{où} \quad t \longmapsto X(t)$$
+$$
+X' = AX \quad \text{où} \quad t \longmapsto X(t)
+$$
 est une application de classe $C^1$ sur $\mathbb{R}$ à valeurs dans $\mathbb{R}^p$.
 
 <ol class="enonces">

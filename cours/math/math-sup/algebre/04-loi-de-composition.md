@@ -108,7 +108,9 @@ De même $y &#42; x = z &#42; x \Rightarrow y = z$.
 
 $(E, &#42;)$ associatif unifère :
 
-$$(x * y)^{-1} = y^{-1} * x^{-1}$$
+$$
+(x * y)^{-1} = y^{-1} * x^{-1}
+$$
 
 </div>
 
@@ -133,7 +135,9 @@ $$
 
 Soit $A \subset E$. $A$ est **stable** pour $&#42;$ si
 
-$$\forall (x,y) \in A^2,\quad x * y \in A$$
+$$
+\forall (x,y) \in A^2,\quad x * y \in A
+$$
 
 </div>
 
@@ -145,7 +149,9 @@ Exemple : $(\mathcal{U}, \times)$, où $\mathcal{U}$ est l'ensemble des complexe
 
 Si $A$ est stable pour $&#42;$, l'application $&#42;$ restreinte à $A \times A \to A$ et à valeurs dans $A$,
 
-$$\widetilde{*} : A \times A \to A, \qquad (x,y) \mapsto x * y$$
+$$
+\widetilde{*} : A \times A \to A, \qquad (x,y) \mapsto x * y
+$$
 
 définit une loi de composition interne dans $A$, appelée **loi induite** (par $&#42;$ sur $A$).
 Quand il n'y aura pas d'ambiguïté, $\widetilde{&#42;}$ sera encore notée $&#42;$.
@@ -164,9 +170,13 @@ Soient $E$, $\Omega$ deux ensembles non vides. On appelle **loi externe sur $E$ 
 
 Exemples :
 
-$$\mathbb{R}^* \times \mathbb{R}^{\mathbb{N}} \to \mathbb{R}^{\mathbb{N}}, \quad (\lambda, (u_n)) \mapsto (\lambda u_n)$$
+$$
+\mathbb{R}^* \times \mathbb{R}^{\mathbb{N}} \to \mathbb{R}^{\mathbb{N}}, \quad (\lambda, (u_n)) \mapsto (\lambda u_n)
+$$
 
-$$\mathbb{N} \times \mathbb{R}^* \to \mathbb{R}^*, \quad (n, x) \mapsto x^n$$
+$$
+\mathbb{N} \times \mathbb{R}^* \to \mathbb{R}^*, \quad (n, x) \mapsto x^n
+$$
 
 <div class="bloc definition" markdown="1">
 
@@ -174,7 +184,9 @@ $$\mathbb{N} \times \mathbb{R}^* \to \mathbb{R}^*, \quad (n, x) \mapsto x^n$$
 
 Soit $(E, &#42;)$ un magma et $\top$ une loi externe sur $E$ d'ensemble d'opérateurs $\Omega$. On dit que $\top$ est **distributive par rapport à $&#42;$** si
 
-$$\forall \alpha \in \Omega,\ \forall (x,y) \in E^2,\quad \alpha \top (x * y) = (\alpha \top x) * (\alpha \top y)$$
+$$
+\forall \alpha \in \Omega,\ \forall (x,y) \in E^2,\quad \alpha \top (x * y) = (\alpha \top x) * (\alpha \top y)
+$$
 
 </div>
 
@@ -193,7 +205,9 @@ Exemples :
 
 Soient $(E, \top)$, $(E', \top')$ deux magmas, $f : E \to E'$ une application. On dit que $f$ est un **morphisme** de $(E, \top)$ dans $(E', \top')$ si
 
-$$\forall (x,y) \in E^2,\quad f(x \top y) = f(x) \top' f(y)$$
+$$
+\forall (x,y) \in E^2,\quad f(x \top y) = f(x) \top' f(y)
+$$
 
 </div>
 
@@ -254,11 +268,15 @@ donc $(g \circ f)(x \top y) = (g \circ f)(x) \top'' (g \circ f)(y)$.
 
 Soit $E$ un ensemble, $&#42;$ et $\top$ deux lois internes sur $E$. On dit que $\top$ est **distributive par rapport à $&#42;$** si
 
-$$\forall (x,y,z) \in E^3,\quad x \top (y * z) = (x \top y) * (x \top z)$$
+$$
+\forall (x,y,z) \in E^3,\quad x \top (y * z) = (x \top y) * (x \top z)
+$$
 
 et
 
-$$\forall (x,y,z) \in E^3,\quad (x * y) \top z = (x \top z) * (y \top z)$$
+$$
+\forall (x,y,z) \in E^3,\quad (x * y) \top z = (x \top z) * (y \top z)
+$$
 
 Exemples :
 
@@ -316,7 +334,7 @@ $$
 <ol class="enonces">
 <li>Soit dans $E$ la loi interne $\tau$ qui vérifie : $\tau$ est associative, commutative et : $\forall a \in E,\ a &#92;&#44;\tau&#92;&#44; a = a$. On définit sur $E$ la relation binaire $R$ par $(x R y \iff x &#92;&#44;\tau&#92;&#44; y = y)$. Montrer que $R$ est une relation d'ordre et que $&#92;&#123;x, y&#92;&#125;$ admet une borne supérieure et une borne inférieure pour cet ordre.</li>
 <li>Soit $E$ un ensemble fini muni d'une loi interne $&#42;$ associative, d'élément neutre $e$. Soit $a$ fixé dans $E$ et $T_a$ l'application :
-$$T_a : E \to E, \quad x \mapsto a * x$$
+$T_a : E \to E, \quad x \mapsto a &#42; x$
 <ol>
 <li>Montrer que $a$ admet un symétrique pour $&#42;$ si et seulement si $T_a$ est bijective.</li>
 <li>Montrer que $\varphi : E \to E^E$, $a \mapsto T_a$, est un morphisme de $(E, &#42;)$ dans $(F, \circ)$.</li>
@@ -327,13 +345,7 @@ $$T_a : E \to E, \quad x \mapsto a * x$$
 <li>Soit $(E, &#42;)$ un magma associatif ; on suppose que $e$ est élément neutre à gauche et que tout élément admet un symétrique à gauche. Montrer que $E$ est un groupe.</li>
 <li>Soit $(G, .)$ un groupe. Montrer que $C = &#92;&#123;x \in G \mid \forall y \in G,\ xy = yx&#92;&#125;$ est un sous-groupe de $E$ (appelé centre de $G$). Que vaut $C$ lorsque le groupe est abélien ? Quel est le centre de l'ensemble des bijections de $E$, si $E$ est un ensemble à $n$ éléments ?</li>
 <li>On considère le diagramme suivant :
-$$
-\begin{array}{ccccccccc}
-A & \xrightarrow{f} & B & \xrightarrow{g} & C & \xrightarrow{h} & D & \xrightarrow{k} & E \\
-\downarrow{\scriptstyle p} & & \downarrow{\scriptstyle q} & & \downarrow{\scriptstyle r} & & \downarrow{\scriptstyle s} & & \downarrow{\scriptstyle t} \\
-A' & \xrightarrow{f'} & B' & \xrightarrow{g'} & C' & \xrightarrow{h'} & D' & \xrightarrow{k'} & E'
-\end{array}
-$$
+$\begin{array}{ccccccccc} A & \xrightarrow{f} & B & \xrightarrow{g} & C & \xrightarrow{h} & D & \xrightarrow{k} & E \\ \downarrow{\scriptstyle p} & & \downarrow{\scriptstyle q} & & \downarrow{\scriptstyle r} & & \downarrow{\scriptstyle s} & & \downarrow{\scriptstyle t} \\ A' & \xrightarrow{f'} & B' & \xrightarrow{g'} & C' & \xrightarrow{h'} & D' & \xrightarrow{k'} & E' \end{array}$
 On suppose que tous les ensembles sont des groupes et les applications des morphismes de groupes. On suppose que le diagramme est commutatif, c'est-à-dire que si deux applications vont d'un même ensemble de départ vers un même ensemble d'arrivée, elles sont égales (ex $q \circ f = f' \circ p$). On suppose de plus que les deux suites $(f, g, h, k)$ et $(f', g', h', k')$ sont exactes, c'est-à-dire que l'image d'une application est égale au noyau de l'application suivante (ex $\mathrm{Im}&#92;&#44; g = \ker h$). Montrer que :
 <ol>
 <li>Si $p$ est surjective et si $q$ et $s$ sont injectives alors $r$ est injective.</li>
@@ -345,13 +357,7 @@ On suppose que tous les ensembles sont des groupes et les applications des morph
 <li>Montrer que $G = &#92;&#123;p\sqrt{2} + q\sqrt{3} \mid p, q \in \mathbb{Z}&#92;&#125;$ est un groupe.</li>
 <li>Quelles sont les tables possibles pour un groupe d'ordre 4 ? d'ordre 6 ?</li>
 <li>Soit $(a, b) \subset G$, $G$ groupe. On suppose que $a$ et $b$ vérifient les relations :
-$$
-\begin{cases}
-a^4 = b^4 = 1 \\
-a^2 = b^2 \\
-aba = b
-\end{cases}
-$$
+$\begin{cases} a^4 = b^4 = 1 \\ a^2 = b^2 \\ aba = b \end{cases}$
 Soit $H$ le groupe engendré par $&#92;&#123;a, b&#92;&#125;$. Montrer que $H$ est d'ordre 8. Dresser la table de $H$.</li>
 <li>Soit $a$ un élément d'un groupe, $a$ d'ordre $n$. Montrer que $a^{-1}$ est d'ordre $n$, ainsi que $bab^{-1}$.</li>
 <li>Soit $H$ et $K$, deux sous-groupes de $(G, .)$. Montrer que les 4 propositions suivantes sont équivalentes :

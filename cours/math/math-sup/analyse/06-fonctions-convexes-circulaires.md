@@ -1045,13 +1045,7 @@ $$
 </li>
 <li>Résoudre le système suivant :
 
-$$
-\begin{cases}
-\operatorname{ch} x + \operatorname{ch} y = a \\
-\operatorname{sh} x + \operatorname{sh} y = b
-\end{cases}
-\quad a,b \in \mathbb{R}
-$$
+$\begin{cases} \operatorname{ch} x + \operatorname{ch} y = a \\ \operatorname{sh} x + \operatorname{sh} y = b \end{cases} \quad a,b \in \mathbb{R}$
 
 </li>
 <li>Transformer les expressions suivantes :

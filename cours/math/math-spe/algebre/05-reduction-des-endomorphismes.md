@@ -1506,9 +1506,7 @@ $$
 <li>**A1.** a) Justifier que $C$ est diagonalisable dans $\mathcal{M}&#95;3(\mathbb{R})$. Quel est le rang de $C$ ? b) Déterminer les valeurs propres de $C$, ainsi qu'une base de $\mathbb{R}^3$ formée de vecteurs propres pour $C$. c) Calculer $C^2$ et l'exprimer en fonction de $C$.</li>
 <li>**A2.** Soit $n \in \mathbb{N}^{&#42;}$ et soit $M \in \mathcal{M}&#95;{3n}(\mathbb{R})$, décomposée par blocs, et « diagonale par blocs » :
 
-$$
-M = \begin{pmatrix} C & O_{3,3} & & O_{3,3} \\ O_{3,3} & C & & \\ & & \ddots & O_{3,3} \\ O_{3,3} & & O_{3,3} & C \end{pmatrix}
-$$
+$M = \begin{pmatrix} C & O&#95;{3,3} & & O&#95;{3,3} \\ O&#95;{3,3} & C & & \\ & & \ddots & O&#95;{3,3} \\ O&#95;{3,3} & & O&#95;{3,3} & C \end{pmatrix}$
 
 a) Déterminer les valeurs propres de $M$ et leur ordre de multiplicité. b) Justifier que $M$ est diagonalisable, et indiquer une base de $\mathbb{R}^{3n}$ formée de vecteurs propres pour $M$.</li>
 </ol>
@@ -1523,7 +1521,7 @@ a) Déterminer les valeurs propres de $M$ et leur ordre de multiplicité. b) Jus
 
 a) Montrer que pour tout $n \in \mathbb{N}^{&#42;}$ et tout $\lambda \in \mathbb{R}$, on a :
 
-$$[\det(AB - \lambda I_3)]^n = (-\lambda)^n [\det(BA - \lambda I_2)]^n$$
+$[\det(AB - \lambda I_3)]^n = (-\lambda)^n [\det(BA - \lambda I_2)]^n$
 
 Pour cela on pourra utiliser les matrices $A'$ et $B'$ de $\mathcal{M}&#95;3(\mathbb{R})$ écrites par blocs : $A' = \begin{pmatrix} A & O&#95;{3,1} \end{pmatrix}$ et $B' = \begin{pmatrix} B \\ O&#95;{1,3} \end{pmatrix}$, ou bien utiliser tout autre produit de matrices par blocs.
 
@@ -1531,7 +1529,7 @@ b) Déterminer les valeurs propres de $BA$ ainsi que leur ordre de multiplicité
 
 c) En déduire explicitement $BA$ puis $M_0$, où $M_0 \in \mathcal{M}&#95;{2n}(\mathbb{R})$ est la matrice :
 
-$$M_0 = \begin{pmatrix} BA & O_{2,2} & & O_{2,2} \\ O_{2,2} & BA & & \\ & & \ddots & O_{2,2} \\ O_{2,2} & & O_{2,2} & BA \end{pmatrix}$$
+$M_0 = \begin{pmatrix} BA & O&#95;{2,2} & & O&#95;{2,2} \\ O&#95;{2,2} & BA & & \\ & & \ddots & O&#95;{2,2} \\ O&#95;{2,2} & & O&#95;{2,2} & BA \end{pmatrix}$
 </li>
 </ol>
 
@@ -1559,7 +1557,7 @@ b) On suppose dans cette question $\alpha$ et $\beta$ réels. À quelles conditi
 <li>(oral, posé à une khôlle de 1ʳᵉ de Berthelot) Soit $P \in \mathbb{R}[X]$ tel que : $\forall x \in \mathbb{R}$, $P(x) > 0$. Montrer qu'il existe $A$ et $B \in \mathbb{R}[X]$ tels que $P = A^2 + B^2$.</li>
 <li>Au moyen d'opérations élémentaires, déterminer le rang de
 
-$$\begin{pmatrix} 1 & 0 & 1 & 2 \\ 1 & 1 & 0 & 1 \\ 1 & 2 & -2 & 0 \\ 1 & -1 & 3 & -1 \end{pmatrix}$$
+$\begin{pmatrix} 1 & 0 & 1 & 2 \\ 1 & 1 & 0 & 1 \\ 1 & 2 & -2 & 0 \\ 1 & -1 & 3 & -1 \end{pmatrix}$
 
 (une triangulation est possible).</li>
 <li>$^{&#42;}$ (ens) Soit $R$ une relation d'équivalence sur un ensemble fini $A$ à $n$ éléments, $k$ le nombre de classes d'équivalence et $r$ le nombre de couples $(x, y) \in A^2$ tels que $x R y$. Montrer que $n^2 \leq k r$.</li>

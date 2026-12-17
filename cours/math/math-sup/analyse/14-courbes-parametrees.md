@@ -47,7 +47,7 @@ Le support de l'arc est $&#92;&#123; M(t), t \in I &#92;&#125;$.
 
 <span class="bloc-titre">Déf 2</span>
 
-Soit $\Delta(t)$ une famille de droites passant par $M_0$. On dit que $\Delta(t)$ admet une **position limite** quand $t \to t_0$ s'il existe une famille $\vec u(t)$ de vecteurs : $\forall t$, $\vec u(t)$ dirige $\Delta(t)$ ($\vec u(t) \neq \vec 0$), $\lim_{t \to t_0} \vec u(t) = \vec u_0$, et la position $M_0 + \mathbb R \vec u_0$ est appelée position limite.
+Soit $\Delta(t)$ une famille de droites passant par $M_0$. On dit que $\Delta(t)$ admet une **position limite** quand $t \to t_0$ s'il existe une famille $\vec u(t)$ de vecteurs : $\forall t$, $\vec u(t)$ dirige $\Delta(t)$ ($\vec u(t) \neq \vec 0$), $\lim&#95;{t \to t_0} \vec u(t) = \vec u_0$, et la position $M_0 + \mathbb R \vec u_0$ est appelée position limite.
 
 </div>
 
@@ -604,14 +604,14 @@ $\mathcal E$ plan affine euclidien rapporté à $(O; \vec e_1, \vec e_2)$.
 
 <span class="bloc-titre">Déf</span>
 
-On appelle **système de coordonnées polaires** le couple $(r, \theta)$ tel que $\overrightarrow{OM} = r \vec u_\theta$ avec $r \in \mathbb R$.
+On appelle **système de coordonnées polaires** le couple $(r, \theta)$ tel que $\overrightarrow{OM} = r \vec u&#95;\theta$ avec $r \in \mathbb R$.
 
 - si $M = O$, les coordonnées polaires de $M$ sont $(0, \theta)$, $\theta$ quelconque ;
 - si $M \neq O$, $M(r, \theta)$ est un couple ; les autres coordonnées de $M$ sont $(r, \theta + 2k\pi)$ et $(-r, \theta + \pi + 2k\pi)$.
 
 </div>
 
-*Schéma : axes polaires, $\vec u_\theta$, $\vec u_{\theta+\pi}$.*
+*Schéma : axes polaires, $\vec u&#95;\theta$, $\vec u&#95;{\theta+\pi}$.*
 
 <div class="bloc remarque" markdown="1">
 
@@ -621,7 +621,7 @@ $$
 \vec u_\theta = \begin{pmatrix} \cos\theta \\ \sin\theta \end{pmatrix}, \quad \vec u'_\theta = \begin{pmatrix} -\sin\theta \\ \cos\theta \end{pmatrix} = \frac{d\vec u_\theta}{d\theta}
 $$
 
-$(\vec u_\theta, \vec u'&#95;\theta) = \frac{\pi}{2}$ (angle droit).
+$(\vec u&#95;\theta, \vec u'&#95;\theta) = \frac{\pi}{2}$ (angle droit).
 
 </div>
 
@@ -652,7 +652,7 @@ $$
 
 $M \neq O$ donc $f(\theta) \neq 0$, d'où $\dfrac{d\overrightarrow{OM}}{d\theta} \neq \vec 0$.
 
-*Schéma : vecteurs $\vec u_\theta$, $\vec u'&#95;\theta$, $\frac{d\overrightarrow{OM}}{d\theta}$.*
+*Schéma : vecteurs $\vec u&#95;\theta$, $\vec u'&#95;\theta$, $\frac{d\overrightarrow{OM}}{d\theta}$.*
 
 </div>
 
@@ -678,7 +678,7 @@ c'est donc un point ordinaire ou un point d'inflexion.
 
 On suppose qu'il existe un voisinage $]\theta_0 - \varepsilon; \theta_0 + \varepsilon[$ tel que $\forall \theta \in ]\theta_0-\varepsilon; \theta_0+\varepsilon[$, $f(\theta) \neq 0$ si $\theta \neq \theta_0$ et $f(\theta_0) = 0$.
 
-$\overrightarrow{OM} = f(\theta)\vec u_\theta$ ; un vecteur directeur de la droite $(OM)$ (bien définie car $M \neq O$ au voisinage de $\theta_0$) est $\vec u_\theta$ ; on a $\vec u_\theta \to \vec u_{\theta_0}$ car $\theta \mapsto \binom{\cos\theta}{\sin\theta}$ est continue quand $\theta \to \theta_0$.
+$\overrightarrow{OM} = f(\theta)\vec u&#95;\theta$ ; un vecteur directeur de la droite $(OM)$ (bien définie car $M \neq O$ au voisinage de $\theta_0$) est $\vec u&#95;\theta$ ; on a $\vec u&#95;\theta \to \vec u&#95;{\theta_0}$ car $\theta \mapsto \binom{\cos\theta}{\sin\theta}$ est continue quand $\theta \to \theta_0$.
 
 </div>
 
@@ -686,7 +686,7 @@ $\overrightarrow{OM} = f(\theta)\vec u_\theta$ ; un vecteur directeur de la droi
 
 <span class="bloc-titre">Prop</span>
 
-En $M_0(0, \theta_0)$, la courbe admet une tangente dirigée par $\vec u_{\theta_0}$.
+En $M_0(0, \theta_0)$, la courbe admet une tangente dirigée par $\vec u&#95;{\theta_0}$.
 
 </div>
 
@@ -697,7 +697,7 @@ En $M_0(0, \theta_0)$, la courbe admet une tangente dirigée par $\vec u_{\theta
 - 1er cas : $f$ s'annule en $\theta_0$ **en changeant de signe** (par ex $f > 0$ pour $\theta > \theta_0$ ; $f < 0$ pour $\theta < \theta_0$) : $M$ ne traverse pas sa tangente ; $\Gamma$ traverse ses sécantes ; $M$ est un **point ordinaire** ; (*schéma*)
 - 2ème cas : $f$ s'annule en $\theta_0$ **sans changer de signe** : **point de rebroussement de 1ère espèce**. (*schéma*)
 
-(pour se ramener à un problème du cours sur les courbes paramétrées, on se place dans le repère $(O; \vec u_{\theta_0}, \vec v_{\theta_0})$ :)
+(pour se ramener à un problème du cours sur les courbes paramétrées, on se place dans le repère $(O; \vec u&#95;{\theta_0}, \vec v&#95;{\theta_0})$ :)
 
 $$
 \overrightarrow{OM}(t)\begin{cases} X(t) = f(t)\cos(t-\theta_0) \\ Y(t) = f(t)\sin(t-\theta_0) \end{cases}
@@ -711,9 +711,9 @@ $$
 
 <span class="bloc-titre">Déf</span>
 
-On appelle $V$ l'angle $\left(\vec u_\theta, \frac{d\overrightarrow{OM}}{d\theta}\right)$ en un point $M \neq O$.
+On appelle $V$ l'angle $\left(\vec u&#95;\theta, \frac{d\overrightarrow{OM}}{d\theta}\right)$ en un point $M \neq O$.
 
-*Schéma : angle $V$ entre $\vec u_\theta$ et $\frac{d\overrightarrow{OM}}{d\theta}$.*
+*Schéma : angle $V$ entre $\vec u&#95;\theta$ et $\frac{d\overrightarrow{OM}}{d\theta}$.*
 
 </div>
 
@@ -749,7 +749,7 @@ $\Gamma$ tourne sa concavité vers $O$ en $M(f(\theta_0), \theta_0)$ $\Leftright
 
 <span class="bloc-titre">Démo</span>
 
-$\dfrac{d\overrightarrow{OM}}{d\theta}$ appartient au ½ demi-plan de frontière $(T)$, et $\det\left(\dfrac{d^2\overrightarrow{OM}}{d\theta^2}, \vec u_\theta\right)$ est de même signe.
+$\dfrac{d\overrightarrow{OM}}{d\theta}$ appartient au ½ demi-plan de frontière $(T)$, et $\det\left(\dfrac{d^2\overrightarrow{OM}}{d\theta^2}, \vec u&#95;\theta\right)$ est de même signe.
 
 $$
 \frac{d\overrightarrow{OM}}{d\theta} = f'\vec u_\theta + f\vec u'_\theta
@@ -1015,92 +1015,49 @@ Exercice 1 : n°1 à 8
 
 <li>
 
-$$
-\begin{cases}
-x=2t-t^3\\
-y=2t^2-t^4
-\end{cases}
-\qquad t\in\mathbb{R}
-$$
+$\begin{cases} x=2t-t^3\\ y=2t^2-t^4 \end{cases} \qquad t\in\mathbb{R}$
 
 </li>
 
 <li>
 
-$$
-\begin{cases}
-x=t+\dfrac{1}{t}\\
-y=t-\dfrac{1}{t}
-\end{cases}
-\qquad t\in\mathbb{R}^*
-$$
+$\begin{cases} x=t+\dfrac{1}{t}\\ y=t-\dfrac{1}{t} \end{cases} \qquad t\in\mathbb{R}^&#42;$
 
 </li>
 
 <li>
 
-$$
-\begin{cases}
-x=\dfrac{3t}{1+t^3}\\
-y=\dfrac{3t^2}{1+t^3}
-\end{cases}
-\qquad t\in\,]-1,+\infty[
-$$
+$\begin{cases} x=\dfrac{3t}{1+t^3}\\ y=\dfrac{3t^2}{1+t^3} \end{cases} \qquad t\in&#92;&#44;]-1,+\infty[$
 
 </li>
 
 <li>
 
-$$
-\begin{cases}
-x=\cos^3 t\\
-y=\sin^3 t
-\end{cases}
-\qquad t\in[0,2\pi]
-$$
+$\begin{cases} x=\cos^3 t\\ y=\sin^3 t \end{cases} \qquad t\in[0,2\pi]$
 
 </li>
 
 <li>
 
-$$
-\begin{cases}
-x=e^t\\
-y=e^{-t}
-\end{cases}
-$$
+$\begin{cases} x=e^t\\ y=e^{-t} \end{cases}$
 
 </li>
 
 <li>
 
-$$
-x=\cos t+t\sin t\qquad y=\sin t-t\cos t
-$$
+$x=\cos t+t\sin t\qquad y=\sin t-t\cos t$
 
 </li>
 
 <li>
 
-$$
-\begin{cases}
-x=e^t\cos t\\
-y=e^t\sin t
-\end{cases}
-\qquad t\in\mathbb{R}
-$$
+$\begin{cases} x=e^t\cos t\\ y=e^t\sin t \end{cases} \qquad t\in\mathbb{R}$
 
 </li>
 
 <li>
 
-$$
-\begin{cases}
-x=\cos^3 t\\
-y=\sin^3 t\\
-z=\cos 2t
-\end{cases}
-$$
+$\begin{cases} x=\cos^3 t\\ y=\sin^3 t\\ z=\cos 2t \end{cases}$
 
 </li>
 
@@ -1112,12 +1069,7 @@ $$
 
 <li>
 
-$$
-\begin{cases}
-x=\dfrac{1-t^2}{1+t^2}\\
-y=\dfrac{2t}{1+t^2}
-\end{cases}
-$$
+$\begin{cases} x=\dfrac{1-t^2}{1+t^2}\\ y=\dfrac{2t}{1+t^2} \end{cases}$
 
 puis $\rho=\rho(\theta)$
 
@@ -1125,9 +1077,7 @@ puis $\rho=\rho(\theta)$
 
 <li>
 
-$$
-\rho=3+2\sin\theta
-$$
+$\rho=3+2\sin\theta$
 
 </li>
 
