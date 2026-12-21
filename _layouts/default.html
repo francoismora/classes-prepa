@@ -3,6 +3,7 @@
 <head>
   {% include head.html %}
   {% if page.interactif %}{% include interactif.html %}{% endif %}
+  <script src="https://cdn.jsdelivr.net/npm/lunr@2.3.9/lunr.min.js"></script>
 </head>
 <body>
   <header class="site-header">
@@ -15,6 +16,11 @@
         <a href="{{ site.baseurl }}/">Accueil</a>
         <a href="{{ site.baseurl }}/cours/">Cours</a>
       </nav>
+      <div id="recherche-wrapper" class="recherche-wrapper">
+        <input type="search" id="recherche-input" class="recherche-input"
+               placeholder="Rechercher…" autocomplete="off" aria-label="Rechercher dans les cours">
+        <div id="recherche-resultats" class="recherche-resultats" style="display:none"></div>
+      </div>
     </div>
   </header>
   <main class="page-content">
@@ -27,5 +33,6 @@
       <p>{{ site.title }}</p>
     </div>
   </footer>
+  <script src="{{ site.baseurl }}/assets/js/recherche.js" defer></script>
 </body>
 </html>

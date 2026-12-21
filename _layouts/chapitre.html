@@ -9,18 +9,29 @@ layout: default
   <a href="{{ site.baseurl }}/cours/{{ page.matiere_slug }}/{{ page.niveau_slug }}/">{{ page.niveau }}</a>
   {% if page.partie %}<span class="sep">/</span> {{ page.partie }}{% endif %}
 </nav>
-<article class="chapitre">
-  <header class="chapitre-header">
-    <p class="chapitre-num">Chapitre {{ page.numero }}</p>
-    <h1>{{ page.title }}</h1>
-    <p class="meta">
-      {{ page.matiere }} · {{ page.niveau }}{% if page.partie %} · {{ page.partie }}{% endif %}
-      — transcrit d'après les scans <code>{{ page.source }}</code> ({{ page.pages }} pages)
-    </p>
-  </header>
-  {{ content }}
-</article>
+<button id="sommaire-toggle" class="sommaire-toggle" aria-label="Afficher le sommaire">
+  <span class="sommaire-toggle-icon">☰</span> Sommaire
+</button>
+<div class="chapitre-layout">
+  <article class="chapitre">
+    <header class="chapitre-header">
+      <p class="chapitre-num">Chapitre {{ page.numero }}</p>
+      <h1>{{ page.title }}</h1>
+      <p class="meta">
+        {{ page.matiere }} · {{ page.niveau }}{% if page.partie %} · {{ page.partie }}{% endif %}
+        — transcrit d'après les scans <code>{{ page.source }}</code> ({{ page.pages }} pages)
+      </p>
+    </header>
+    {{ content }}
+  </article>
+  <aside id="sommaire-overlay" class="sommaire-overlay">
+    <div id="sommaire-container" class="sommaire-container">
+      <!-- Rempli par sommaire.js -->
+    </div>
+  </aside>
+</div>
 {% if content contains 'trnote' %}
 <!-- Annotations de transcription présentes : bouton d'affichage (masquées par défaut). -->
 <script src="{{ site.baseurl }}/assets/js/annotations.js" defer></script>
 {% endif %}
+<script src="{{ site.baseurl }}/assets/js/sommaire.js" defer></script>
