@@ -33,6 +33,6 @@
       <p>{{ site.title }}</p>
     </div>
   </footer>
-  <script src="{{ site.baseurl }}/assets/js/recherche.js" defer></script>
+  <script src="{{ site.baseurl }}/assets/js/recherche.js?v={{ site.time | date: '%s' }}" defer></script>
 </body>
 </html>
