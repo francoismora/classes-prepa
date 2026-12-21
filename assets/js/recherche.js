@@ -60,7 +60,7 @@
 
     var html = '<p class="recherche-count">' + results.length + ' résultat(s)</p><ul class="recherche-liste">';
     results.slice(0, 20).forEach(function (ref) {
-      var doc = documents.find(function (d) { return d.id === ref.ref; });
+      var doc = documents.find(function (d) { return d.id == ref.ref; });
       if (!doc) return;
       var meta = [doc.matiere, doc.niveau, doc.partie].filter(Boolean).join(' · ');
       html += '<li class="recherche-item">'
